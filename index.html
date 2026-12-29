@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="Bayhaqy Arcade — 7 free HTML5 browser mini games with progressive levels, star ratings, and persistent progress. Angry Birds, Tetris, Flappy Bird, 2048, Stack Tower, Color Switch, Gravity Flip. No installs, no ads." />
+  <meta name="description" content="Bayhaqy Arcade: play original HTML5 mini games and discover community and vibe-coded browser games, with developer credits. English, Indonesian, Japanese, Russian and Hindi." />
   <meta name="keywords" content="browser games, HTML5 games, mini games, Angry Birds, Tetris, Flappy Bird, 2048, Stack Tower, Color Switch, Gravity Flip, free online games, browser arcade, mobile games" />
   <meta name="author" content="Achmad Bayhaqy" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -14,16 +14,16 @@
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Bayhaqy Arcade — 7 Free HTML5 Browser Mini Games" />
-  <meta property="og:description" content="Play Angry Birds, Tetris, Flappy Bird, 2048, Stack Tower, Color Switch, and Gravity Flip — free in your browser, no installs." />
+  <meta property="og:title" content="Bayhaqy Arcade — Free Browser Games Catalog" />
+  <meta property="og:description" content="Original HTML5 mini games plus a curated list of community browser games, credited to their developers." />
   <meta property="og:url" content="https://bayhaqy.my.id/games/" />
   <meta property="og:image" content="https://bayhaqy.my.id/games/icons/og-image.png" />
   <meta property="og:site_name" content="Bayhaqy Arcade" />
   <meta property="og:locale" content="en_US" />
 
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Bayhaqy Arcade — 7 Free HTML5 Browser Mini Games" />
-  <meta name="twitter:description" content="Play Angry Birds, Tetris, Flappy Bird, 2048, Stack Tower, Color Switch, and Gravity Flip — free in your browser." />
+  <meta name="twitter:title" content="Bayhaqy Arcade — Free Browser Games Catalog" />
+  <meta name="twitter:description" content="Original HTML5 mini games plus a curated list of community browser games, credited to their developers." />
   <meta name="twitter:image" content="https://bayhaqy.my.id/games/icons/og-image.png" />
 
   <link rel="icon" type="image/png" href="/games/icons/logo.png" />
@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <title>Bayhaqy Arcade — 7 Free HTML5 Browser Mini Games</title>
+  <title>Bayhaqy Arcade — Free Browser Games Catalog</title>
 
   <!-- Prevent theme flash -->
   <script>
@@ -58,7 +58,7 @@
     "@type": "WebSite",
     "name": "Bayhaqy Arcade",
     "url": "https://bayhaqy.my.id/games/",
-    "description": "A collection of 7 free HTML5 browser mini games with progressive level systems.",
+    "description": "A catalog of free browser games with developer credits.",
     "author": { "@type": "Person", "name": "Achmad Bayhaqy", "url": "https://bayhaqy.my.id/" }
   }
   </script>
@@ -373,500 +373,65 @@
       .hero-stats { gap: 1.25rem; }
       .hero-side { padding: 1.25rem; }
     }
+
+    .game-card .preview { aspect-ratio:16 / 9; }
+    .game-card .shot, .game-card .shot-bg { position:absolute; inset:0; width:100%; height:100%; }
+    .game-card .shot { object-fit:contain; }
+    .game-card .shot-bg { object-fit:cover; filter:blur(18px) brightness(.7); transform:scale(1.15); }
+    .game-card .clip { opacity:0; background:#000; transition:opacity .2s; }
+    .game-card .clip.on { opacity:1; }
+    .game-card .has-video { position:absolute; top:.6rem; left:.6rem; z-index:1; font-size:var(--fs-xs); color:#fff; background:rgba(0,0,0,.6); border-radius:999px; padding:.15rem .55rem; }
+    .game-card .genre-tag { z-index:1; }
+    .catalog-tools { display:flex; gap:.6rem; flex-wrap:wrap; margin-bottom:1rem; }
+    .catalog-tools input, .catalog-tools select { font:inherit; font-size:var(--fs-sm); color:var(--ink); background:var(--paper); border:1px solid var(--line); border-radius:999px; padding:.55rem 1rem; }
+    .catalog-tools input { flex:1; min-width:200px; }
+    .game-card .preview.plain { display:flex; align-items:center; justify-content:center; font-size:3.5rem; }
+    .game-card .by { font-size:var(--fs-xs); color:var(--ink-mute); margin-bottom:.6rem; }
+    .game-dialog { width:min(560px, calc(100vw - 2rem)); border:1px solid var(--line); border-radius:var(--radius-lg); background:var(--paper); color:var(--ink); padding:1.5rem; }
+    .game-dialog::backdrop { background:rgba(0,0,0,.6); }
+    .game-dialog h3 { margin:0 0 .5rem; }
+    .game-dialog dl { display:grid; grid-template-columns:auto 1fr; gap:.35rem 1rem; font-size:var(--fs-sm); margin:1rem 0; }
+    .game-dialog dt { color:var(--ink-mute); }
+    .game-dialog dd { margin:0; overflow-wrap:anywhere; }
+    .game-dialog a:not(.btn) { color:var(--red-700); }
+    .dialog-actions { display:flex; gap:.6rem; flex-wrap:wrap; }
+    .note { font-size:var(--fs-xs); color:var(--ink-mute); margin-top:1.5rem; }
   </style>
 </head>
 <body data-game-name="Arcade">
-  <script src="/games/assets/app-shell.js"></script>
+  <script src="/games/assets/app-shell.js?v=2"></script>
 
   <main>
-    <!-- Hero -->
     <section class="games-hero">
       <div class="games-hero-inner">
         <div>
-          <p class="hero-eyebrow">Browser arcade · No installs</p>
-          <h1 class="hero-title">Seven handcrafted games that <span class="accent">just play</span>.</h1>
-          <p class="hero-sub">Each game ships with progressive levels, star ratings, and persistent progress saved in your browser. No accounts, no ads, no tracking — pick a game and go.</p>
+          <p class="hero-eyebrow" data-t="eyebrow"></p>
+          <h1 class="hero-title" data-t="title"></h1>
+          <p class="hero-sub" data-t="sub"></p>
           <div class="hero-actions">
-            <a href="#games" class="btn btn-primary">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width:18px;height:18px"><polyline points="6 9 12 15 18 9"/></svg>
-              Browse all 7 games
-            </a>
+            <a href="#games" class="btn btn-primary" data-t="browse"></a>
+            <a class="btn" target="_blank" rel="noopener" data-t="submit" href="https://github.com/bayhaqy/games/issues/new?template=submit-game.yml"></a>
           </div>
-          <ul class="hero-stats">
-            <li class="stat"><span class="num">7</span><span class="lbl">Games</span></li>
-            <li class="stat"><span class="num">65</span><span class="lbl">Levels</span></li>
-            <li class="stat"><span class="num">195</span><span class="lbl">Stars</span></li>
-            <li class="stat"><span class="num">0</span><span class="lbl">Sign-ups</span></li>
-          </ul>
         </div>
-        <aside class="hero-side">
-          <h3>Instant play</h3>
-          <p>All games run on Canvas — no Flash, no plugins, no downloads. Works on phone, tablet, laptop, desktop.</p>
-          <div class="platform-pills">
-            <span>Mobile-friendly</span>
-            <span>Touch + keyboard</span>
-            <span>Offline-capable</span>
-            <span>Save progress</span>
-          </div>
-        </aside>
       </div>
     </section>
 
-    <!-- Games grid -->
     <section class="games-section" id="games">
       <div class="section-head">
-        <h2>All games</h2>
-        <span class="count" id="gameCount">7 games</span>
+        <h2 data-t="all_games"></h2>
+        <span class="count" id="gameCount"></span>
       </div>
-      <div class="filter-bar" id="filterBar">
-        <button class="filter-chip active" data-filter="all">All</button>
-        <button class="filter-chip" data-filter="puzzle">Puzzle</button>
-        <button class="filter-chip" data-filter="action">Action</button>
-        <button class="filter-chip" data-filter="reflex">Reflex</button>
-        <button class="filter-chip" data-filter="hypercasual">Hypercasual</button>
+      <div class="catalog-tools">
+        <input type="search" id="search" />
+        <select id="genre"></select>
       </div>
-      <div class="games-grid" id="gamesGrid">
-        <!-- Cards injected by JS -->
-      </div>
+      <div class="filter-bar" id="playlistBar"></div>
+      <div class="games-grid" id="gamesGrid"></div>
+      <p class="note" data-t="disclaimer"></p>
     </section>
   </main>
-<script>
-"use strict";
-
-// ---------- Game catalog ----------
-const GAMES = [
-  {
-    slug: "angry-birds",
-    title: "Angry Birds",
-    genre: "action",
-    emoji: "🐦",
-    accent: "#DC2626",
-    previewBg: "linear-gradient(180deg, #7DD3FC 0%, #38BDF8 60%, #22C55E 60%, #16A34A 100%)",
-    description: "Drag the slingshot, launch birds, pop all the pigs. 5 levels with wood and stone obstacles.",
-    difficulty: 2,
-    progressKey: null,
-    totalLevels: 5,
-  },
-  {
-    slug: "tetris",
-    title: "Tetris",
-    genre: "puzzle",
-    emoji: "🟦",
-    accent: "#00F0F0",
-    previewBg: "linear-gradient(135deg, #0F172A 0%, #1E1B4B 100%)",
-    description: "The timeless classic. 10 levels with varied objectives — clear lines, score points, survive, or chase Tetrises.",
-    difficulty: 3,
-    progressKey: "tetris_progress",
-    totalLevels: 10,
-  },
-  {
-    slug: "flappy-bird",
-    title: "Flappy Bird",
-    genre: "reflex",
-    emoji: "🐤",
-    accent: "#F59E0B",
-    previewBg: "linear-gradient(180deg, #7DD3FC 0%, #38BDF8 50%, #22C55E 50%, #16A34A 100%)",
-    description: "Tap to flap through pipes. 10 levels with moving gaps, oscillating pipes, and a chaos finale.",
-    difficulty: 2,
-    progressKey: "flappy_progress",
-    totalLevels: 10,
-  },
-  {
-    slug: "2048",
-    title: "2048",
-    genre: "puzzle",
-    emoji: "🔢",
-    accent: "#EDC22E",
-    previewBg: "linear-gradient(135deg, #1E1B4B 0%, #0F172A 100%)",
-    description: "Slide and merge tiles to climb from 128 all the way to 65536. 10 goal-tile levels with move-count star ratings.",
-    difficulty: 2,
-    progressKey: "g2048_progress",
-    totalLevels: 10,
-  },
-  {
-    slug: "stack-tower",
-    title: "Stack Tower",
-    genre: "hypercasual",
-    emoji: "🏗️",
-    accent: "#10B981",
-    previewBg: "linear-gradient(180deg, #1E1B4B 0%, #0F172A 100%)",
-    description: "Drop sliding blocks perfectly to build the tallest tower. Perfect drops preserve width. 10 height-target levels.",
-    difficulty: 1,
-    progressKey: "stack_progress",
-    totalLevels: 10,
-  },
-  {
-    slug: "color-switch",
-    title: "Color Switch",
-    genre: "reflex",
-    emoji: "🎨",
-    accent: "#7C3AED",
-    previewBg: "linear-gradient(135deg, #4C1D95 0%, #1E1B4B 50%, #0F172A 100%)",
-    description: "Bounce the ball up through colored obstacles. Switch colors to match. 10 levels with rotating + moving obstacles.",
-    difficulty: 2,
-    progressKey: "colorswitch_progress",
-    totalLevels: 10,
-  },
-  {
-    slug: "gravity-flip",
-    title: "Gravity Flip",
-    genre: "action",
-    emoji: "🔄",
-    accent: "#2563EB",
-    previewBg: "linear-gradient(135deg, #1E3A8A 0%, #0F172A 100%)",
-    description: "A novel runner where one tap flips gravity. Survive 30s to 180s across 10 levels of escalating chaos.",
-    difficulty: 3,
-    progressKey: "gravityflip_progress",
-    totalLevels: 10,
-  },
-];
-
-// ---------- Progress helpers ----------
-function getProgress(game) {
-  if (!game.progressKey) return null;
-  try {
-    const raw = localStorage.getItem(game.progressKey);
-    if (!raw) return null;
-    return JSON.parse(raw);
-  } catch (e) {
-    return null;
-  }
-}
-
-function getStarsEarned(game) {
-  const p = getProgress(game);
-  if (!p) return { total: 0, possible: game.totalLevels * 3, unlocked: 0 };
-  let total = 0;
-  let unlocked = 1;
-  if (typeof p.unlocked === "number") {
-    unlocked = p.unlocked;
-  }
-  if (p.stars && typeof p.stars === "object") {
-    for (const k of Object.keys(p.stars)) {
-      total += p.stars[k] || 0;
-    }
-  } else if (p.levels && typeof p.levels === "object") {
-    for (const k of Object.keys(p.levels)) {
-      const lvl = p.levels[k];
-      if (lvl && typeof lvl.stars === "number") total += lvl.stars;
-    }
-  }
-  return {
-    total,
-    possible: game.totalLevels * 3,
-    unlocked: Math.min(unlocked, game.totalLevels),
-  };
-}
-
-function formatDifficulty(n) {
-  return "★".repeat(n) + "<span class='empty'>★</span>".repeat(3 - n);
-}
-
-function buildProgressHTML(game) {
-  if (!game.progressKey) {
-    return `<div class="card-progress">
-      <span class="levels">5 levels</span>
-      <span class="stars">★<span class="empty">★★</span></span>
-    </div>`;
-  }
-  const s = getStarsEarned(game);
-  if (s.unlocked <= 1 && s.total === 0) {
-    return `<div class="card-progress">
-      <span class="levels"><strong>${game.totalLevels}</strong> levels · fresh start</span>
-      <span class="stars">${"★".repeat(0)}<span class="empty">${"★".repeat(3)}</span></span>
-    </div>`;
-  }
-  return `<div class="card-progress">
-    <span class="levels">Level <strong>${s.unlocked}</strong>/${game.totalLevels} · ${s.total}/${s.possible} stars</span>
-    <span class="stars">${formatDifficulty(game.difficulty)}</span>
-  </div>`;
-}
-
-// ---------- Card rendering ----------
-function renderCards(filter) {
-  const grid = document.getElementById("gamesGrid");
-  grid.innerHTML = "";
-  const filtered = filter === "all" ? GAMES : GAMES.filter(g => g.genre === filter);
-  document.getElementById("gameCount").textContent = `${filtered.length} game${filtered.length === 1 ? "" : "s"}`;
-  filtered.forEach((game, i) => {
-    const card = document.createElement("a");
-    card.className = "game-card reveal";
-    card.href = `${game.slug}/`;
-    card.style.setProperty("--card-accent", game.accent);
-    card.style.setProperty("--preview-bg", game.previewBg);
-    card.style.transitionDelay = `${i * 60}ms`;
-    card.innerHTML = `
-      <div class="preview" style="background: ${game.previewBg};">
-        <canvas class="preview-canvas" data-slug="${game.slug}" width="320" height="200"></canvas>
-        <span class="preview-emoji">${game.emoji}</span>
-        <span class="genre-tag">${game.genre}</span>
-      </div>
-      <div class="card-body">
-        <div class="card-title">${game.title}</div>
-        <div class="card-desc">${game.description}</div>
-        ${buildProgressHTML(game)}
-        <div class="play-btn">Play ${game.title} →</div>
-      </div>
-    `;
-    grid.appendChild(card);
-  });
-
-  requestAnimationFrame(() => {
-    document.querySelectorAll(".reveal").forEach(el => el.classList.add("in"));
-  });
-
-  document.querySelectorAll(".preview-canvas").forEach(c => {
-    const slug = c.dataset.slug;
-    drawPreview(c, slug);
-  });
-}
-
-// ---------- Mini preview animations ----------
-function drawPreview(canvas, slug) {
-  const ctx = canvas.getContext("2d");
-  const W = canvas.width;
-  const H = canvas.height;
-  let t = 0;
-  let raf = null;
-
-  function loop() {
-    t += 0.016;
-    draw(slug, ctx, W, H, t);
-    raf = requestAnimationFrame(loop);
-  }
-
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        if (!raf) loop();
-      } else {
-        if (raf) {
-          cancelAnimationFrame(raf);
-          raf = null;
-        }
-      }
-    });
-  }, { threshold: 0.1 });
-  io.observe(canvas);
-}
-
-function draw(slug, ctx, W, H, t) {
-  ctx.clearRect(0, 0, W, H);
-  switch (slug) {
-    case "angry-birds": drawAngryBirds(ctx, W, H, t); break;
-    case "tetris": drawTetris(ctx, W, H, t); break;
-    case "flappy-bird": drawFlappy(ctx, W, H, t); break;
-    case "2048": draw2048(ctx, W, H, t); break;
-    case "stack-tower": drawStack(ctx, W, H, t); break;
-    case "color-switch": drawColorSwitch(ctx, W, H, t); break;
-    case "gravity-flip": drawGravityFlip(ctx, W, H, t); break;
-  }
-}
-
-function drawAngryBirds(ctx, W, H, t) {
-  ctx.fillStyle = "#22C55E";
-  ctx.fillRect(0, H * 0.7, W, H * 0.3);
-  ctx.strokeStyle = "#78350F";
-  ctx.lineWidth = 4;
-  ctx.beginPath();
-  ctx.moveTo(60, H * 0.7);
-  ctx.lineTo(70, H * 0.5);
-  ctx.moveTo(80, H * 0.7);
-  ctx.lineTo(70, H * 0.5);
-  ctx.stroke();
-  const bx = 70 + Math.cos(t * 1.5) * 18;
-  const by = H * 0.5 + Math.sin(t * 1.5) * 10 - 8;
-  drawBirdMini(ctx, bx, by, 12);
-  drawPigMini(ctx, W - 70, H * 0.65, 18);
-}
-function drawBirdMini(ctx, x, y, r) {
-  ctx.fillStyle = "#DC2626";
-  ctx.beginPath();
-  ctx.arc(x, y, r, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = "#FECACA";
-  ctx.beginPath();
-  ctx.arc(x, y + r * 0.3, r * 0.55, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = "#F59E0B";
-  ctx.beginPath();
-  ctx.moveTo(x + r, y);
-  ctx.lineTo(x + r * 1.6, y - 3);
-  ctx.lineTo(x + r * 1.6, y + 3);
-  ctx.closePath();
-  ctx.fill();
-  ctx.fillStyle = "#fff";
-  ctx.beginPath();
-  ctx.arc(x + r * 0.4, y - r * 0.3, r * 0.3, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = "#000";
-  ctx.beginPath();
-  ctx.arc(x + r * 0.5, y - r * 0.3, r * 0.15, 0, Math.PI * 2);
-  ctx.fill();
-}
-function drawPigMini(ctx, x, y, r) {
-  ctx.fillStyle = "#22C55E";
-  ctx.beginPath();
-  ctx.arc(x, y, r, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = "#16A34A";
-  ctx.fillRect(x - r * 0.3, y, r * 0.6, r * 0.35);
-  ctx.fillStyle = "#064E3B";
-  ctx.beginPath();
-  ctx.arc(x - r * 0.1, y + r * 0.18, r * 0.06, 0, Math.PI * 2);
-  ctx.arc(x + r * 0.1, y + r * 0.18, r * 0.06, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = "#fff";
-  ctx.beginPath();
-  ctx.arc(x - r * 0.35, y - r * 0.3, r * 0.18, 0, Math.PI * 2);
-  ctx.arc(x + r * 0.35, y - r * 0.3, r * 0.18, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = "#000";
-  ctx.beginPath();
-  ctx.arc(x - r * 0.32, y - r * 0.3, r * 0.08, 0, Math.PI * 2);
-  ctx.arc(x + r * 0.38, y - r * 0.3, r * 0.08, 0, Math.PI * 2);
-  ctx.fill();
-}
-
-function drawTetris(ctx, W, H, t) {
-  ctx.strokeStyle = "rgba(241, 245, 249, 0.04)";
-  ctx.lineWidth = 1;
-  const cell = 20;
-  for (let x = 0; x < W; x += cell) {
-    ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke();
-  }
-  for (let y = 0; y < H; y += cell) {
-    ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
-  }
-  const pieces = [
-    { c: "#00F0F0", shape: [[1,1,1,1]] },
-    { c: "#F8B500", shape: [[1,1],[1,1]] },
-    { c: "#B91C1C", shape: [[1,1,0],[0,1,1]] },
-  ];
-  const idx = Math.floor(t * 0.5) % pieces.length;
-  const p = pieces[idx];
-  const px = W / 2 - p.shape[0].length * cell / 2;
-  const py = (t * 30) % (H + 40) - 40;
-  ctx.fillStyle = p.c;
-  for (let r = 0; r < p.shape.length; r++) {
-    for (let c = 0; c < p.shape[r].length; c++) {
-      if (p.shape[r][c]) {
-        ctx.fillRect(px + c * cell, py + r * cell, cell - 1, cell - 1);
-      }
-    }
-  }
-}
-
-function drawFlappy(ctx, W, H, t) {
-  const gap = 80;
-  const gapY = H / 2 + Math.sin(t * 0.8) * 20;
-  ctx.fillStyle = "#22C55E";
-  ctx.fillRect(W * 0.6, 0, 50, gapY - gap / 2);
-  ctx.fillRect(W * 0.6, gapY + gap / 2, 50, H - (gapY + gap / 2));
-  const bx = 60;
-  const by = H / 2 + Math.sin(t * 3) * 12;
-  ctx.fillStyle = "#F59E0B";
-  ctx.beginPath();
-  ctx.arc(bx, by, 12, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = "#fff";
-  ctx.beginPath();
-  ctx.arc(bx + 4, by - 3, 4, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = "#000";
-  ctx.beginPath();
-  ctx.arc(bx + 5, by - 3, 2, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = "#F59E0B";
-  ctx.beginPath();
-  ctx.moveTo(bx + 10, by);
-  ctx.lineTo(bx + 16, by - 2);
-  ctx.lineTo(bx + 16, by + 2);
-  ctx.closePath();
-  ctx.fill();
-}
-
-function draw2048(ctx, W, H, t) {
-  const colors = ["#EEE4DA","#EDE0C8","#F2B179","#F59563","#F67C5F","#F65E3B"];
-  const cell = 32;
-  const ox = W / 2 - cell * 2;
-  const oy = H / 2 - cell * 2;
-  for (let r = 0; r < 4; r++) {
-    for (let c = 0; c < 4; c++) {
-      const idx = (Math.floor(t * 2) + r + c) % colors.length;
-      ctx.fillStyle = colors[idx];
-      ctx.fillRect(ox + c * cell + 2, oy + r * cell + 2, cell - 4, cell - 4);
-    }
-  }
-}
-
-function drawStack(ctx, W, H, t) {
-  const colors = ["#EF4444","#F59E0B","#10B981","#3B82F6","#8B5CF6"];
-  const baseY = H - 20;
-  const blockH = 18;
-  for (let i = 0; i < 6; i++) {
-    const w = 80 - i * 8;
-    const x = W / 2 - w / 2 + Math.sin(t * 2 + i * 0.3) * (i === 5 ? 15 : 0);
-    const y = baseY - i * blockH;
-    ctx.fillStyle = colors[i % colors.length];
-    ctx.fillRect(x, y, w, blockH - 2);
-  }
-}
-
-function drawColorSwitch(ctx, W, H, t) {
-  const colors = ["#EF4444","#F59E0B","#10B981","#3B82F6"];
-  const cx = W / 2;
-  const cy = H / 2;
-  const r = 40;
-  ctx.lineWidth = 8;
-  for (let i = 0; i < 4; i++) {
-    ctx.strokeStyle = colors[i];
-    ctx.beginPath();
-    ctx.arc(cx, cy, r - i * 10, t * 2 + i * Math.PI / 2, t * 2 + i * Math.PI / 2 + Math.PI * 1.5);
-    ctx.stroke();
-  }
-  const ballY = cy + Math.sin(t * 4) * 30;
-  ctx.fillStyle = colors[Math.floor(t) % 4];
-  ctx.beginPath();
-  ctx.arc(cx, ballY, 8, 0, Math.PI * 2);
-  ctx.fill();
-}
-
-function drawGravityFlip(ctx, W, H, t) {
-  ctx.fillStyle = "#1E3A8A";
-  ctx.fillRect(0, H - 30, W, 30);
-  ctx.fillStyle = "#0F172A";
-  ctx.fillRect(0, 0, W, 30);
-  const ballY = (Math.sin(t * 2) + 1) / 2 * (H - 60) + 30;
-  ctx.fillStyle = "#3B82F6";
-  ctx.beginPath();
-  ctx.arc(40, ballY, 10, 0, Math.PI * 2);
-  ctx.fill();
-  for (let i = 0; i < 3; i++) {
-    const ox = 100 + i * 80;
-    const oh = 30 + Math.sin(t + i) * 10;
-    ctx.fillStyle = "#60A5FA";
-    ctx.fillRect(ox, H - 30 - oh, 15, oh);
-  }
-}
-
-// ---------- Filter wiring ----------
-document.getElementById("filterBar").addEventListener("click", (e) => {
-  const btn = e.target.closest(".filter-chip");
-  if (!btn) return;
-  document.querySelectorAll(".filter-chip").forEach(c => c.classList.remove("active"));
-  btn.classList.add("active");
-  renderCards(btn.dataset.filter);
-});
-
-// ---------- Initial render ----------
-renderCards("all");
-
-// ---------- Re-read progress when window regains focus ----------
-window.addEventListener("focus", () => {
-  const active = document.querySelector(".filter-chip.active");
-  renderCards(active ? active.dataset.filter : "all");
-});
-</script>
+  <dialog class="game-dialog" id="dialog"></dialog>
+  <script src="/games/assets/i18n.js"></script>
+  <script src="/games/assets/catalog.js"></script>
 </body>
 </html>

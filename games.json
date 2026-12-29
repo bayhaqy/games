@@ -1,0 +1,1577 @@
+{
+ "playlists": [
+  {
+   "id": "originals",
+   "name": {
+    "en": "Bayhaqy Originals",
+    "id": "Karya Bayhaqy",
+    "ja": "オリジナル",
+    "ru": "Игры Bayhaqy",
+    "hi": "Bayhaqy के गेम"
+   }
+  },
+  {
+   "id": "nyelip",
+   "name": {
+    "en": "NYELIP!",
+    "id": "NYELIP!",
+    "ja": "NYELIP!",
+    "ru": "NYELIP!",
+    "hi": "NYELIP!"
+   }
+  },
+  {
+   "id": "viral",
+   "name": {
+    "en": "Viral",
+    "id": "Viral",
+    "ja": "話題",
+    "ru": "Вирусные",
+    "hi": "वायरल"
+   }
+  },
+  {
+   "id": "top-week",
+   "name": {
+    "en": "Top this week",
+    "id": "Top minggu ini",
+    "ja": "今週の人気",
+    "ru": "Топ недели",
+    "hi": "इस हफ़्ते के टॉप"
+   }
+  },
+  {
+   "id": "indonesia",
+   "name": {
+    "en": "Indonesia",
+    "id": "Indonesia",
+    "ja": "インドネシア",
+    "ru": "Индонезия",
+    "hi": "इंडोनेशिया"
+   }
+  }
+ ],
+ "games": [
+  {
+   "slug": "angry-birds",
+   "title": "Angry Birds",
+   "type": "hosted",
+   "url": "angry-birds/",
+   "genres": [
+    "action"
+   ],
+   "emoji": "🐦",
+   "accent": "#DC2626",
+   "previewBg": "linear-gradient(180deg, #7DD3FC 0%, #38BDF8 60%, #22C55E 60%, #16A34A 100%)",
+   "description": {
+    "en": "Drag the slingshot, launch birds, pop all the pigs. 5 levels with wood and stone obstacles.",
+    "id": "Tarik ketapel, lontarkan burung, kalahkan semua babi. 5 level dengan rintangan kayu dan batu.",
+    "ja": "スリングショットで鳥を飛ばし、ブタをすべて倒そう。木と石の障害物がある全5レベル。",
+    "ru": "Натяните рогатку, запускайте птиц и уничтожьте всех свиней. 5 уровней с деревом и камнем.",
+    "hi": "गुलेल खींचें, पक्षी छोड़ें और सभी सूअरों को हराएँ। लकड़ी और पत्थर की बाधाओं वाले 5 स्तर।"
+   },
+   "playlists": [
+    "originals"
+   ],
+   "developer": {
+    "name": "Achmad Bayhaqy",
+    "url": "https://github.com/bayhaqy"
+   },
+   "source": "https://github.com/bayhaqy/games/tree/main/angry-birds",
+   "addedAt": "2026-12-29",
+   "releasedAt": null,
+   "difficulty": 2,
+   "progressKey": null,
+   "totalLevels": 5,
+   "history": [
+    {
+     "date": "2026-08-12",
+     "note": "Available in Bayhaqy Arcade"
+    }
+   ],
+   "image": "assets/shots/angry-birds.png"
+  },
+  {
+   "slug": "tetris",
+   "title": "Tetris",
+   "type": "hosted",
+   "url": "tetris/",
+   "genres": [
+    "puzzle"
+   ],
+   "emoji": "🟦",
+   "accent": "#00F0F0",
+   "previewBg": "linear-gradient(135deg, #0F172A 0%, #1E1B4B 100%)",
+   "description": {
+    "en": "The timeless classic. 10 levels with varied objectives — clear lines, score points, survive, or chase Tetrises.",
+    "id": "Klasik abadi. 10 level dengan target beragam: bersihkan baris, kumpulkan skor, bertahan, atau kejar Tetris.",
+    "ja": "不朽の名作。ライン消し、スコア、生き残りなど目標が変わる全10レベル。",
+    "ru": "Вечная классика. 10 уровней с разными целями: линии, очки, выживание.",
+    "hi": "सदाबहार क्लासिक। अलग-अलग लक्ष्यों वाले 10 स्तर: लाइनें साफ़ करें, अंक बनाएँ, टिके रहें।"
+   },
+   "playlists": [
+    "originals"
+   ],
+   "developer": {
+    "name": "Achmad Bayhaqy",
+    "url": "https://github.com/bayhaqy"
+   },
+   "source": "https://github.com/bayhaqy/games/tree/main/tetris",
+   "addedAt": "2026-12-29",
+   "releasedAt": null,
+   "difficulty": 3,
+   "progressKey": "tetris_progress",
+   "totalLevels": 10,
+   "history": [
+    {
+     "date": "2026-08-12",
+     "note": "Available in Bayhaqy Arcade"
+    }
+   ],
+   "image": "assets/shots/tetris.png"
+  },
+  {
+   "slug": "flappy-bird",
+   "title": "Flappy Bird",
+   "type": "hosted",
+   "url": "flappy-bird/",
+   "genres": [
+    "reflex"
+   ],
+   "emoji": "🐤",
+   "accent": "#F59E0B",
+   "previewBg": "linear-gradient(180deg, #7DD3FC 0%, #38BDF8 50%, #22C55E 50%, #16A34A 100%)",
+   "description": {
+    "en": "Tap to flap through pipes. 10 levels with moving gaps, oscillating pipes, and a chaos finale.",
+    "id": "Ketuk untuk terbang melewati pipa. 10 level dengan celah bergerak dan final yang kacau.",
+    "ja": "タップして土管をくぐり抜けよう。動くすき間がある全10レベル。",
+    "ru": "Нажимайте, чтобы лететь между труб. 10 уровней с подвижными проёмами.",
+    "hi": "पाइपों के बीच से उड़ने के लिए टैप करें। हिलते रास्तों वाले 10 स्तर।"
+   },
+   "playlists": [
+    "originals"
+   ],
+   "developer": {
+    "name": "Achmad Bayhaqy",
+    "url": "https://github.com/bayhaqy"
+   },
+   "source": "https://github.com/bayhaqy/games/tree/main/flappy-bird",
+   "addedAt": "2026-12-29",
+   "releasedAt": null,
+   "difficulty": 2,
+   "progressKey": "flappy_progress",
+   "totalLevels": 10,
+   "history": [
+    {
+     "date": "2026-08-12",
+     "note": "Available in Bayhaqy Arcade"
+    }
+   ],
+   "image": "assets/shots/flappy-bird.png"
+  },
+  {
+   "slug": "2048",
+   "title": "2048",
+   "type": "hosted",
+   "url": "2048/",
+   "genres": [
+    "puzzle"
+   ],
+   "emoji": "🔢",
+   "accent": "#EDC22E",
+   "previewBg": "linear-gradient(135deg, #1E1B4B 0%, #0F172A 100%)",
+   "description": {
+    "en": "Slide and merge tiles to climb from 128 all the way to 65536. 10 goal-tile levels with move-count star ratings.",
+    "id": "Geser dan gabungkan ubin dari 128 sampai 65536. 10 level target dengan bintang berdasarkan jumlah langkah.",
+    "ja": "タイルを滑らせて合体させ、128から65536を目指そう。全10レベル。",
+    "ru": "Сдвигайте и объединяйте плитки от 128 до 65536. 10 уровней.",
+    "hi": "टाइलें खिसकाकर जोड़ें, 128 से 65536 तक पहुँचें। 10 स्तर।"
+   },
+   "playlists": [
+    "originals"
+   ],
+   "developer": {
+    "name": "Achmad Bayhaqy",
+    "url": "https://github.com/bayhaqy"
+   },
+   "source": "https://github.com/bayhaqy/games/tree/main/2048",
+   "addedAt": "2026-12-29",
+   "releasedAt": null,
+   "difficulty": 2,
+   "progressKey": "g2048_progress",
+   "totalLevels": 10,
+   "history": [
+    {
+     "date": "2026-08-12",
+     "note": "Available in Bayhaqy Arcade"
+    }
+   ],
+   "image": "assets/shots/2048.png"
+  },
+  {
+   "slug": "stack-tower",
+   "title": "Stack Tower",
+   "type": "hosted",
+   "url": "stack-tower/",
+   "genres": [
+    "hypercasual"
+   ],
+   "emoji": "🏗️",
+   "accent": "#10B981",
+   "previewBg": "linear-gradient(180deg, #1E1B4B 0%, #0F172A 100%)",
+   "description": {
+    "en": "Drop sliding blocks perfectly to build the tallest tower. Perfect drops preserve width. 10 height-target levels.",
+    "id": "Jatuhkan balok dengan pas untuk membangun menara tertinggi. 10 level target ketinggian.",
+    "ja": "ブロックをぴったり重ねて高い塔を作ろう。全10レベル。",
+    "ru": "Точно укладывайте блоки и стройте самую высокую башню. 10 уровней.",
+    "hi": "ब्लॉक सटीक रखकर सबसे ऊँची मीनार बनाएँ। 10 स्तर।"
+   },
+   "playlists": [
+    "originals"
+   ],
+   "developer": {
+    "name": "Achmad Bayhaqy",
+    "url": "https://github.com/bayhaqy"
+   },
+   "source": "https://github.com/bayhaqy/games/tree/main/stack-tower",
+   "addedAt": "2026-12-29",
+   "releasedAt": null,
+   "difficulty": 1,
+   "progressKey": "stack_progress",
+   "totalLevels": 10,
+   "history": [
+    {
+     "date": "2026-08-12",
+     "note": "Available in Bayhaqy Arcade"
+    }
+   ],
+   "image": "assets/shots/stack-tower.png"
+  },
+  {
+   "slug": "color-switch",
+   "title": "Color Switch",
+   "type": "hosted",
+   "url": "color-switch/",
+   "genres": [
+    "reflex"
+   ],
+   "emoji": "🎨",
+   "accent": "#7C3AED",
+   "previewBg": "linear-gradient(135deg, #4C1D95 0%, #1E1B4B 50%, #0F172A 100%)",
+   "description": {
+    "en": "Bounce the ball up through colored obstacles. Switch colors to match. 10 levels with rotating + moving obstacles.",
+    "id": "Pantulkan bola melewati rintangan warna. Samakan warna untuk lolos. 10 level.",
+    "ja": "カラフルな障害物をボールで抜けよう。色を合わせて通過する全10レベル。",
+    "ru": "Проведите мяч через цветные препятствия, совпадая по цвету. 10 уровней.",
+    "hi": "रंगीन बाधाओं से गेंद को ऊपर ले जाएँ, रंग मिलाएँ। 10 स्तर।"
+   },
+   "playlists": [
+    "originals"
+   ],
+   "developer": {
+    "name": "Achmad Bayhaqy",
+    "url": "https://github.com/bayhaqy"
+   },
+   "source": "https://github.com/bayhaqy/games/tree/main/color-switch",
+   "addedAt": "2026-12-29",
+   "releasedAt": null,
+   "difficulty": 2,
+   "progressKey": "colorswitch_progress",
+   "totalLevels": 10,
+   "history": [
+    {
+     "date": "2026-08-12",
+     "note": "Available in Bayhaqy Arcade"
+    }
+   ],
+   "image": "assets/shots/color-switch.png"
+  },
+  {
+   "slug": "gravity-flip",
+   "title": "Gravity Flip",
+   "type": "hosted",
+   "url": "gravity-flip/",
+   "genres": [
+    "action"
+   ],
+   "emoji": "🔄",
+   "accent": "#2563EB",
+   "previewBg": "linear-gradient(135deg, #1E3A8A 0%, #0F172A 100%)",
+   "description": {
+    "en": "A novel runner where one tap flips gravity. Survive 30s to 180s across 10 levels of escalating chaos.",
+    "id": "Game lari unik: sekali ketuk membalik gravitasi. Bertahan 30 sampai 180 detik di 10 level.",
+    "ja": "タップで重力が反転する新感覚ランゲーム。30～180秒生き残る全10レベル。",
+    "ru": "Бегалка, где касание меняет гравитацию. Продержитесь от 30 до 180 секунд.",
+    "hi": "एक अनोखा रनर: एक टैप से गुरुत्वाकर्षण पलटता है। 10 स्तरों में 30 से 180 सेकंड टिकें।"
+   },
+   "playlists": [
+    "originals"
+   ],
+   "developer": {
+    "name": "Achmad Bayhaqy",
+    "url": "https://github.com/bayhaqy"
+   },
+   "source": "https://github.com/bayhaqy/games/tree/main/gravity-flip",
+   "addedAt": "2026-12-29",
+   "releasedAt": null,
+   "difficulty": 3,
+   "progressKey": "gravityflip_progress",
+   "totalLevels": 10,
+   "history": [
+    {
+     "date": "2026-08-12",
+     "note": "Available in Bayhaqy Arcade"
+    }
+   ],
+   "image": "assets/shots/gravity-flip.png"
+  },
+  {
+   "slug": "nyelip-jakarta",
+   "title": "NYELIP! 2 · TB Simatupang, Jakarta",
+   "type": "external",
+   "url": "https://insyntive.com/nyelip/",
+   "genres": [
+    "driving",
+    "3d"
+   ],
+   "emoji": "🏍️",
+   "accent": "#EA580C",
+   "description": {
+    "en": "Free 3D motorbike game: squeeze through rush-hour traffic in Jakarta.",
+    "id": "Game motor 3D gratis: nyelip di kemacetan jam pulang kantor di Jakarta.",
+    "ja": "ジャカルタの帰宅ラッシュをバイクですり抜ける無料3Dゲーム。",
+    "ru": "Бесплатная 3D-игра: протискивайтесь на мотоцикле через пробки по Джакарте.",
+    "hi": "मुफ़्त 3D बाइक गेम: जकार्ता के भीड़-भरे ट्रैफ़िक में से निकलें।"
+   },
+   "playlists": [
+    "nyelip",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Dhany Indraswara (INSYNTIVE)",
+    "url": "https://www.dhanyindraswara.com/"
+   },
+   "source": "https://insyntive.com/nyelip/",
+   "license": "https://insyntive.com/nyelip/lisensi.txt",
+   "releasedAt": "2026-12-27",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://insyntive.com/nyelip/aset/og.jpg"
+  },
+  {
+   "slug": "nyelip-bandung",
+   "title": "NYELIP! 2 · Kopo, Bandung",
+   "type": "external",
+   "url": "https://insyntive.com/nyelip/kopo/",
+   "genres": [
+    "driving",
+    "3d"
+   ],
+   "emoji": "🏍️",
+   "accent": "#EA580C",
+   "description": {
+    "en": "Free 3D motorbike game: squeeze through rush-hour traffic in Bandung.",
+    "id": "Game motor 3D gratis: nyelip di kemacetan jam pulang kantor di Bandung.",
+    "ja": "バンドンの帰宅ラッシュをバイクですり抜ける無料3Dゲーム。",
+    "ru": "Бесплатная 3D-игра: протискивайтесь на мотоцикле через пробки по Бандунгу.",
+    "hi": "मुफ़्त 3D बाइक गेम: बांडुंग के भीड़-भरे ट्रैफ़िक में से निकलें।"
+   },
+   "playlists": [
+    "nyelip",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Dhany Indraswara (INSYNTIVE)",
+    "url": "https://www.dhanyindraswara.com/"
+   },
+   "source": "https://insyntive.com/nyelip/",
+   "license": "https://insyntive.com/nyelip/lisensi.txt",
+   "releasedAt": null,
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://insyntive.com/nyelip/aset/og-kopo.jpg"
+  },
+  {
+   "slug": "nyelip-surabaya",
+   "title": "NYELIP! 2 · Surabaya",
+   "type": "external",
+   "url": "https://insyntive.com/nyelip/surabaya/",
+   "genres": [
+    "driving",
+    "3d"
+   ],
+   "emoji": "🏍️",
+   "accent": "#EA580C",
+   "description": {
+    "en": "Free 3D motorbike game: squeeze through rush-hour traffic in Surabaya.",
+    "id": "Game motor 3D gratis: nyelip di kemacetan jam pulang kantor di Surabaya.",
+    "ja": "スラバヤの帰宅ラッシュをバイクですり抜ける無料3Dゲーム。",
+    "ru": "Бесплатная 3D-игра: протискивайтесь на мотоцикле через пробки по Сурабае.",
+    "hi": "मुफ़्त 3D बाइक गेम: सुराबाया के भीड़-भरे ट्रैफ़िक में से निकलें।"
+   },
+   "playlists": [
+    "nyelip",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Dhany Indraswara (INSYNTIVE)",
+    "url": "https://www.dhanyindraswara.com/"
+   },
+   "source": "https://insyntive.com/nyelip/",
+   "license": "https://insyntive.com/nyelip/lisensi.txt",
+   "releasedAt": null,
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://insyntive.com/nyelip/aset/og-surabaya.jpg"
+  },
+  {
+   "slug": "nyelip-medan",
+   "title": "NYELIP! 2 · Medan – Binjai",
+   "type": "external",
+   "url": "https://insyntive.com/nyelip/medan/",
+   "genres": [
+    "driving",
+    "3d"
+   ],
+   "emoji": "🏍️",
+   "accent": "#EA580C",
+   "description": {
+    "en": "Free 3D motorbike game: squeeze through rush-hour traffic in Medan.",
+    "id": "Game motor 3D gratis: nyelip di kemacetan jam pulang kantor di Medan.",
+    "ja": "メダンの帰宅ラッシュをバイクですり抜ける無料3Dゲーム。",
+    "ru": "Бесплатная 3D-игра: протискивайтесь на мотоцикле через пробки по Медану.",
+    "hi": "मुफ़्त 3D बाइक गेम: मेदान के भीड़-भरे ट्रैफ़िक में से निकलें।"
+   },
+   "playlists": [
+    "nyelip",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Dhany Indraswara (INSYNTIVE)",
+    "url": "https://www.dhanyindraswara.com/"
+   },
+   "source": "https://insyntive.com/nyelip/",
+   "license": "https://insyntive.com/nyelip/lisensi.txt",
+   "releasedAt": null,
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://insyntive.com/nyelip/aset/og-medan.jpg"
+  },
+  {
+   "slug": "eyebrow-salon-simulator",
+   "title": "眉毛サロンシミュレーター",
+   "type": "external",
+   "url": "https://oichikonnyaku.com/mayuge/",
+   "genres": [
+    "simulation",
+    "3d"
+   ],
+   "emoji": "✂️",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Catch a stray hair with the tweezers, then pull it free.",
+    "id": "Cabut alis yang berantakan pakai pinset.",
+    "ja": "はみ出た毛をピンセットでつまんで抜こう。",
+    "ru": "Поймайте волосок пинцетом и выдерните его.",
+    "hi": "चिमटी से बिखरा बाल पकड़कर निकालें।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "大市こんにゃく",
+    "url": "https://x.com/oichi_konnyaku"
+   },
+   "source": "https://vibegamer.io/game/eyebrow-salon-simulator",
+   "releasedAt": "2026-11-20",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://oichikonnyaku.com/mayuge/ogp.png",
+   "video": "https://cdn.vibegamer.io/submissions/8fe22540-dc1e-43ab-b2c4-56c676f65b10-eyebrow-salon-simulator-trailer.mp4"
+  },
+  {
+   "slug": "strada-passo-sera",
+   "title": "STRADA — Passo Sera",
+   "type": "external",
+   "url": "https://strada-passo-sera.lexn8.chatgpt.site",
+   "genres": [
+    "driving",
+    "racing",
+    "3d"
+   ],
+   "emoji": "🏔️",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Drive 24 km from an Alpine lake to the Italian coast.",
+    "id": "Berkendara 24 km dari danau Alpen ke pesisir Italia.",
+    "ja": "アルプスの湖からイタリアの海岸まで24kmをドライブ。",
+    "ru": "Проедьте 24 км от альпийского озера до побережья Италии.",
+    "hi": "आल्प्स की झील से इटली के तट तक 24 किमी ड्राइव करें।"
+   },
+   "playlists": [
+    "viral",
+    "top-week",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "LexnLin",
+    "url": "https://x.com/LexnLin"
+   },
+   "source": "https://vibegamer.io/game/strada-passo-sera",
+   "releasedAt": "2026-12-13",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://strada-passo-sera.lexn8.chatgpt.site/strada.png",
+   "video": "https://cdn.vibegamer.io/submissions/e5efaeb1-7e21-4058-967b-cbfaceda44e9-strada-passo-sera-trailer.mp4"
+  },
+  {
+   "slug": "meridian-drive",
+   "title": "Meridian",
+   "type": "external",
+   "url": "https://meridian-drive.basicdough1.chatgpt.site",
+   "genres": [
+    "driving",
+    "simulation",
+    "3d"
+   ],
+   "emoji": "🚙",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Take a blue coupe through Kitano and into the Kasumi Valley.",
+    "id": "Bawa coupe biru melewati Kitano menuju Lembah Kasumi.",
+    "ja": "青いクーペで北野を抜け、霞の谷へ。",
+    "ru": "Проедьте на синем купе через Китано в долину Касуми.",
+    "hi": "नीली कूपे से कितानो होते हुए कासुमी घाटी जाएँ।"
+   },
+   "playlists": [
+    "viral",
+    "top-week",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "MORAX",
+    "url": "https://x.com/Morax_Hub"
+   },
+   "source": "https://vibegamer.io/game/meridian-drive",
+   "releasedAt": "2026-12-13",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://meridian-drive.basicdough1.chatgpt.site/meridian.jpg",
+   "video": "https://cdn.vibegamer.io/submissions/a61565fc-328b-4e10-b534-05501259b6b7-meridian-drive-trailer.mp4"
+  },
+  {
+   "slug": "gta-kanpur",
+   "title": "Bhaukal City",
+   "type": "external",
+   "url": "https://siddhanthkapoor.github.io/kanpur-game/",
+   "genres": [
+    "open-world",
+    "driving",
+    "action"
+   ],
+   "emoji": "🛵",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Ride, drive and outrun the police across an open-world Kanpur, from Kanpur Central to the Ganga Barrage.",
+    "id": "Jelajahi Kanpur dengan dunia terbuka dan kabur dari kejaran polisi.",
+    "ja": "オープンワールドのカーンプルを走り、警察から逃げよう。",
+    "ru": "Открытый мир Канпура: катайтесь и уходите от полиции.",
+    "hi": "खुली दुनिया वाले कानपुर में घूमें और पुलिस से बचें।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "Siddhanth Kapoor",
+    "url": "https://x.com/heySiddhanth"
+   },
+   "source": "https://vibegamer.io/game/gta-kanpur",
+   "releasedAt": "2026-12-26",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://gta-kanpur.pages.dev/ui/preview.jpg",
+   "video": "https://cdn.vibegamer.io/submissions/gta-kanpur-trailer-0756.mp4"
+  },
+  {
+   "slug": "bicycle-kicks",
+   "title": "Bicycle Kicks",
+   "type": "external",
+   "url": "https://bicycle-kicks-e179jl.uat.rive.to/",
+   "genres": [
+    "sports",
+    "football",
+    "multiplayer"
+   ],
+   "emoji": "⚽",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Anime-styled 4v4 park soccer with local 2P, online play, and procedural audio.",
+    "id": "Sepak bola taman 4v4 bergaya anime, 2 pemain lokal dan online.",
+    "ja": "アニメ風の4対4公園サッカー。ローカル2人とオンライン対戦。",
+    "ru": "Дворовый футбол 4×4 в аниме-стиле: локально и онлайн.",
+    "hi": "ऐनिमे शैली का 4v4 पार्क फ़ुटबॉल, लोकल और ऑनलाइन।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "Guido Rosso",
+    "url": "https://x.com/guidorosso"
+   },
+   "source": "https://vibegamer.io/game/bicycle-kicks",
+   "releasedAt": "2026-12-17",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://bicycle-kicks-e179jl.uat.rive.to/card",
+   "video": "https://cdn.vibegamer.io/submissions/0d6f6067-10dc-471d-8d0e-901f1f8bf531-bicycle-kicks-trailer.mp4"
+  },
+  {
+   "slug": "the-day-you-were-born",
+   "title": "The Day You Were Born",
+   "type": "external",
+   "url": "https://www.spawn.co/@robot/the-day-you-were-born",
+   "genres": [
+    "racing",
+    "action",
+    "3d"
+   ],
+   "emoji": "🧬",
+   "accent": "#2563EB",
+   "description": {
+    "en": "One cell, two hundred million rivals, one egg — race to be born.",
+    "id": "Satu sel, 200 juta saingan, satu sel telur: balapan untuk lahir.",
+    "ja": "2億のライバルと1つの卵子を目指すレース。",
+    "ru": "Один из двухсот миллионов: гонка за право родиться.",
+    "hi": "बीस करोड़ प्रतिद्वंद्वी, एक अंडाणु: जन्म की दौड़।"
+   },
+   "playlists": [
+    "viral",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Unknown",
+    "url": null
+   },
+   "source": "https://vibegamer.io/game/the-day-you-were-born",
+   "releasedAt": "2026-12-24",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://www.spawn.co/api/og/box?owner=robot&game=the-day-you-were-born&pic=face&k=1bqv32t",
+   "video": "https://cdn.vibegamer.io/submissions/31ab528c-e8f1-4642-8c3f-e62c869c7cb7-the-day-you-were-born-trailer.mp4"
+  },
+  {
+   "slug": "eyelash-salon-simulator",
+   "title": "まつげサロンシミュレーター",
+   "type": "external",
+   "url": "https://oichikonnyaku.com/matsuge/",
+   "genres": [
+    "simulation",
+    "3d"
+   ],
+   "emoji": "👁️",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Fit extensions one lash at a time, or give your client a lash lift.",
+    "id": "Pasang bulu mata satu per satu atau lakukan lash lift.",
+    "ja": "まつげエクステを一本ずつ、またはまつげパーマ。",
+    "ru": "Наращивайте ресницы по одной или сделайте ламинирование.",
+    "hi": "एक-एक पलक लगाएँ या लैश लिफ़्ट करें।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "大市こんにゃく",
+    "url": "https://x.com/oichi_konnyaku"
+   },
+   "source": "https://vibegamer.io/game/eyelash-salon-simulator",
+   "releasedAt": "2026-11-21",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://oichikonnyaku.com/matsuge/ogp.png",
+   "video": "https://cdn.vibegamer.io/submissions/7644909a-ffcc-4f15-9637-d06350c9f59e-eyelash-salon-simulator-trailer.mp4"
+  },
+  {
+   "slug": "slice-that-fish",
+   "title": "Slice That Fish!",
+   "type": "external",
+   "url": "https://humpy2887.itch.io/slice-that-fish",
+   "genres": [
+    "arcade",
+    "3d",
+    "story"
+   ],
+   "emoji": "🐟",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Two fish stand up on the cutting board and start dancing — and the knife is never far away.",
+    "id": "Dua ikan berjoget di talenan, sementara pisau selalu mengintai.",
+    "ja": "まな板で踊る2匹の魚に包丁が迫る。",
+    "ru": "Две рыбы танцуют на разделочной доске, а нож рядом.",
+    "hi": "चॉपिंग बोर्ड पर नाचती दो मछलियाँ और पास में चाकू।"
+   },
+   "playlists": [
+    "viral"
+   ],
+   "developer": {
+    "name": "Unknown",
+    "url": null
+   },
+   "source": "https://vibegamer.io/game/slice-that-fish",
+   "releasedAt": "2026-12-28",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://img.itch.zone/aW1nLzM1MTEzMTMyLmpwZw==/original/fNYt1k.jpg",
+   "video": "https://cdn.vibegamer.io/submissions/2e861797-0442-4f52-98b5-5e3fa56a0605-slice-that-fish-trailer.mp4"
+  },
+  {
+   "slug": "blind-crest",
+   "title": "Blind Crest",
+   "type": "external",
+   "url": "https://blind-crest.zavrenn.workers.dev/",
+   "genres": [
+    "racing",
+    "simulation",
+    "3d"
+   ],
+   "emoji": "🏍️",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Photorealistic first-person motorcycle road racing against rival No. 27",
+    "id": "Balap motor sudut pandang orang pertama melawan rival nomor 27.",
+    "ja": "一人称視点のバイクレースで27番のライバルと勝負。",
+    "ru": "Мотогонка от первого лица против соперника №27.",
+    "hi": "प्रथम-व्यक्ति बाइक रेस, प्रतिद्वंद्वी नंबर 27 के ख़िलाफ़।"
+   },
+   "playlists": [
+    "viral",
+    "top-week",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Mohamed",
+    "url": "https://x.com/zavrenn"
+   },
+   "source": "https://vibegamer.io/game/blind-crest",
+   "releasedAt": "2026-12-20",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://cdn.vibegamer.io/submissions/90f3c1e3-0dd3-4b9c-9c3d-ab454c66efe3-blind-crest-thumb.webp",
+   "video": "https://cdn.vibegamer.io/submissions/b7771c3b-d560-4403-9014-81e71fa43c44-blind-crest-trailer.mp4"
+  },
+  {
+   "slug": "makeup-simulator",
+   "title": "メイクシミュレーター",
+   "type": "external",
+   "url": "https://oichikonnyaku.com/facemake/",
+   "genres": [
+    "simulation",
+    "3d",
+    "cosy"
+   ],
+   "emoji": "💄",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Give a 3D guest a full-face makeover, from foundation to lashes, and compare it with the bare face.",
+    "id": "Rias wajah 3D lengkap lalu bandingkan dengan wajah polos.",
+    "ja": "3Dのお客様にフルメイクをしてすっぴんと比較。",
+    "ru": "Сделайте полный макияж 3D-гостье и сравните результат.",
+    "hi": "3D मेहमान का पूरा मेकअप करें और तुलना करें।"
+   },
+   "playlists": [
+    "viral"
+   ],
+   "developer": {
+    "name": "大市こんにゃく",
+    "url": "https://x.com/oichi_konnyaku"
+   },
+   "source": "https://vibegamer.io/game/makeup-simulator",
+   "releasedAt": "2026-12-01",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://oichikonnyaku.com/facemake/ogp.png",
+   "video": "https://cdn.vibegamer.io/submissions/07848a7e-9bcc-4592-b04a-4c87f55f8b7a-makeup-simulator-trailer.mp4"
+  },
+  {
+   "slug": "ear-cleaner",
+   "title": "EAR CLEANER",
+   "type": "external",
+   "url": "https://earcleaner.jp/",
+   "genres": [
+    "simulation",
+    "3d",
+    "mobile-friendly"
+   ],
+   "emoji": "👂",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Peer into an ear canal through an endoscope and slowly peel, hook and pull out stubborn plugs of earwax.",
+    "id": "Bersihkan liang telinga pelan-pelan lewat kamera endoskop.",
+    "ja": "内視鏡で耳の中をのぞき、耳あかをゆっくり取ろう。",
+    "ru": "Аккуратно чистите ухо, глядя через эндоскоп.",
+    "hi": "एंडोस्कोप से देखते हुए कान धीरे-धीरे साफ़ करें।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "kitakitastar",
+    "url": "https://x.com/kitakitastar"
+   },
+   "source": "https://vibegamer.io/game/ear-cleaner",
+   "releasedAt": "2026-11-27",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://earcleaner.jp/og2.jpg"
+  },
+  {
+   "slug": "minus-34",
+   "title": "−34°",
+   "type": "external",
+   "url": "https://imperatoranton.github.io/severny-les/minus-34.html",
+   "genres": [
+    "driving",
+    "racing",
+    "simulation"
+   ],
+   "emoji": "❄️",
+   "accent": "#2563EB",
+   "description": {
+    "en": "First-person night winter rally through a snow-covered pine forest from inside a classic 90s cockpit.",
+    "id": "Reli malam musim dingin menembus hutan pinus bersalju.",
+    "ja": "雪の松林を駆ける一人称ナイトラリー。",
+    "ru": "Ночное зимнее ралли по заснеженному сосновому лесу.",
+    "hi": "बर्फ़ीले जंगल में रात की विंटर रैली।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "imperatoranton",
+    "url": null
+   },
+   "source": "https://vibegamer.io/game/minus-34",
+   "releasedAt": "2026-12-23",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://cdn.vibegamer.io/submissions/34b1395c-66d3-48a5-bcd6-1f7a705e9bba-minus-34-thumb.webp",
+   "video": "https://cdn.vibegamer.io/submissions/559f67c6-8df9-4a13-81fb-733d5893038b-minus-34-trailer.mp4"
+  },
+  {
+   "slug": "mosquito",
+   "title": "Mosquito",
+   "type": "external",
+   "url": "https://spawn.co/@robot/mosquito",
+   "genres": [
+    "simulation",
+    "action",
+    "3d"
+   ],
+   "emoji": "🦟",
+   "accent": "#2563EB",
+   "description": {
+    "en": "One summer night as a mosquito: slip inside, drink your fill, and escape before the hand falls",
+    "id": "Jadi nyamuk semalam: menyelinap, minum, dan kabur sebelum ditepok.",
+    "ja": "蚊になって忍び込み、血を吸い、叩かれる前に逃げろ。",
+    "ru": "Станьте комаром: проберитесь, напейтесь и улетите.",
+    "hi": "मच्छर बनें: घुसें, ख़ून पिएँ और थप्पड़ से पहले भागें।"
+   },
+   "playlists": [
+    "viral"
+   ],
+   "developer": {
+    "name": "Unknown",
+    "url": null
+   },
+   "source": "https://vibegamer.io/game/mosquito",
+   "releasedAt": "2026-12-24",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://www.spawn.co/api/og/box?owner=robot&game=mosquito&k=1s7zok6",
+   "video": "https://cdn.vibegamer.io/submissions/53502fe1-5224-4448-aa95-de140e47343b-mosquito-trailer.mp4"
+  },
+  {
+   "slug": "tashkent-drive",
+   "title": "Tashkent Drive",
+   "type": "external",
+   "url": "https://tashkentdrive.com/en",
+   "genres": [
+    "driving",
+    "racing",
+    "3d"
+   ],
+   "emoji": "🚕",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Drive, work a taxi shift, race and walk through a 3D Tashkent with traffic police, fines, a driving test and a story.",
+    "id": "Nyetir, jadi sopir taksi, balapan, dan jalan kaki di Tashkent 3D.",
+    "ja": "3Dのタシケントで運転、タクシー、レース、散歩。",
+    "ru": "Водите, работайте в такси и гуляйте по 3D-Ташкенту.",
+    "hi": "3D ताशकंद में गाड़ी चलाएँ, टैक्सी चलाएँ और घूमें।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "Unknown",
+    "url": null
+   },
+   "source": "https://vibegamer.io/game/tashkent-drive",
+   "releasedAt": "2026-12-23",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://tashkentdrive.com/tashkent-drive-card-en.jpg",
+   "video": "https://cdn.vibegamer.io/submissions/9f9392f8-4232-469d-bfdd-2283e5d81dcf-tashkent-drive-trailer.mp4"
+  },
+  {
+   "slug": "gali-gali",
+   "title": "Gali Gali",
+   "type": "external",
+   "url": "https://gali-gali-market.vercel.app/",
+   "genres": [
+    "driving",
+    "open-world",
+    "3d"
+   ],
+   "emoji": "🛵",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Ride a scooter through a crowded market and pick up courier jobs along the way.",
+    "id": "Naik skuter menembus pasar ramai sambil ambil orderan kurir.",
+    "ja": "混雑した市場をスクーターで走り、配達をこなそう。",
+    "ru": "Гоняйте на скутере по рынку и берите заказы курьера.",
+    "hi": "भीड़ वाले बाज़ार में स्कूटर चलाकर कूरियर का काम करें।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "Dennison Bertram",
+    "url": "https://x.com/DennisonBertram"
+   },
+   "source": "https://vibegamer.io/game/gali-gali",
+   "releasedAt": "2026-12-12",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://gali-media.slopchive.com/pack/b4fcb64a58286d8678b89492af8c7aa8cc9762592dd08435ac463096f3a44a9a/poster-wide.webp",
+   "video": "https://cdn.vibegamer.io/submissions/d9d77db5-ccc4-4b4b-a7cf-329b29f90184-gali-gali-trailer.mp4"
+  },
+  {
+   "slug": "humans-only",
+   "title": "Human Customers Only",
+   "type": "external",
+   "url": "https://asobi-lounge.com/humans-only",
+   "genres": [
+    "horror",
+    "3d",
+    "simulation"
+   ],
+   "emoji": "🏪",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Spot non-human customers during a 3D late-night convenience store shift using five escalating rules.",
+    "id": "Kenali pelanggan bukan manusia saat shift malam di minimarket.",
+    "ja": "深夜のコンビニで人間でない客を見抜け。",
+    "ru": "Распознавайте нелюдей в ночную смену в магазине.",
+    "hi": "रात की शिफ़्ट में ग़ैर-इंसान ग्राहकों को पहचानें।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "ZANGE",
+    "url": "https://x.com/GeZAN477888"
+   },
+   "source": "https://vibegamer.io/game/humans-only",
+   "releasedAt": "2026-12-17",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://asobi-lounge.com/og/humans-only.png"
+  },
+  {
+   "slug": "sakura-dental-studio",
+   "title": "歯の歯石をとるゲーム",
+   "type": "external",
+   "url": "https://sakura-dental-studio.pages.dev/",
+   "genres": [
+    "simulation",
+    "3d",
+    "mobile-friendly"
+   ],
+   "emoji": "🦷",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Crack hardened tartar, scrub coffee stains, and polish 3D teeth across 12 zones using five dental tools.",
+    "id": "Bersihkan karang gigi dan noda kopi di model gigi 3D.",
+    "ja": "3Dの歯の歯石とコーヒー汚れをきれいにしよう。",
+    "ru": "Удаляйте зубной камень и налёт на 3D-зубах.",
+    "hi": "3D दाँतों से टार्टर और दाग़ साफ़ करें।"
+   },
+   "playlists": [
+    "viral"
+   ],
+   "developer": {
+    "name": "ドクターK@歯石取るゲーム",
+    "url": "https://x.com/shisekiippai"
+   },
+   "source": "https://vibegamer.io/game/sakura-dental-studio",
+   "releasedAt": "2026-12-22",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://shisekigame.com/ogp.png?v=2"
+  },
+  {
+   "slug": "make-a-banh-mi",
+   "title": "Make a Bánh Mì",
+   "type": "external",
+   "url": "https://makeabanhmi.org/vi",
+   "genres": [
+    "cosy",
+    "simulation",
+    "sandbox"
+   ],
+   "emoji": "🥖",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Craft a custom Vietnamese bánh mì, draw a chili-sauce heart, and hide a secret note inside a playable gift link.",
+    "id": "Racik bánh mì Vietnam sendiri lalu selipkan pesan rahasia.",
+    "ja": "自分だけのバインミーを作り、秘密のメモを隠そう。",
+    "ru": "Соберите свой бань-ми и спрячьте секретную записку.",
+    "hi": "अपना बान-मी बनाएँ और उसमें गुप्त संदेश छिपाएँ।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "Bánh Mì Post",
+    "url": null
+   },
+   "source": "https://vibegamer.io/game/make-a-b-nh-m-b-nh-m-post",
+   "releasedAt": "2026-12-22",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://img.makeabanhmi.org/s_664r364k541b3p/share-vi.17c7af2e51.jpg",
+   "video": "https://cdn.vibegamer.io/submissions/9cd29ac6-efbc-4d24-9de3-7e5649a61cce-make-a-b-nh-m-b-nh-m-post-trailer.mp4"
+  },
+  {
+   "slug": "aegis-flight",
+   "title": "AEGIS",
+   "type": "external",
+   "url": "https://aegis.mnimiy.com",
+   "genres": [
+    "flight",
+    "action",
+    "open-world"
+   ],
+   "emoji": "🚀",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Lift off in a powered suit and thread the city skyline with boosts, loops and barrel rolls.",
+    "id": "Terbang dengan baju bertenaga, meliuk di antara gedung kota.",
+    "ja": "パワードスーツで高層ビルの間を飛び回ろう。",
+    "ru": "Летайте в силовом костюме между небоскрёбами.",
+    "hi": "पावर सूट पहनकर इमारतों के बीच उड़ें।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "Mnilax",
+    "url": "https://x.com/Mnilax"
+   },
+   "source": "https://vibegamer.io/game/aegis-flight",
+   "releasedAt": null,
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://aegis.mnimiy.com/poster-ignition.jpg",
+   "video": "https://cdn.vibegamer.io/submissions/f588a81d-2467-42e9-869b-db700d6b9e67-aegis-flight-trailer.mp4"
+  },
+  {
+   "slug": "muterin-jakarta",
+   "title": "Muterin Jakarta",
+   "type": "external",
+   "url": "https://siapkerjadong.com/muterinjakarta",
+   "genres": [
+    "driving",
+    "open-world",
+    "multiplayer"
+   ],
+   "emoji": "🛺",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Drive all of Jakarta in your browser — bajaj, ojol, angkot and 42 vehicles, with other players on the road.",
+    "id": "Keliling Jakarta di browser: bajaj, ojol, angkot, dan 42 kendaraan.",
+    "ja": "ブラウザでジャカルタを走ろう。42種の乗り物。",
+    "ru": "Катайтесь по Джакарте: 42 вида транспорта.",
+    "hi": "पूरा जकार्ता घूमें: 42 वाहन और दूसरे खिलाड़ी।"
+   },
+   "playlists": [
+    "viral",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Unknown",
+    "url": null
+   },
+   "source": "https://vibegamer.io/game/muterin-jakarta",
+   "releasedAt": "2026-12-24",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://siapkerjadong.com/muterinjakarta/og-image.jpg",
+   "video": "https://cdn.vibegamer.io/submissions/9e207f8f-6eca-42b9-b04c-9220ae2f53ca-muterin-jakarta-trailer.mp4"
+  },
+  {
+   "slug": "treeline-downhill",
+   "title": "Treeline Downhill",
+   "type": "external",
+   "url": "https://lch-games.itch.io/treeline-downhill",
+   "genres": [
+    "racing",
+    "sports",
+    "3d"
+   ],
+   "emoji": "🚵",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Helmet-cam mountain biking flat out through the pines on real French peaks.",
+    "id": "Sepeda gunung kamera helm, ngebut menembus hutan pinus.",
+    "ja": "ヘルメット視点で松林を全開ダウンヒル。",
+    "ru": "Даунхилл от первого лица через сосновый лес.",
+    "hi": "हेलमेट कैम से जंगल में तेज़ माउंटेन बाइकिंग।"
+   },
+   "playlists": [
+    "viral",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Unknown",
+    "url": null
+   },
+   "source": "https://vibegamer.io/game/treeline-downhill",
+   "releasedAt": "2026-12-18",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://img.itch.zone/aW1nLzM1MDc3NjkzLnBuZw==/original/VhxNax.png",
+   "video": "https://cdn.vibegamer.io/submissions/69923ec2-45c0-45f9-b5b0-ec7dd1b3c908-treeline-downhill-trailer.mp4"
+  },
+  {
+   "slug": "aussie-outback-4x4",
+   "title": "Aussie Outback 4x4",
+   "type": "external",
+   "url": "https://rust4x4.com/",
+   "genres": [
+    "3d",
+    "racing"
+   ],
+   "emoji": "🚙",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Off-roading in the Australian bush on the author's own Rust + WebGPU engine: mud, creek crossings, rock crawling, diff locks, tyre pressure and dynamic weather",
+    "id": "Off-road di semak Australia: lumpur, sungai, dan bebatuan.",
+    "ja": "オーストラリアの原野で本格オフロード。",
+    "ru": "Бездорожье в австралийском буше: грязь и броды.",
+    "hi": "ऑस्ट्रेलिया के जंगल में ऑफ़-रोडिंग।"
+   },
+   "playlists": [
+    "viral",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "SamGCoder",
+    "url": "https://x.com/SamGCoder"
+   },
+   "source": "https://vibegamer.io/game/aussie-outback-4x4",
+   "releasedAt": "2026-11-14",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://cdn.vibegamer.io/submissions/75e15ca6-ad40-4daf-bcf1-82542fe68897-aussie-outback-4x4-thumb.webp",
+   "video": "https://cdn.vibegamer.io/submissions/9312fb77-6b30-4803-9dbf-5428f8e26ed1-aussie-outback-4x4-trailer.mp4"
+  },
+  {
+   "slug": "body-cam",
+   "title": "BODY-CAM",
+   "type": "external",
+   "url": "https://tesana.com/game/body-cam",
+   "genres": [
+    "fps",
+    "shooter",
+    "3d",
+    "multiplayer"
+   ],
+   "emoji": "🎥",
+   "accent": "#2563EB",
+   "description": {
+    "en": "A realistic body-camera police shooter: serve a warrant at 1147 Elm St. and clear a run-down house room by room with your squad. The most-played game on Tesana this week.",
+    "id": "Game tembak-menembak polisi dengan tampilan kamera badan.",
+    "ja": "ボディカメラ視点のポリスシューター。",
+    "ru": "Полицейский шутер с видом нагрудной камеры.",
+    "hi": "बॉडी-कैम दृश्य वाला पुलिस शूटर।"
+   },
+   "playlists": [
+    "viral",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Juicer",
+    "url": null
+   },
+   "source": "https://vibegamer.io/game/body-cam",
+   "releasedAt": "2026-10-19",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://tesana.com/cdn-cgi/image/width=1200,height=630,fit=cover,format=jpeg,quality=85/https://cdn.tesana.ai/one-tap/media/game_posters/2026/09/27/juicer-body-cam.webp",
+   "video": "https://cdn.vibegamer.io/submissions/0e709387-964f-4664-a793-878d2371a564-body-cam-trailer.mp4"
+  },
+  {
+   "slug": "blackridge-rock-crawler",
+   "title": "Blackridge Rock Crawler",
+   "type": "external",
+   "url": "https://rock-crawler-devils-ridge-4wd.hoohuungyii.chatgpt.site/",
+   "genres": [
+    "simulation",
+    "driving",
+    "3d"
+   ],
+   "emoji": "🪨",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Crawl across six rugged off-road trails in Blackridge National Park with 4H/4L/Crawl gearing, diff locks, tire pressure, and winching.",
+    "id": "Taklukkan 6 jalur off-road berbatu dengan diff lock dan winch.",
+    "ja": "6つの岩場コースをクロール走行で攻略。",
+    "ru": "Шесть сложных трасс для рок-краулинга.",
+    "hi": "छह कठिन ऑफ़-रोड रास्ते पार करें।"
+   },
+   "playlists": [
+    "viral",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "hoohuungyii",
+    "url": null
+   },
+   "source": "https://vibegamer.io/game/blackridge-rock-crawler",
+   "releasedAt": "2026-12-21",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://cdn.vibegamer.io/submissions/efbd0cbd-7755-4934-87cd-39699aa34c3a-blackridge-rock-crawler-thumb.webp",
+   "video": "https://cdn.vibegamer.io/submissions/c8bbbcfe-1365-49e4-ad8e-de16af54c520-blackridge-rock-crawler-trailer.mp4"
+  },
+  {
+   "slug": "no-flat-ground",
+   "title": "No Flat Ground",
+   "type": "external",
+   "url": "https://split82.itch.io/no-flat-ground",
+   "genres": [
+    "racing",
+    "simulation",
+    "sports"
+   ],
+   "emoji": "🚵",
+   "accent": "#2563EB",
+   "description": {
+    "en": "First-person 3D urban downhill mountain bike race down the stone steps and narrow alleys of Genoa",
+    "id": "Balap downhill di tangga batu dan gang sempit Genoa.",
+    "ja": "ジェノバの石段と路地を下るレース。",
+    "ru": "Городской даунхилл по лестницам Генуи.",
+    "hi": "जेनोआ की सीढ़ियों और गलियों में डाउनहिल रेस।"
+   },
+   "playlists": [
+    "viral",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Jan “Split” Ilavsky",
+    "url": "https://x.com/Split82"
+   },
+   "source": "https://vibegamer.io/game/no-flat-ground",
+   "releasedAt": "2026-12-16",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://img.itch.zone/aW1nLzM0MDUxODY0LnBuZw==/original/zeHOvp.png",
+   "video": "https://cdn.vibegamer.io/submissions/5c8634bb-c0a0-4c0b-bffc-8033c188eba2-no-flat-ground-trailer.mp4"
+  },
+  {
+   "slug": "puerto-vertical",
+   "title": "Puerto Vertical",
+   "type": "external",
+   "url": "https://extreme.pplx.app",
+   "genres": [
+    "racing",
+    "3d",
+    "sports"
+   ],
+   "emoji": "🚲",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Drop into Valparaíso's hills on a downhill bike — 1.82 km, 230 m of vertical and nine jumps through a real Chilean port city.",
+    "id": "Turuni bukit Valparaíso: 1,82 km dan 9 lompatan.",
+    "ja": "バルパライソの丘を下る。9つのジャンプ。",
+    "ru": "Спуск по холмам Вальпараисо с 9 трамплинами.",
+    "hi": "वालपाराइसो की पहाड़ियों से नौ जंप वाली उतराई।"
+   },
+   "playlists": [
+    "viral",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Unknown",
+    "url": null
+   },
+   "source": "https://vibegamer.io/game/puerto-vertical",
+   "releasedAt": "2026-12-18",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://cdn.vibegamer.io/submissions/e1cdce51-2395-450e-983e-09f7d0c88154-puerto-vertical-thumb.jpg",
+   "video": "https://cdn.vibegamer.io/submissions/7a0d944e-2642-4d50-adeb-3f138f3ac48c-puerto-vertical-trailer.mp4"
+  },
+  {
+   "slug": "low-sun-longboard",
+   "title": "Low Sun Longboard",
+   "type": "external",
+   "url": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA",
+   "genres": [
+    "racing",
+    "sports",
+    "3d"
+   ],
+   "emoji": "🛹",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Tuck past 70 mph and carve gloved Coleman slides down a sunlit coastal canyon to beat Nico to the sea.",
+    "id": "Meluncur dengan longboard di ngarai pesisir saat senja.",
+    "ja": "夕日の海岸峡谷をロングボードで滑走。",
+    "ru": "Мчитесь на лонгборде по прибрежному каньону.",
+    "hi": "तटीय घाटी में लॉन्गबोर्ड से तेज़ सफ़र।"
+   },
+   "playlists": [
+    "viral",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Brandon Galang",
+    "url": "https://x.com/brandongalang"
+   },
+   "source": "https://vibegamer.io/game/low-sun-longboard",
+   "releasedAt": "2026-12-22",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://cdn.vibegamer.io/submissions/e00038c2-6c6e-44f1-9d04-920c79a28829-low-sun-longboard-thumb.webp",
+   "video": "https://cdn.vibegamer.io/submissions/4e229660-721f-45d7-b2e0-f2e20634bcdb-low-sun-longboard-trailer.mp4"
+  },
+  {
+   "slug": "last-light",
+   "title": "Last Light",
+   "type": "external",
+   "url": "https://play-last-light.kumodeckreview.chatgpt.site/",
+   "genres": [
+    "shooter",
+    "horror",
+    "3d"
+   ],
+   "emoji": "🧟",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Fight through waves of zombies down a sunlit Manhattan avenue in a WebGPU third-person survival shooter.",
+    "id": "Bertahan dari gelombang zombi di jalanan Manhattan.",
+    "ja": "マンハッタンでゾンビの波を生き延びろ。",
+    "ru": "Отбивайте волны зомби на Манхэттене.",
+    "hi": "मैनहटन में ज़ॉम्बी की लहरों से लड़ें।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "kumodeckreview",
+    "url": null
+   },
+   "source": "https://vibegamer.io/game/last-light",
+   "releasedAt": "2026-12-11",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://cdn.vibegamer.io/submissions/9a58413c-ed59-4d96-858e-84b615ba79ad-last-light-thumb.webp",
+   "video": "https://cdn.vibegamer.io/submissions/4abcae1c-28bb-42c8-9358-100231e7108e-last-light-trailer.mp4"
+  },
+  {
+   "slug": "tokyo-subway-sim",
+   "title": "Tokyo Subway Simulator",
+   "type": "external",
+   "url": "https://tokyo-subway-sim-13r.virtualreality602693.chatgpt.site/",
+   "genres": [
+    "simulation",
+    "driving",
+    "3d"
+   ],
+   "emoji": "🚇",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Ride or drive 3D subway trains across 13 fictionalized Tokyo metro lines with live-tracked services, full cab controls, and five camera views.",
+    "id": "Kemudikan kereta bawah tanah 3D di 13 jalur ala Tokyo.",
+    "ja": "13路線の地下鉄を3Dで運転。",
+    "ru": "Водите поезда метро на 13 линиях в духе Токио.",
+    "hi": "टोक्यो जैसी 13 लाइनों पर सबवे ट्रेन चलाएँ।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "Nameiseuforico",
+    "url": "https://x.com/Nameiseuforico"
+   },
+   "source": "https://vibegamer.io/game/tokyo-subway-sim",
+   "releasedAt": "2026-12-11",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://tokyo-subway-sim-13r.virtualreality602693.chatgpt.site/art/photo/G.webp",
+   "video": "https://cdn.vibegamer.io/submissions/6cabb6b4-1785-4e05-aff0-a8633e51508e-tokyo-subway-sim-trailer.mp4"
+  },
+  {
+   "slug": "skyline-run",
+   "title": "Skyline Run",
+   "type": "external",
+   "url": "https://skyline-run.basicdough1.chatgpt.site",
+   "genres": [
+    "driving",
+    "simulation",
+    "3d"
+   ],
+   "emoji": "🌆",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Start a Mustang in the parking lot and merge onto the Akari Expressway.",
+    "id": "Nyalakan Mustang dan masuk ke jalan tol Akari.",
+    "ja": "マスタングで高速道路へ合流しよう。",
+    "ru": "Заведите «Мустанг» и выезжайте на скоростное шоссе.",
+    "hi": "मस्टैंग स्टार्ट कर एक्सप्रेसवे पर उतरें।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "MORAX",
+    "url": "https://x.com/Morax_Hub"
+   },
+   "source": "https://vibegamer.io/game/skyline-run",
+   "releasedAt": "2026-12-14",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://cdn.vibegamer.io/submissions/96f58cd6-5704-481c-bec6-c063c4eb5fe7-skyline-run-thumb.webp",
+   "video": "https://cdn.vibegamer.io/submissions/53f68869-0283-42d2-893c-65639515693e-skyline-run-trailer.mp4"
+  },
+  {
+   "slug": "formula-racer",
+   "title": "Formula Racer",
+   "type": "external",
+   "url": "https://formula.mindblown.ai/",
+   "genres": [
+    "racing",
+    "driving",
+    "3d"
+   ],
+   "emoji": "🏎️",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Brake for the red-and-white kerbs, then open the throttle under the lights of Las Vegas.",
+    "id": "Rem di kerb merah-putih lalu gas penuh di bawah lampu Las Vegas.",
+    "ja": "ラスベガスの夜を駆けるフォーミュラレース。",
+    "ru": "Формульная гонка под огнями Лас-Вегаса.",
+    "hi": "लास वेगास की रोशनी में फ़ॉर्मूला रेस।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "Mindblown",
+    "url": "https://x.com/mindblown_ai"
+   },
+   "source": "https://vibegamer.io/game/formula-racer",
+   "releasedAt": "2026-12-12",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://formula.mindblown.ai/thumb.webp",
+   "video": "https://cdn.vibegamer.io/submissions/c66a9f61-0f55-4474-941b-24bb522502ea-formula-racer-trailer.mp4"
+  },
+  {
+   "slug": "horizon-drive",
+   "title": "Horizon Drive",
+   "type": "external",
+   "url": "https://vuyp.github.io/horizon-drive/",
+   "genres": [
+    "driving",
+    "simulation",
+    "3d"
+   ],
+   "emoji": "🌲",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Take a red sports coupe through pine forests, rain and nightfall on an endless alpine highway.",
+    "id": "Nyetir coupe merah di jalan Alpen tanpa ujung, hujan dan malam.",
+    "ja": "雨や夜の果てしないアルプスの道をドライブ。",
+    "ru": "Бесконечное альпийское шоссе: лес, дождь и ночь.",
+    "hi": "बारिश और रात में अंतहीन पहाड़ी हाईवे पर ड्राइव।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "leo 🐾",
+    "url": "https://x.com/synthwavedd"
+   },
+   "source": "https://vibegamer.io/game/horizon-drive",
+   "releasedAt": "2026-11-27",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://cdn.vibegamer.io/submissions/2849f5f3-869d-431d-a0f0-bf4d691a202e-horizon-drive-thumb.webp",
+   "video": "https://cdn.vibegamer.io/submissions/3ce27ad8-fe23-4ae6-b972-e6a175052f6d-horizon-drive-trailer.mp4"
+  },
+  {
+   "slug": "sorpasso",
+   "title": "Sorpasso",
+   "type": "external",
+   "url": "https://sorpasso.club/",
+   "genres": [
+    "driving",
+    "simulation",
+    "3d"
+   ],
+   "emoji": "🛣️",
+   "accent": "#2563EB",
+   "description": {
+    "en": "Drive from city to city or follow an unfamiliar road in Free Explore.",
+    "id": "Berkendara antarkota atau jelajah bebas jalan yang belum dikenal.",
+    "ja": "街から街へ、または自由に知らない道を走ろう。",
+    "ru": "Езжайте из города в город или исследуйте свободно.",
+    "hi": "शहर से शहर जाएँ या अनजान सड़क खोजें।"
+   },
+   "playlists": [
+    "viral",
+    "top-week"
+   ],
+   "developer": {
+    "name": "Arya Manjaramkar",
+    "url": "https://x.com/aryagm01"
+   },
+   "source": "https://vibegamer.io/game/sorpasso",
+   "releasedAt": "2026-12-21",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://sorpasso.club/assets/og_sorpasso_canyon_1200x630.b842b26562.jpg",
+   "video": "https://cdn.vibegamer.io/submissions/d5979a4e-b466-4475-951f-e662a74e0c2e-sorpasso-trailer.mp4"
+  }
+ ]
+}
