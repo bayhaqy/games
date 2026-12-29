@@ -1,16 +1,6 @@
 {
  "playlists": [
   {
-   "id": "originals",
-   "name": {
-    "en": "Bayhaqy Originals",
-    "id": "Karya Bayhaqy",
-    "ja": "オリジナル",
-    "ru": "Игры Bayhaqy",
-    "hi": "Bayhaqy के गेम"
-   }
-  },
-  {
    "id": "nyelip",
    "name": {
     "en": "NYELIP!",
@@ -70,9 +60,7 @@
     "ru": "Натяните рогатку, запускайте птиц и уничтожьте всех свиней. 5 уровней с деревом и камнем.",
     "hi": "गुलेल खींचें, पक्षी छोड़ें और सभी सूअरों को हराएँ। लकड़ी और पत्थर की बाधाओं वाले 5 स्तर।"
    },
-   "playlists": [
-    "originals"
-   ],
+   "playlists": [],
    "developer": {
     "name": "Achmad Bayhaqy",
     "url": "https://github.com/bayhaqy"
@@ -109,9 +97,7 @@
     "ru": "Вечная классика. 10 уровней с разными целями: линии, очки, выживание.",
     "hi": "सदाबहार क्लासिक। अलग-अलग लक्ष्यों वाले 10 स्तर: लाइनें साफ़ करें, अंक बनाएँ, टिके रहें।"
    },
-   "playlists": [
-    "originals"
-   ],
+   "playlists": [],
    "developer": {
     "name": "Achmad Bayhaqy",
     "url": "https://github.com/bayhaqy"
@@ -148,9 +134,7 @@
     "ru": "Нажимайте, чтобы лететь между труб. 10 уровней с подвижными проёмами.",
     "hi": "पाइपों के बीच से उड़ने के लिए टैप करें। हिलते रास्तों वाले 10 स्तर।"
    },
-   "playlists": [
-    "originals"
-   ],
+   "playlists": [],
    "developer": {
     "name": "Achmad Bayhaqy",
     "url": "https://github.com/bayhaqy"
@@ -187,9 +171,7 @@
     "ru": "Сдвигайте и объединяйте плитки от 128 до 65536. 10 уровней.",
     "hi": "टाइलें खिसकाकर जोड़ें, 128 से 65536 तक पहुँचें। 10 स्तर।"
    },
-   "playlists": [
-    "originals"
-   ],
+   "playlists": [],
    "developer": {
     "name": "Achmad Bayhaqy",
     "url": "https://github.com/bayhaqy"
@@ -226,9 +208,7 @@
     "ru": "Точно укладывайте блоки и стройте самую высокую башню. 10 уровней.",
     "hi": "ब्लॉक सटीक रखकर सबसे ऊँची मीनार बनाएँ। 10 स्तर।"
    },
-   "playlists": [
-    "originals"
-   ],
+   "playlists": [],
    "developer": {
     "name": "Achmad Bayhaqy",
     "url": "https://github.com/bayhaqy"
@@ -265,9 +245,7 @@
     "ru": "Проведите мяч через цветные препятствия, совпадая по цвету. 10 уровней.",
     "hi": "रंगीन बाधाओं से गेंद को ऊपर ले जाएँ, रंग मिलाएँ। 10 स्तर।"
    },
-   "playlists": [
-    "originals"
-   ],
+   "playlists": [],
    "developer": {
     "name": "Achmad Bayhaqy",
     "url": "https://github.com/bayhaqy"
@@ -304,9 +282,7 @@
     "ru": "Бегалка, где касание меняет гравитацию. Продержитесь от 30 до 180 секунд.",
     "hi": "एक अनोखा रनर: एक टैप से गुरुत्वाकर्षण पलटता है। 10 स्तरों में 30 से 180 सेकंड टिकें।"
    },
-   "playlists": [
-    "originals"
-   ],
+   "playlists": [],
    "developer": {
     "name": "Achmad Bayhaqy",
     "url": "https://github.com/bayhaqy"
@@ -1572,6 +1548,196 @@
    "history": [],
    "image": "https://sorpasso.club/assets/og_sorpasso_canyon_1200x630.b842b26562.jpg",
    "video": "https://cdn.vibegamer.io/submissions/d5979a4e-b466-4475-951f-e662a74e0c2e-sorpasso-trailer.mp4"
+  },
+  {
+   "slug": "last-light-kayak",
+   "title": "Last Light (Sea Kayak)",
+   "type": "external",
+   "url": "https://ashutoshai.com/showcase/d/build-3d-game-with-perplexity-computer-astra-6-3",
+   "genres": [
+    "racing",
+    "sports",
+    "3d"
+   ],
+   "emoji": "🛶",
+   "accent": "#0E7490",
+   "description": {
+    "en": "3D sea kayak race with three stages, wildlife rescues and an endless run.",
+    "id": "Balap kayak laut 3D: tiga stage, penyelamatan satwa, dan mode endless.",
+    "ja": "3ステージとエンドレスの3Dシーカヤックレース。",
+    "ru": "3D-гонка на морском каяке: три этапа и бесконечный режим.",
+    "hi": "तीन चरण और एंडलेस मोड वाली 3D सी कयाक रेस।"
+   },
+   "playlists": [],
+   "developer": {
+    "name": "Ashutosh Shrivastava",
+    "url": "https://github.com/ASHR12"
+   },
+   "source": "https://ashutoshai.com/showcase/d/build-3d-game-with-perplexity-computer-astra-6-3",
+   "releasedAt": "2026-12-28",
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://ashutoshai.com/showcase/media/build-3d-game-with-perplexity-computer-astra-6-3/og.jpg"
+  },
+  {
+   "slug": "javaden",
+   "title": "Javaden",
+   "type": "external",
+   "url": "https://javaden.web.id/",
+   "genres": [
+    "simulation",
+    "driving",
+    "3d"
+   ],
+   "emoji": "🚆",
+   "accent": "#1D4ED8",
+   "description": {
+    "en": "3D train simulator of Java: walk the platforms and drive commuter or long-distance trains.",
+    "id": "Simulator kereta api Jawa 3D: jelajahi peron dan kemudikan KRL sampai KA jarak jauh.",
+    "ja": "ジャワ島の3D鉄道シミュレーター。",
+    "ru": "3D-симулятор поездов острова Ява.",
+    "hi": "जावा की 3D ट्रेन सिम्युलेटर।"
+   },
+   "playlists": [
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Nekodan Haruno",
+    "url": null
+   },
+   "source": "https://javaden.web.id/",
+   "releasedAt": null,
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "assets/shots/javaden.png"
+  },
+  {
+   "slug": "jalur-touring",
+   "title": "Jalur Touring",
+   "type": "external",
+   "url": "https://jalurtouring.santodesign.id/",
+   "genres": [
+    "driving",
+    "open-world",
+    "3d"
+   ],
+   "emoji": "🏍️",
+   "accent": "#15803D",
+   "description": {
+    "en": "Motorbike touring across Indonesia, starting from Ciwidey tea fields to Cidaun beach.",
+    "id": "Touring motor keliling Indonesia, dari kebun teh Ciwidey sampai Pantai Cidaun.",
+    "ja": "インドネシアをバイクで旅するツーリングゲーム。",
+    "ru": "Мотопутешествие по Индонезии.",
+    "hi": "इंडोनेशिया में बाइक टूरिंग।"
+   },
+   "playlists": [
+    "indonesia"
+   ],
+   "developer": {
+    "name": "santodesign.id",
+    "url": "https://jalurtouring.santodesign.id/"
+   },
+   "source": "https://jalurtouring.santodesign.id/",
+   "releasedAt": null,
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://jalurtouring.santodesign.id/data/banner.jpg"
+  },
+  {
+   "slug": "ikn-nusantara",
+   "title": "IKN Nusantara in 3D",
+   "type": "external",
+   "url": "https://ikn.kelanaplay.com/",
+   "genres": [
+    "open-world",
+    "simulation",
+    "3d"
+   ],
+   "emoji": "🏛️",
+   "accent": "#B45309",
+   "description": {
+    "en": "Explore Indonesia's planned capital in 3D at true scale: walk, run and drive.",
+    "id": "Jelajahi IKN Nusantara dalam 3D skala asli: jalan, lari, dan berkendara.",
+    "ja": "インドネシアの新首都を実寸大の3Dで探索。",
+    "ru": "Исследуйте новую столицу Индонезии в 3D.",
+    "hi": "इंडोनेशिया की नई राजधानी को 3D में घूमें।"
+   },
+   "playlists": [
+    "indonesia"
+   ],
+   "developer": {
+    "name": "KelanaPlay",
+    "url": "https://ikn.kelanaplay.com/"
+   },
+   "source": "https://ikn.kelanaplay.com/",
+   "releasedAt": null,
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "assets/shots/ikn.png"
+  },
+  {
+   "slug": "kejar-setoran",
+   "title": "Kejar Setoran",
+   "type": "external",
+   "url": "https://insyntive.com/kejarsetoran/",
+   "genres": [
+    "racing",
+    "driving",
+    "3d",
+    "multiplayer"
+   ],
+   "emoji": "🚌",
+   "accent": "#C2410C",
+   "description": {
+    "en": "3D bus race on Indonesian highways: fight for passengers, with telolet horns.",
+    "id": "Balap bis 3D: rebutan penumpang lawan PO Sebelah, lengkap dengan klakson telolet.",
+    "ja": "インドネシアの道路で乗客を奪い合う3Dバスレース。",
+    "ru": "3D-гонки автобусов по дорогам Индонезии.",
+    "hi": "इंडोनेशियाई हाईवे पर 3D बस रेस।"
+   },
+   "playlists": [
+    "indonesia"
+   ],
+   "developer": {
+    "name": "INSYNTIVE",
+    "url": "https://insyntive.com/"
+   },
+   "source": "https://insyntive.com/kejarsetoran/",
+   "releasedAt": null,
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "assets/shots/kejarsetoran.png"
+  },
+  {
+   "slug": "fish-guys",
+   "title": "FISH GUYS 釣魚佬",
+   "type": "external",
+   "url": "https://fish-guys.pages.dev/",
+   "genres": [
+    "sports",
+    "casual",
+    "multiplayer",
+    "3d"
+   ],
+   "emoji": "🎣",
+   "accent": "#0369A1",
+   "description": {
+    "en": "Fish alone by the lake or head out to sea with friends, on phone or desktop.",
+    "id": "Mancing santai di danau sendirian atau melaut bareng teman.",
+    "ja": "湖でのんびり、または友達と海釣り。",
+    "ru": "Рыбалка в одиночку или с друзьями.",
+    "hi": "अकेले या दोस्तों के साथ मछली पकड़ें।"
+   },
+   "playlists": [],
+   "developer": {
+    "name": "FISH GUYS",
+    "url": "https://fish-guys.pages.dev/"
+   },
+   "source": "https://fish-guys.pages.dev/",
+   "releasedAt": null,
+   "addedAt": "2026-12-29",
+   "history": [],
+   "image": "https://fish-guys.pages.dev/cover.jpg"
   }
  ]
 }

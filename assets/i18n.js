@@ -28,7 +28,10 @@ window.ARCADE_I18N = {
   "disclaimer": "External games belong to their developers and open on their own sites. Bayhaqy Arcade does not host or control them.",
   "error": "Could not load the game catalog.",
   "level": "levels",
-  "fresh": "fresh start"
+  "fresh": "fresh start",
+  "install": "Install app",
+  "install_ios": "On iPhone/iPad: tap Share, then “Add to Home Screen”.",
+  "install_help": "Open your browser menu and choose “Install app” or “Add to Home screen”."
  },
  "id": {
   "eyebrow": "Arcade browser · Tanpa instal",
@@ -59,7 +62,10 @@ window.ARCADE_I18N = {
   "disclaimer": "Game eksternal adalah milik pembuatnya dan dibuka di situs mereka. Bayhaqy Arcade tidak menyimpan atau mengendalikannya.",
   "error": "Katalog game gagal dimuat.",
   "level": "level",
-  "fresh": "mulai baru"
+  "fresh": "mulai baru",
+  "install": "Pasang aplikasi",
+  "install_ios": "Di iPhone/iPad: tekan Bagikan, lalu “Tambah ke Layar Utama”.",
+  "install_help": "Buka menu browser lalu pilih “Instal aplikasi” atau “Tambahkan ke layar utama”."
  },
  "ja": {
   "eyebrow": "ブラウザゲーム · インストール不要",
@@ -90,7 +96,10 @@ window.ARCADE_I18N = {
   "disclaimer": "外部ゲームは各開発者に帰属し、開発者のサイトで開きます。Bayhaqy Arcade はホストも管理もしていません。",
   "error": "ゲーム一覧を読み込めませんでした。",
   "level": "レベル",
-  "fresh": "未プレイ"
+  "fresh": "未プレイ",
+  "install": "アプリをインストール",
+  "install_ios": "iPhone/iPad: 共有から「ホーム画面に追加」。",
+  "install_help": "ブラウザのメニューから「アプリをインストール」を選んでください。"
  },
  "ru": {
   "eyebrow": "Браузерные игры · Без установки",
@@ -121,7 +130,10 @@ window.ARCADE_I18N = {
   "disclaimer": "Внешние игры принадлежат их разработчикам и открываются на их сайтах. Bayhaqy Arcade их не размещает и не контролирует.",
   "error": "Не удалось загрузить каталог игр.",
   "level": "уровней",
-  "fresh": "новая игра"
+  "fresh": "новая игра",
+  "install": "Установить приложение",
+  "install_ios": "iPhone/iPad: «Поделиться» → «На экран Домой».",
+  "install_help": "Откройте меню браузера и выберите «Установить приложение»."
  },
  "hi": {
   "eyebrow": "ब्राउज़र आर्केड · बिना इंस्टॉल",
@@ -152,6 +164,9 @@ window.ARCADE_I18N = {
   "disclaimer": "बाहरी गेम उनके डेवलपर के हैं और उनकी साइट पर खुलते हैं। Bayhaqy Arcade उन्हें होस्ट या नियंत्रित नहीं करता।",
   "error": "गेम सूची लोड नहीं हो सकी।",
   "level": "स्तर",
-  "fresh": "नई शुरुआत"
+  "fresh": "नई शुरुआत",
+  "install": "ऐप इंस्टॉल करें",
+  "install_ios": "iPhone/iPad: Share दबाएँ, फिर “Add to Home Screen”.",
+  "install_help": "ब्राउज़र मेनू में “Install app” चुनें।"
  }
 };

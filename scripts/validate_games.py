@@ -6,7 +6,7 @@ data = json.loads((root / "games.json").read_text(encoding="utf-8"))
 playlists = {p["id"] for p in data["playlists"]}
 errors, seen = [], set()
 required = ("slug", "title", "type", "url", "genres", "emoji", "accent", "description",
-            "playlists", "developer", "source", "addedAt")
+            "developer", "source", "addedAt")
 for i, g in enumerate(data["games"]):
     name = g.get("slug", f"#{i}")
     errors += [f"{name}: missing {k}" for k in required if not g.get(k)]

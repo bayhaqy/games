@@ -17,14 +17,16 @@
   <meta property="og:title" content="Bayhaqy Arcade — Free Browser Games Catalog" />
   <meta property="og:description" content="Original HTML5 mini games plus a curated list of community browser games, credited to their developers." />
   <meta property="og:url" content="https://bayhaqy.my.id/games/" />
-  <meta property="og:image" content="https://bayhaqy.my.id/games/icons/og-image.png" />
+  <meta property="og:image" content="https://bayhaqy.my.id/games/icons/og-arcade.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:site_name" content="Bayhaqy Arcade" />
   <meta property="og:locale" content="en_US" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Bayhaqy Arcade — Free Browser Games Catalog" />
   <meta name="twitter:description" content="Original HTML5 mini games plus a curated list of community browser games, credited to their developers." />
-  <meta name="twitter:image" content="https://bayhaqy.my.id/games/icons/og-image.png" />
+  <meta name="twitter:image" content="https://bayhaqy.my.id/games/icons/og-arcade.jpg" />
 
   <link rel="icon" type="image/png" href="/games/icons/logo.png" />
   <link rel="apple-touch-icon" href="/games/icons/logo.png" />
@@ -382,6 +384,8 @@
     .game-card .clip.on { opacity:1; }
     .game-card .has-video { position:absolute; top:.6rem; left:.6rem; z-index:1; font-size:var(--fs-xs); color:#fff; background:rgba(0,0,0,.6); border-radius:999px; padding:.15rem .55rem; }
     .game-card .genre-tag { z-index:1; }
+    .hero-actions button.btn { font:inherit; font-weight:600; color:var(--ink); background:transparent; border:1px solid var(--line); cursor:pointer; }
+    .hero-actions button.btn[hidden] { display:none; }
     .catalog-tools { display:flex; gap:.6rem; flex-wrap:wrap; margin-bottom:1rem; }
     .catalog-tools input, .catalog-tools select { font:inherit; font-size:var(--fs-sm); color:var(--ink); background:var(--paper); border:1px solid var(--line); border-radius:999px; padding:.55rem 1rem; }
     .catalog-tools input { flex:1; min-width:200px; }
@@ -410,6 +414,7 @@
           <p class="hero-sub" data-t="sub"></p>
           <div class="hero-actions">
             <a href="#games" class="btn btn-primary" data-t="browse"></a>
+            <button type="button" class="btn" id="installApp" data-t="install" hidden></button>
             <a class="btn" target="_blank" rel="noopener" data-t="submit" href="https://github.com/bayhaqy/games/issues/new?template=submit-game.yml"></a>
           </div>
         </div>
@@ -433,5 +438,6 @@
   <dialog class="game-dialog" id="dialog"></dialog>
   <script src="/games/assets/i18n.js"></script>
   <script src="/games/assets/catalog.js"></script>
+  <script src="/games/assets/pwa.js"></script>
 </body>
 </html>
