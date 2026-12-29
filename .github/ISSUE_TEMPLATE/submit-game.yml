@@ -1,0 +1,26 @@
+name: Submit a game
+description: Suggest a browser game for Bayhaqy Arcade
+title: "[Game] "
+body:
+  - type: input
+    id: title
+    attributes: { label: Game title }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Play URL (https) }
+    validations: { required: true }
+  - type: input
+    id: developer
+    attributes: { label: Developer name and profile link }
+    validations: { required: true }
+  - type: textarea
+    id: about
+    attributes: { label: Short description, history, AI tools used, license }
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Permission
+      options:
+        - label: I am the developer, or the game is public and may be linked with credit.
+          required: true

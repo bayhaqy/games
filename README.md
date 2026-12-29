@@ -110,3 +110,15 @@ Code is written by **Achmad Bayhaqy** as a personal arcade project. Game concept
 - **Blog:** <https://blog.bayhaqy.my.id>
 
 © 2026 Achmad Bayhaqy. Built with HTML5 Canvas.
+
+## Game catalog
+
+The portal reads `games.json`. To add a game, add one entry and run `python3 scripts/validate_games.py`.
+
+- `external`: links to the developer's own site. No third-party code or images are copied here.
+- `hosted`: files live in `/<slug>/` and must be reviewed before merging.
+
+Visitors can suggest games through the "Submit a game" issue form; nothing is published without review.
+Japanese, Russian and Hindi texts are machine translations.
+
+`image` and `video` are optional links to the developer's (or listing page's) own preview media. They are hotlinked, not copied into this repo.
