@@ -1,13 +1,13 @@
 # 🎮 Bayhaqy Arcade
 
-A browser game portal: seven original mini-games built with vanilla HTML5 Canvas, plus a curated catalog of community and vibe-coded games, each credited to its developer. 50 games in total. No frameworks, no build step, no installs.
+A browser game portal: original mini-games built with vanilla HTML5 Canvas, plus a curated catalog of community and vibe-coded games, each credited to its developer. No frameworks, no build step, no installs.
 
 **Live portal:** <https://bayhaqy.my.id/games/>
 
 ## ✨ Portal Features
 
 - 🗂️ Playlists: NYELIP!, Viral, Top this week, Indonesia
-- 🔎 Search by title, developer or genre, plus a genre filter
+- 🔎 Search by title, developer or genre, plus a genre filter and sorting (newest or name)
 - 🖼️ 16:9 preview cards; video previews (▶) play on hover or focus
 - ℹ️ Details popup with developer, source, license and dates (shareable as `?game=<slug>`)
 - 🌏 English (default), Indonesian, Japanese, Russian and Hindi (the last three are machine translations)

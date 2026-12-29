@@ -2,7 +2,7 @@
 (function () {
 const I18N = window.ARCADE_I18N;
 const $ = (id) => document.getElementById(id);
-const state = { games: [], playlists: [], playlist: "all", genre: "all", q: "" };
+const state = { games: [], playlists: [], playlist: "all", genre: "all", q: "", sort: "newest" };
 let lang = document.documentElement.getAttribute("lang") || "en";
 const t = (k) => (I18N[lang] || I18N.en)[k] || I18N.en[k] || k;
 const tr = (o) => (o && (o[lang] || o.en)) || "";
@@ -302,6 +302,13 @@ function addVideo(c, prev, src) {
   prev.append(el("span", "has-video", "▶"));
 }
 
+// Release date, else first history entry, else the date it joined the catalog.
+const dateOf = (g) => g.releasedAt || (g.history && g.history[0] && g.history[0].date) || g.addedAt || "";
+const SORTS = {
+  newest: (a, b) => dateOf(b).localeCompare(dateOf(a)) || a.title.localeCompare(b.title),
+  title: (a, b) => a.title.localeCompare(b.title)
+};
+
 function card(g) {
   const c = el("article", "game-card");
   c.style.setProperty("--card-accent", g.accent);
@@ -358,11 +365,14 @@ function render() {
   const genres = [...new Set(state.games.flatMap((g) => g.genres))].sort();
   $("genre").replaceChildren(new Option(t("all_genres"), "all"), ...genres.map((x) => new Option(x, x)));
   $("genre").value = state.genre;
+  $("genre").setAttribute("aria-label", t("genres"));
+  $("sort").replaceChildren(new Option(t("sort_newest"), "newest"), new Option(t("sort_title"), "title"));
+  $("sort").value = state.sort;
+  $("sort").setAttribute("aria-label", t("sort"));
 
   $("playlistBar").replaceChildren(...[{ id: "all" }, ...state.playlists].map((p) => {
-    const n = state.games.filter((g) => p.id === "all" || g.playlists.includes(p.id)).length;
     const b = el("button", "filter-chip" + (state.playlist === p.id ? " active" : ""),
-                 (p.id === "all" ? t("all") : tr(p.name)) + " (" + n + ")");
+                 p.id === "all" ? t("all") : tr(p.name));
     b.type = "button";
     b.addEventListener("click", () => { state.playlist = p.id; render(); });
     return b;
@@ -371,8 +381,7 @@ function render() {
 }
 
 function renderGrid() {
-  const list = state.games.filter(matches);
-  $("gameCount").textContent = t("count").replace("{n}", list.length);
+  const list = state.games.filter(matches).sort(SORTS[state.sort]);
   $("gamesGrid").replaceChildren(...(list.length ? list.map(card) : [el("p", null, t("empty"))]));
 }
 
@@ -402,6 +411,7 @@ function openGame(slug, push = true) {
 
 $("dialog").addEventListener("close", () => history.replaceState(null, "", location.pathname));
 $("search").addEventListener("input", (e) => { state.q = e.target.value.trim().toLowerCase(); renderGrid(); });
+$("sort").addEventListener("change", (e) => { state.sort = e.target.value; renderGrid(); });
 $("genre").addEventListener("change", (e) => { state.genre = e.target.value; renderGrid(); });
 document.addEventListener("langchange", (e) => {
   lang = e.detail.lang;

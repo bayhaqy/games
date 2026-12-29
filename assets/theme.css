@@ -475,7 +475,8 @@ table.data tr:hover td { background: var(--paper-alt); }
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
+  text-align: center;
   gap: 1rem;
 }
 .app-footer a { color: var(--footer-accent); transition: color .15s; }

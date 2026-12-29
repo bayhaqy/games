@@ -9,7 +9,6 @@ window.ARCADE_I18N = {
   "search": "Search title, developer or genre",
   "all_genres": "All genres",
   "all": "All",
-  "count": "{n} games",
   "by": "by {name}",
   "play": "Play",
   "details": "Details",
@@ -31,7 +30,10 @@ window.ARCADE_I18N = {
   "fresh": "fresh start",
   "install": "Install app",
   "install_ios": "On iPhone/iPad: tap Share, then “Add to Home Screen”.",
-  "install_help": "Open your browser menu and choose “Install app” or “Add to Home screen”."
+  "install_help": "Open your browser menu and choose “Install app” or “Add to Home screen”.",
+  "sort": "Sort",
+  "sort_newest": "Newest",
+  "sort_title": "Name A–Z"
  },
  "id": {
   "eyebrow": "Arcade browser · Tanpa instal",
@@ -43,7 +45,6 @@ window.ARCADE_I18N = {
   "search": "Cari judul, pembuat, atau genre",
   "all_genres": "Semua genre",
   "all": "Semua",
-  "count": "{n} game",
   "by": "oleh {name}",
   "play": "Main",
   "details": "Detail",
@@ -65,7 +66,10 @@ window.ARCADE_I18N = {
   "fresh": "mulai baru",
   "install": "Pasang aplikasi",
   "install_ios": "Di iPhone/iPad: tekan Bagikan, lalu “Tambah ke Layar Utama”.",
-  "install_help": "Buka menu browser lalu pilih “Instal aplikasi” atau “Tambahkan ke layar utama”."
+  "install_help": "Buka menu browser lalu pilih “Instal aplikasi” atau “Tambahkan ke layar utama”.",
+  "sort": "Urutkan",
+  "sort_newest": "Terbaru",
+  "sort_title": "Nama A–Z"
  },
  "ja": {
   "eyebrow": "ブラウザゲーム · インストール不要",
@@ -77,7 +81,6 @@ window.ARCADE_I18N = {
   "search": "タイトル・開発者・ジャンルで検索",
   "all_genres": "すべてのジャンル",
   "all": "すべて",
-  "count": "{n}件",
   "by": "作者: {name}",
   "play": "プレイ",
   "details": "詳細",
@@ -99,7 +102,10 @@ window.ARCADE_I18N = {
   "fresh": "未プレイ",
   "install": "アプリをインストール",
   "install_ios": "iPhone/iPad: 共有から「ホーム画面に追加」。",
-  "install_help": "ブラウザのメニューから「アプリをインストール」を選んでください。"
+  "install_help": "ブラウザのメニューから「アプリをインストール」を選んでください。",
+  "sort": "並び替え",
+  "sort_newest": "新着順",
+  "sort_title": "名前順"
  },
  "ru": {
   "eyebrow": "Браузерные игры · Без установки",
@@ -111,7 +117,6 @@ window.ARCADE_I18N = {
   "search": "Поиск по названию, автору или жанру",
   "all_genres": "Все жанры",
   "all": "Все",
-  "count": "Игр: {n}",
   "by": "автор: {name}",
   "play": "Играть",
   "details": "Подробнее",
@@ -133,7 +138,10 @@ window.ARCADE_I18N = {
   "fresh": "новая игра",
   "install": "Установить приложение",
   "install_ios": "iPhone/iPad: «Поделиться» → «На экран Домой».",
-  "install_help": "Откройте меню браузера и выберите «Установить приложение»."
+  "install_help": "Откройте меню браузера и выберите «Установить приложение».",
+  "sort": "Сортировка",
+  "sort_newest": "Сначала новые",
+  "sort_title": "По названию"
  },
  "hi": {
   "eyebrow": "ब्राउज़र आर्केड · बिना इंस्टॉल",
@@ -145,7 +153,6 @@ window.ARCADE_I18N = {
   "search": "नाम, डेवलपर या शैली खोजें",
   "all_genres": "सभी शैलियाँ",
   "all": "सभी",
-  "count": "{n} गेम",
   "by": "द्वारा {name}",
   "play": "खेलें",
   "details": "विवरण",
@@ -167,6 +174,9 @@ window.ARCADE_I18N = {
   "fresh": "नई शुरुआत",
   "install": "ऐप इंस्टॉल करें",
   "install_ios": "iPhone/iPad: Share दबाएँ, फिर “Add to Home Screen”.",
-  "install_help": "ब्राउज़र मेनू में “Install app” चुनें।"
+  "install_help": "ब्राउज़र मेनू में “Install app” चुनें।",
+  "sort": "क्रम",
+  "sort_newest": "सबसे नए",
+  "sort_title": "नाम A–Z"
  }
 };
