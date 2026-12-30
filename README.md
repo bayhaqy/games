@@ -6,7 +6,7 @@ A browser game portal: original mini-games built with vanilla HTML5 Canvas, plus
 
 ## ✨ Portal Features
 
-- 🗂️ Playlists: NYELIP!, Viral, Top this week, Indonesia
+- 🗂️ Playlists: NYELIP!, Viral, Top this week, Indonesia, Game portals, Multiplayer
 - 🔎 Search by title, developer or genre, plus a genre filter and sorting (newest or name)
 - 🖼️ 16:9 preview cards; video previews (▶) play on hover or focus
 - ℹ️ Details popup with developer, source, license and dates (shareable as `?game=<slug>`)

@@ -39,6 +39,26 @@
     "ru": "Индонезия",
     "hi": "इंडोनेशिया"
    }
+  },
+  {
+   "id": "portals",
+   "name": {
+    "en": "Game portals",
+    "id": "Portal game",
+    "ja": "ゲームポータル",
+    "ru": "Игровые порталы",
+    "hi": "गेम पोर्टल"
+   }
+  },
+  {
+   "id": "multiplayer",
+   "name": {
+    "en": "Multiplayer",
+    "id": "Multiplayer",
+    "ja": "マルチプレイ",
+    "ru": "Мультиплеер",
+    "hi": "मल्टीप्लेयर"
+   }
   }
  ],
  "games": [
@@ -591,7 +611,8 @@
    },
    "playlists": [
     "viral",
-    "top-week"
+    "top-week",
+    "multiplayer"
    ],
    "developer": {
     "name": "Guido Rosso",
@@ -1094,7 +1115,8 @@
    },
    "playlists": [
     "viral",
-    "indonesia"
+    "indonesia",
+    "multiplayer"
    ],
    "developer": {
     "name": "Unknown",
@@ -1196,7 +1218,8 @@
    },
    "playlists": [
     "viral",
-    "indonesia"
+    "indonesia",
+    "multiplayer"
    ],
    "developer": {
     "name": "Juicer",
@@ -1696,7 +1719,8 @@
     "hi": "इंडोनेशियाई हाईवे पर 3D बस रेस।"
    },
    "playlists": [
-    "indonesia"
+    "indonesia",
+    "multiplayer"
    ],
    "developer": {
     "name": "INSYNTIVE",
@@ -1728,7 +1752,9 @@
     "ru": "Рыбалка в одиночку или с друзьями.",
     "hi": "अकेले या दोस्तों के साथ मछली पकड़ें।"
    },
-   "playlists": [],
+   "playlists": [
+    "multiplayer"
+   ],
    "developer": {
     "name": "FISH GUYS",
     "url": "https://fish-guys.pages.dev/"
@@ -1738,6 +1764,165 @@
    "addedAt": "2026-12-29",
    "history": [],
    "image": "https://fish-guys.pages.dev/cover.jpg"
+  },
+  {
+   "slug": "nfsu2",
+   "title": "Underground 2 Revived",
+   "type": "external",
+   "url": "https://nfsu2.xyz/",
+   "genres": [
+    "racing",
+    "driving",
+    "3d",
+    "multiplayer"
+   ],
+   "emoji": "🏎️",
+   "accent": "#7C3AED",
+   "description": {
+    "en": "Fan project that runs Need for Speed: Underground 2 in the browser. Not affiliated with Electronic Arts.",
+    "id": "Proyek penggemar: Need for Speed Underground 2 di browser. Tidak berafiliasi dengan Electronic Arts.",
+    "ja": "Need for Speed: Underground 2 をブラウザで動かすファンプロジェクト。EAとは無関係です。",
+    "ru": "Фанатский проект: Need for Speed Underground 2 в браузере. Не связан с Electronic Arts.",
+    "hi": "ब्राउज़र में Need for Speed Underground 2 वाला फ़ैन प्रोजेक्ट। Electronic Arts से संबद्ध नहीं।"
+   },
+   "playlists": [
+    "multiplayer"
+   ],
+   "developer": {
+    "name": "Underground 2 Revived",
+    "url": "https://nfsu2.xyz/"
+   },
+   "source": "https://nfsu2.xyz/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": []
+  },
+  {
+   "slug": "ported2browser",
+   "title": "Ported2Browser",
+   "type": "external",
+   "url": "https://ported2browser.com/",
+   "genres": [
+    "portal"
+   ],
+   "emoji": "🕹️",
+   "accent": "#4338CA",
+   "description": {
+    "en": "Independent directory of games ported to run in a web browser.",
+    "id": "Direktori independen game yang di-port agar jalan di browser.",
+    "ja": "ブラウザに移植されたゲームの独立系ディレクトリ。",
+    "ru": "Независимый каталог игр, портированных в браузер.",
+    "hi": "ब्राउज़र में पोर्ट किए गए गेम की स्वतंत्र डायरेक्टरी।"
+   },
+   "playlists": [
+    "portals"
+   ],
+   "developer": {
+    "name": "Ported2Browser",
+    "url": "https://ported2browser.com/"
+   },
+   "source": "https://ported2browser.com/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": []
+  },
+  {
+   "slug": "ayomain",
+   "title": "Ayo Main!",
+   "type": "external",
+   "url": "https://ayomain.games/",
+   "genres": [
+    "portal",
+    "multiplayer",
+    "party"
+   ],
+   "emoji": "📺",
+   "accent": "#DB2777",
+   "description": {
+    "en": "Play together on the big screen, using your phone as the controller.",
+    "id": "Main bareng di layar besar, HP jadi controller.",
+    "ja": "スマホをコントローラーにして大画面でみんなで遊ぼう。",
+    "ru": "Играйте вместе на большом экране, телефон вместо геймпада.",
+    "hi": "फ़ोन को कंट्रोलर बनाकर बड़ी स्क्रीन पर साथ खेलें।"
+   },
+   "playlists": [
+    "portals",
+    "multiplayer",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Ayo Main",
+    "url": "https://ayomain.games/"
+   },
+   "source": "https://ayomain.games/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://ayomain.games/assets/image/link-preview-8a6a714da682ec2cfec0c78bbcd3206c.png"
+  },
+  {
+   "slug": "padconsole",
+   "title": "PadConsole",
+   "type": "external",
+   "url": "https://padconsole.com/",
+   "genres": [
+    "portal",
+    "multiplayer",
+    "party"
+   ],
+   "emoji": "🎮",
+   "accent": "#059669",
+   "description": {
+    "en": "Party games on one screen for 1–16 players; every phone is a controller.",
+    "id": "Game pesta di satu layar untuk 1–16 pemain, tiap HP jadi controller.",
+    "ja": "1画面で1〜16人。スマホがコントローラーになるパーティーゲーム。",
+    "ru": "Игры для компании на одном экране, 1–16 игроков, телефон как геймпад.",
+    "hi": "एक स्क्रीन पर 1–16 खिलाड़ियों के पार्टी गेम; हर फ़ोन कंट्रोलर।"
+   },
+   "playlists": [
+    "portals",
+    "multiplayer"
+   ],
+   "developer": {
+    "name": "PadConsole",
+    "url": "https://padconsole.com/"
+   },
+   "source": "https://padconsole.com/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://padconsole.com/press/padconsole-og-en.jpg"
+  },
+  {
+   "slug": "poki",
+   "title": "Poki",
+   "type": "external",
+   "url": "https://poki.com/",
+   "genres": [
+    "portal",
+    "casual"
+   ],
+   "emoji": "🧩",
+   "accent": "#0284C7",
+   "description": {
+    "en": "Large portal of free online games, playable instantly without downloads.",
+    "id": "Portal besar berisi game online gratis, langsung main tanpa unduh.",
+    "ja": "ダウンロード不要で遊べる無料ゲームの大型ポータル。",
+    "ru": "Крупный портал бесплатных онлайн-игр без скачивания.",
+    "hi": "बिना डाउनलोड के मुफ़्त ऑनलाइन गेम का बड़ा पोर्टल।"
+   },
+   "playlists": [
+    "portals"
+   ],
+   "developer": {
+    "name": "Poki",
+    "url": "https://poki.com/"
+   },
+   "source": "https://poki.com/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://a.poki-cdn.com/cdn-cgi/image/quality=78,width=1200,height=630,f=png/opengraph/74/home/home-1200x630.png"
   }
  ]
 }
