@@ -1,6 +1,6 @@
 {
-  "name": "Bayhaqy Arcade",
-  "short_name": "Arcade",
+  "name": "Bayhaqy Games",
+  "short_name": "Games",
   "description": "Free browser games: original mini games plus community games credited to their developers.",
   "start_url": "/games/",
   "scope": "/games/",

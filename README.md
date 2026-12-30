@@ -1,4 +1,4 @@
-# 🎮 Bayhaqy Arcade
+# 🎮 Bayhaqy Games
 
 A browser game portal: original mini-games built with vanilla HTML5 Canvas, plus a curated catalog of community and vibe-coded games, each credited to its developer. No frameworks, no build step, no installs.
 
@@ -111,7 +111,7 @@ games/
 ├── games.json              # Game data and playlists
 ├── assets/
 │   ├── catalog.js          # Cards, search, filters, details popup
-│   ├── i18n.js             # Five-language strings
+│   ├── i18n.js             # Interface strings and genre labels
 │   ├── app-shell.js        # Shared header/footer, language and theme
 │   ├── theme.css           # Shared styles
 │   └── shots/              # Screenshots of the original games

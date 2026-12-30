@@ -1,5 +1,5 @@
 name: Submit a game
-description: Suggest a browser game for Bayhaqy Arcade
+description: Suggest a browser game for Bayhaqy Games
 title: "[Game] "
 body:
   - type: input

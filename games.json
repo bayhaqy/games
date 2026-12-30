@@ -7,7 +7,15 @@
     "id": "NYELIP!",
     "ja": "NYELIP!",
     "ru": "NYELIP!",
-    "hi": "NYELIP!"
+    "hi": "NYELIP!",
+    "ar": "NYELIP!",
+    "es": "NYELIP!",
+    "fr": "NYELIP!",
+    "ko": "NYELIP!",
+    "pt": "NYELIP!",
+    "th": "NYELIP!",
+    "vi": "NYELIP!",
+    "zh": "NYELIP!"
    }
   },
   {
@@ -17,7 +25,15 @@
     "id": "Viral",
     "ja": "話題",
     "ru": "Вирусные",
-    "hi": "वायरल"
+    "hi": "वायरल",
+    "ar": "رائج",
+    "es": "Viral",
+    "fr": "Viral",
+    "ko": "바이럴",
+    "pt": "Viral",
+    "th": "ไวรัล",
+    "vi": "Lan truyền",
+    "zh": "热门传播"
    }
   },
   {
@@ -27,7 +43,15 @@
     "id": "Top minggu ini",
     "ja": "今週の人気",
     "ru": "Топ недели",
-    "hi": "इस हफ़्ते के टॉप"
+    "hi": "इस हफ़्ते के टॉप",
+    "ar": "الأفضل هذا الأسبوع",
+    "es": "Lo más top de la semana",
+    "fr": "Top de la semaine",
+    "ko": "이번 주 인기",
+    "pt": "Top da semana",
+    "th": "ยอดนิยมสัปดาห์นี้",
+    "vi": "Top tuần này",
+    "zh": "本周热门"
    }
   },
   {
@@ -37,7 +61,15 @@
     "id": "Indonesia",
     "ja": "インドネシア",
     "ru": "Индонезия",
-    "hi": "इंडोनेशिया"
+    "hi": "इंडोनेशिया",
+    "ar": "إندونيسيا",
+    "es": "Indonesia",
+    "fr": "Indonésie",
+    "ko": "인도네시아",
+    "pt": "Indonésia",
+    "th": "อินโดนีเซีย",
+    "vi": "Indonesia",
+    "zh": "印度尼西亚"
    }
   },
   {
@@ -47,7 +79,15 @@
     "id": "Portal game",
     "ja": "ゲームポータル",
     "ru": "Игровые порталы",
-    "hi": "गेम पोर्टल"
+    "hi": "गेम पोर्टल",
+    "ar": "بوابات الألعاب",
+    "es": "Portales de juegos",
+    "fr": "Portails de jeux",
+    "ko": "게임 포털",
+    "pt": "Portais de jogos",
+    "th": "พอร์ทัลเกม",
+    "vi": "Cổng game",
+    "zh": "游戏门户"
    }
   },
   {
@@ -57,7 +97,15 @@
     "id": "Multiplayer",
     "ja": "マルチプレイ",
     "ru": "Мультиплеер",
-    "hi": "मल्टीप्लेयर"
+    "hi": "मल्टीप्लेयर",
+    "ar": "متعدد اللاعبين",
+    "es": "Multijugador",
+    "fr": "Multijoueur",
+    "ko": "멀티플레이어",
+    "pt": "Multijogador",
+    "th": "หลายผู้เล่น",
+    "vi": "Nhiều người chơi",
+    "zh": "多人"
    }
   },
   {
@@ -67,7 +115,15 @@
     "id": "PC & Konsol",
     "ja": "PC・コンソール",
     "ru": "ПК и консоли",
-    "hi": "PC और कंसोल"
+    "hi": "PC और कंसोल",
+    "ar": "الحاسوب والكونسول",
+    "es": "PC y consola",
+    "fr": "PC & Console",
+    "ko": "PC & 콘솔",
+    "pt": "PC e console",
+    "th": "PC และคอนโซล",
+    "vi": "PC & Console",
+    "zh": "电脑与主机"
    }
   }
  ],
@@ -89,7 +145,15 @@
     "id": "Arahkan kamera HP ke air nyata, ketuk untuk menandai spot, lalu lempar, tunggu sambaran, sentak, dan gulung ikan sebelum senar putus. Upgrade joran, reel, dan senar untuk tangkap ikan yang lebih besar.",
     "ja": "スマホカメラを本物の水面に向け、スポットをタップ。キャスト、アタリを待ち、合わせてリールを巻こう。ラインが切れる前に魚を取り込め！ロッド・リール・ラインをアップグレードして大物を狙え。",
     "ru": "Наведите камеру телефона на воду, нажмите, чтобы отметить место, сделайте заброс, дождитесь поклёвки и подсечки — и тяните рыбу до берега, пока леска не лопнула. Улучшайте снасти для крупного улова.",
-    "hi": "फ़ोन कैमरा असली पानी पर लगाएं, स्पॉट टैप करें, कास्ट करें, काटने का इंतज़ार करें, स्ट्राइक मारें और लाइन टूटने से पहले मछली खींचें। बड़ी मछली पकड़ने के लिए रॉड, रील और लाइन अपग्रेड करें।"
+    "hi": "फ़ोन कैमरा असली पानी पर लगाएं, स्पॉट टैप करें, कास्ट करें, काटने का इंतज़ार करें, स्ट्राइक मारें और लाइन टूटने से पहले मछली खींचें। बड़ी मछली पकड़ने के लिए रॉड, रील और लाइन अपग्रेड करें।",
+    "ar": "وجّه كاميرا هاتفك نحو مياه حقيقية، واضغط لتحديد المكان، ثم ألقِ الصنارة، وانتظر السمكة، واسحبها قبل أن ينقطع الخيط. طوّر القصبة والبكرة والخيط لاصطياد أسماك أكبر.",
+    "es": "Apunta la cámara del teléfono al agua real, toca para marcar el lugar, luego lanza, espera a que muerda, da el tirón y recoge el pez antes de que se rompa el sedal. Mejora tu caña, carrete y sedal para pescar capturas más grandes.",
+    "fr": "Pointez la caméra de votre téléphone vers une vraie étendue d'eau, touchez pour marquer l'endroit, puis lancez, attendez la touche, ferrez et remontez le poisson avant que la ligne ne casse. Améliorez votre canne, votre moulinet et votre fil pour attraper de plus gros poissons.",
+    "ko": "휴대폰 카메라로 실제 물을 비추고 탭하여 위치를 표시한 뒤, 던지고 입질을 기다렸다가 챔질하여 줄이 끊어지기 전에 물고기를 감아 올리세요. 낚싯대, 릴, 낚싯줄을 업그레이드하면 더 큰 물고기를 잡을 수 있습니다.",
+    "pt": "Aponte a câmera do celular para a água real, toque para marcar o ponto, depois lance, espere a fisgada, dê o golpe e recolha o peixe antes que a linha arrebente. Melhore sua vara, carretilha e linha para pescar peixes maiores.",
+    "th": "จ่อกล้องโทรศัพท์ไปยังผืนน้ำจริง แตะเพื่อปักจุด จากนั้นเหวี่ยงเบ็ด รอปลากินเบ็ด ซัดสาย แล้วดึงปลาขึ้นก่อนสายขาด อัปเกรดคันเบ็ด รอก และสายเพื่อจับปลาตัวใหญ่ขึ้น",
+    "vi": "Hướng camera điện thoại vào mặt nước thật, chạm để đánh dấu điểm, rồi thả câu, chờ cá cắn, giật và kéo cá lên trước khi dây đứt. Nâng cấp cần, cuộn và dây để câu được cá lớn hơn.",
+    "zh": "将手机摄像头对准真实水面，点击标记位置，然后抛竿、等待鱼咬钩、提竿，并在鱼线断裂前把鱼收上来。升级鱼竿、卷轴和鱼线，可以钓到更大的鱼。"
    },
    "playlists": [],
    "developer": {
@@ -126,7 +190,15 @@
     "id": "Tarik ketapel, lontarkan burung, kalahkan semua babi. 5 level dengan rintangan kayu dan batu.",
     "ja": "スリングショットで鳥を飛ばし、ブタをすべて倒そう。木と石の障害物がある全5レベル。",
     "ru": "Натяните рогатку, запускайте птиц и уничтожьте всех свиней. 5 уровней с деревом и камнем.",
-    "hi": "गुलेल खींचें, पक्षी छोड़ें और सभी सूअरों को हराएँ। लकड़ी और पत्थर की बाधाओं वाले 5 स्तर।"
+    "hi": "गुलेल खींचें, पक्षी छोड़ें और सभी सूअरों को हराएँ। लकड़ी और पत्थर की बाधाओं वाले 5 स्तर।",
+    "ar": "اسحب المقلاع، وأطلق الطيور، واسقط كل الخنازير. 5 مستويات بعوائق من الخشب والحجر.",
+    "es": "Arrastra la honda, lanza pájaros y revienta a todos los cerdos. 5 niveles con obstáculos de madera y piedra.",
+    "fr": "Tirez sur la fronde, lancez les oiseaux et écrasez tous les cochons. 5 niveaux avec des obstacles en bois et en pierre.",
+    "ko": "새총을 당겨 새를 발사하고 모든 돼지를 터뜨리세요. 나무와 돌 장애물이 있는 5개 레벨.",
+    "pt": "Arraste o estilingue, lance os pássaros e estoure todos os porcos. 5 níveis com obstáculos de madeira e pedra.",
+    "th": "ดึงหนังสติ๊กยิงนก ทำลายหมูทั้งหมด 5 ด่าน พร้อมสิ่งกีดขวางทำจากไม้และหิน",
+    "vi": "Kéo ná, bắn chim và hạ hết lợn. 5 cấp độ với chướng ngại vật bằng gỗ và đá.",
+    "zh": "拖动弹弓发射小鸟，把所有猪消灭。共 5 关，包含木质和石质障碍。"
    },
    "playlists": [],
    "developer": {
@@ -142,7 +214,7 @@
    "history": [
     {
      "date": "2026-08-12",
-     "note": "Available in Bayhaqy Arcade"
+     "note": "Available in Bayhaqy Games"
     }
    ],
    "image": "assets/shots/angry-birds.png"
@@ -163,7 +235,15 @@
     "id": "Klasik abadi. 10 level dengan target beragam: bersihkan baris, kumpulkan skor, bertahan, atau kejar Tetris.",
     "ja": "不朽の名作。ライン消し、スコア、生き残りなど目標が変わる全10レベル。",
     "ru": "Вечная классика. 10 уровней с разными целями: линии, очки, выживание.",
-    "hi": "सदाबहार क्लासिक। अलग-अलग लक्ष्यों वाले 10 स्तर: लाइनें साफ़ करें, अंक बनाएँ, टिके रहें।"
+    "hi": "सदाबहार क्लासिक। अलग-अलग लक्ष्यों वाले 10 स्तर: लाइनें साफ़ करें, अंक बनाएँ, टिके रहें।",
+    "ar": "الكلاسيكية الخالدة. 10 مستويات بأهداف متنوعة: امسح الصفوف، واجمع النقاط، أو اصمد، أو اسعَ لتحقيق Tetris متعددة.",
+    "es": "El clásico de siempre. 10 niveles con objetivos variados: completa líneas, consigue puntos, sobrevive o persigue Tetris.",
+    "fr": "Le classique intemporel. 10 niveaux aux objectifs variés : faire disparaître des lignes, marquer des points, survivre ou viser des Tetris.",
+    "ko": "영원한 클래식. 줄 지우기, 점수 얻기, 생존, 테트리스 연속 달성 등 다양한 목표가 있는 10개 레벨.",
+    "pt": "O clássico atemporal. 10 níveis com objetivos variados: complete linhas, marque pontos, sobreviva ou busque Tetris.",
+    "th": "เกมคลาสสิกตลอดกาล 10 ด่านพร้อมเป้าหมายหลากหลาย เช่น เคลียร์แถว ทำคะแนน เอาตัวรอด หรือไล่ทำ Tetris",
+    "vi": "Tựa cổ điển bất hủ. 10 cấp độ với nhiều mục tiêu khác nhau — xóa hàng, ghi điểm, sống sót hoặc săn Tetris.",
+    "zh": "经久不衰的经典。10 关，目标各不相同——消除行、得分、坚持生存，或追求连续消除四行。"
    },
    "playlists": [],
    "developer": {
@@ -179,7 +259,7 @@
    "history": [
     {
      "date": "2026-08-12",
-     "note": "Available in Bayhaqy Arcade"
+     "note": "Available in Bayhaqy Games"
     }
    ],
    "image": "assets/shots/tetris.png"
@@ -200,7 +280,15 @@
     "id": "Ketuk untuk terbang melewati pipa. 10 level dengan celah bergerak dan final yang kacau.",
     "ja": "タップして土管をくぐり抜けよう。動くすき間がある全10レベル。",
     "ru": "Нажимайте, чтобы лететь между труб. 10 уровней с подвижными проёмами.",
-    "hi": "पाइपों के बीच से उड़ने के लिए टैप करें। हिलते रास्तों वाले 10 स्तर।"
+    "hi": "पाइपों के बीच से उड़ने के लिए टैप करें। हिलते रास्तों वाले 10 स्तर।",
+    "ar": "اضغط للتحليق بين الأنابيب. 10 مستويات بفجوات متحركة وأنابيب متأرجحة ونهاية فوضوية.",
+    "es": "Toca para aletear entre tuberías. 10 niveles con huecos móviles, tuberías oscilantes y un final caótico.",
+    "fr": "Touchez pour battre des ailes à travers les tuyaux. 10 niveaux avec des trous mobiles, des tuyaux oscillants et une finale chaotique.",
+    "ko": "탭해서 파이프 사이를 날아가세요. 움직이는 틈, 흔들리는 파이프, 혼돈의 피날레가 있는 10개 레벨.",
+    "pt": "Toque para bater asas e passar pelos canos. 10 níveis com vãos móveis, canos oscilantes e um final caótico.",
+    "th": "แตะเพื่อกระพือปีกผ่านท่อ 10 ด่าน พร้อมช่องว่างที่เคลื่อนที่ ท่อที่แกว่งไปมา และด่านจบแบบวุ่นวาย",
+    "vi": "Chạm để vỗ cánh qua các ống nước. 10 cấp độ với khe hở di chuyển, ống dao động và màn kết chaos.",
+    "zh": "点击扇动翅膀穿过管道。10 关，包含移动的缝隙、摆动的管道和混乱的终章。"
    },
    "playlists": [],
    "developer": {
@@ -216,7 +304,7 @@
    "history": [
     {
      "date": "2026-08-12",
-     "note": "Available in Bayhaqy Arcade"
+     "note": "Available in Bayhaqy Games"
     }
    ],
    "image": "assets/shots/flappy-bird.png"
@@ -237,7 +325,15 @@
     "id": "Geser dan gabungkan ubin dari 128 sampai 65536. 10 level target dengan bintang berdasarkan jumlah langkah.",
     "ja": "タイルを滑らせて合体させ、128から65536を目指そう。全10レベル。",
     "ru": "Сдвигайте и объединяйте плитки от 128 до 65536. 10 уровней.",
-    "hi": "टाइलें खिसकाकर जोड़ें, 128 से 65536 तक पहुँचें। 10 स्तर।"
+    "hi": "टाइलें खिसकाकर जोड़ें, 128 से 65536 तक पहुँचें। 10 स्तर।",
+    "ar": "اسحب البلاطات وادمجها لتصعد من 128 حتى 65536. 10 مستويات بهدف البلاطة، مع تقييم بالنجوم حسب عدد الحركات.",
+    "es": "Desliza y une fichas para subir desde 128 hasta 65536. 10 niveles con ficha objetivo y valoración en estrellas según los movimientos.",
+    "fr": "Glissez et fusionnez les tuiles pour grimper de 128 jusqu'à 65536. 10 niveaux à tuile objectif, avec des étoiles selon le nombre de coups.",
+    "ko": "타일을 밀고 합쳐서 128에서 65536까지 올라가세요. 이동 횟수에 따라 별점이 매겨지는 목표 타일 10개 레벨.",
+    "pt": "Deslize e una as peças para subir de 128 até 65536. 10 níveis com peça-objetivo e estrelas de avaliação pelo número de movimentos.",
+    "th": "เลื่อนและรวมกระเบื้องเพื่อไต่จาก 128 ไปจนถึง 65536 มี 10 ด่านเป้าหมายกระเบื้อง พร้อมการให้ดาวตามจำนวนการเคลื่อนที่",
+    "vi": "Trượt và gộp các ô để đi từ 128 lên tới 65536. 10 cấp độ mục tiêu ô, đánh giá sao theo số nước đi.",
+    "zh": "滑动并合并方块，从 128 一路升到 65536。10 关目标方块关卡，按步数评定星级。"
    },
    "playlists": [],
    "developer": {
@@ -253,7 +349,7 @@
    "history": [
     {
      "date": "2026-08-12",
-     "note": "Available in Bayhaqy Arcade"
+     "note": "Available in Bayhaqy Games"
     }
    ],
    "image": "assets/shots/2048.png"
@@ -274,7 +370,15 @@
     "id": "Jatuhkan balok dengan pas untuk membangun menara tertinggi. 10 level target ketinggian.",
     "ja": "ブロックをぴったり重ねて高い塔を作ろう。全10レベル。",
     "ru": "Точно укладывайте блоки и стройте самую высокую башню. 10 уровней.",
-    "hi": "ब्लॉक सटीक रखकर सबसे ऊँची मीनार बनाएँ। 10 स्तर।"
+    "hi": "ब्लॉक सटीक रखकर सबसे ऊँची मीनार बनाएँ। 10 स्तर।",
+    "ar": "أسقط الكتل المتحركة بدقة لبناء أطول برج. الإسقاطات المثالية تحافظ على العرض. 10 مستويات بهدف ارتفاع.",
+    "es": "Deja caer bloques deslizantes con precisión para construir la torre más alta. Las caídas perfectas conservan el ancho. 10 niveles con altura objetivo.",
+    "fr": "Lâchez les blocs coulissants avec précision pour bâtir la tour la plus haute. Les lâchers parfaits conservent la largeur. 10 niveaux à hauteur cible.",
+    "ko": "움직이는 블록을 정확히 떨어뜨려 가장 높은 탑을 쌓으세요. 완벽하게 떨어뜨리면 너비가 유지됩니다. 목표 높이가 있는 10개 레벨.",
+    "pt": "Solte os blocos deslizantes com precisão para construir a torre mais alta. Encaixes perfeitos mantêm a largura. 10 níveis com altura-alvo.",
+    "th": "วางบล็อกที่เลื่อนไปมาให้พอดีเพื่อสร้างหอคอยที่สูงที่สุด การวางพอดีจะคงความกว้างไว้ มี 10 ด่านกำหนดความสูงเป้าหมาย",
+    "vi": "Thả các khối trượt thật chính xác để xây tòa tháp cao nhất. Thả hoàn hảo sẽ giữ nguyên chiều rộng. 10 cấp độ theo chiều cao mục tiêu.",
+    "zh": "精准放下滑动的方块，搭建最高的塔。完美放置可保持塔身宽度。10 关，目标为不同高度。"
    },
    "playlists": [],
    "developer": {
@@ -290,7 +394,7 @@
    "history": [
     {
      "date": "2026-08-12",
-     "note": "Available in Bayhaqy Arcade"
+     "note": "Available in Bayhaqy Games"
     }
    ],
    "image": "assets/shots/stack-tower.png"
@@ -311,7 +415,15 @@
     "id": "Pantulkan bola melewati rintangan warna. Samakan warna untuk lolos. 10 level.",
     "ja": "カラフルな障害物をボールで抜けよう。色を合わせて通過する全10レベル。",
     "ru": "Проведите мяч через цветные препятствия, совпадая по цвету. 10 уровней.",
-    "hi": "रंगीन बाधाओं से गेंद को ऊपर ले जाएँ, रंग मिलाएँ। 10 स्तर।"
+    "hi": "रंगीन बाधाओं से गेंद को ऊपर ले जाएँ, रंग मिलाएँ। 10 स्तर।",
+    "ar": "ارتدّ بالكرة صعودًا عبر عوائق ملونة، وبدّل الألوان لتطابقها. 10 مستويات بعوائق دوّارة ومتحركة.",
+    "es": "Haz rebotar la pelota hacia arriba atravesando obstáculos de colores. Cambia de color para coincidir. 10 niveles con obstáculos giratorios y móviles.",
+    "fr": "Faites rebondir la balle à travers des obstacles colorés. Changez de couleur pour correspondre. 10 niveaux avec des obstacles rotatifs et mobiles.",
+    "ko": "색깔 장애물을 통과하며 공을 튕겨 올리세요. 공의 색을 장애물 색에 맞춰 바꾸세요. 회전하고 움직이는 장애물이 있는 10개 레벨.",
+    "pt": "Faça a bola quicar para cima passando por obstáculos coloridos. Troque de cor para combinar. 10 níveis com obstáculos giratórios e móveis.",
+    "th": "เด้งลูกบอลขึ้นผ่านสิ่งกีดขวางสี สลับสีให้ตรงกัน 10 ด่าน พร้อมสิ่งกีดขวางที่หมุนและเคลื่อนที่",
+    "vi": "Nảy quả bóng lên qua các chướng ngại vật màu. Đổi màu để khớp. 10 cấp độ với chướng ngại vật xoay và di chuyển.",
+    "zh": "让小球弹跳穿过彩色障碍，切换颜色以匹配。10 关，包含旋转和移动的障碍。"
    },
    "playlists": [],
    "developer": {
@@ -327,7 +439,7 @@
    "history": [
     {
      "date": "2026-08-12",
-     "note": "Available in Bayhaqy Arcade"
+     "note": "Available in Bayhaqy Games"
     }
    ],
    "image": "assets/shots/color-switch.png"
@@ -348,7 +460,15 @@
     "id": "Game lari unik: sekali ketuk membalik gravitasi. Bertahan 30 sampai 180 detik di 10 level.",
     "ja": "タップで重力が反転する新感覚ランゲーム。30～180秒生き残る全10レベル。",
     "ru": "Бегалка, где касание меняет гравитацию. Продержитесь от 30 до 180 секунд.",
-    "hi": "एक अनोखा रनर: एक टैप से गुरुत्वाकर्षण पलटता है। 10 स्तरों में 30 से 180 सेकंड टिकें।"
+    "hi": "एक अनोखा रनर: एक टैप से गुरुत्वाकर्षण पलटता है। 10 स्तरों में 30 से 180 सेकंड टिकें।",
+    "ar": "لعبة جري مبتكرة تقلب فيها نقرة واحدة الجاذبية. اصمد من 30 ثانية إلى 180 ثانية عبر 10 مستويات من الفوضى المتصاعدة.",
+    "es": "Un original juego de correr en el que un toque invierte la gravedad. Sobrevive de 30 a 180 segundos en 10 niveles de caos creciente.",
+    "fr": "Un runner original où une seule touche inverse la gravité. Survivez de 30 s à 180 s sur 10 niveaux de chaos croissant.",
+    "ko": "한 번 탭하면 중력이 뒤집히는 신선한 러너 게임. 점점 혼란스러워지는 10개 레벨에서 30초에서 180초까지 버티세요.",
+    "pt": "Um jogo de corrida inovador em que um toque inverte a gravidade. Sobreviva de 30 a 180 segundos em 10 níveis de caos crescente.",
+    "th": "เกมวิ่งแนวใหม่ที่แตะครั้งเดียวก็พลิกแรงโน้มถ่วง เอาตัวรอด 30 ถึง 180 วินาทีใน 10 ด่านที่ความวุ่นวายเพิ่มขึ้นเรื่อย ๆ",
+    "vi": "Game chạy độc đáo, một lần chạm là đảo ngược trọng lực. Sống sót từ 30 đến 180 giây qua 10 cấp độ ngày càng hỗn loạn.",
+    "zh": "一款新颖的跑酷游戏，轻点一下即可翻转重力。在 10 关不断升级的混乱中坚持 30 秒至 180 秒。"
    },
    "playlists": [],
    "developer": {
@@ -364,7 +484,7 @@
    "history": [
     {
      "date": "2026-08-12",
-     "note": "Available in Bayhaqy Arcade"
+     "note": "Available in Bayhaqy Games"
     }
    ],
    "image": "assets/shots/gravity-flip.png"
@@ -385,7 +505,15 @@
     "id": "Game motor 3D gratis: nyelip di kemacetan jam pulang kantor di Jakarta.",
     "ja": "ジャカルタの帰宅ラッシュをバイクですり抜ける無料3Dゲーム。",
     "ru": "Бесплатная 3D-игра: протискивайтесь на мотоцикле через пробки по Джакарте.",
-    "hi": "मुफ़्त 3D बाइक गेम: जकार्ता के भीड़-भरे ट्रैफ़िक में से निकलें।"
+    "hi": "मुफ़्त 3D बाइक गेम: जकार्ता के भीड़-भरे ट्रैफ़िक में से निकलें।",
+    "ar": "لعبة دراجة نارية ثلاثية الأبعاد مجانية: شق طريقك بين زحام ساعة الذروة في جاكرتا.",
+    "es": "Juego gratuito de motos en 3D: abre paso entre el tráfico de hora punta en Yakarta.",
+    "fr": "Jeu de moto 3D gratuit : slalomez dans le trafic de l'heure de pointe à Jakarta.",
+    "ko": "무료 3D 오토바이 게임: 러시아워 자카르타의 교통 체증 사이를 빠져나가세요.",
+    "pt": "Jogo gratuito de moto em 3D: espreme-se pelo trânsito da hora do rush em Jacarta.",
+    "th": "เกมมอเตอร์ไซค์ 3D ฟรี ลอดผ่านการจราจรชั่วโมงเร่งด่วนในจาการ์ตา",
+    "vi": "Game xe máy 3D miễn phí: luồn lách qua dòng xe giờ cao điểm ở Jakarta.",
+    "zh": "免费 3D 摩托车游戏：在雅加达高峰时段的车流中穿行。"
    },
    "playlists": [
     "nyelip",
@@ -418,7 +546,15 @@
     "id": "Game motor 3D gratis: nyelip di kemacetan jam pulang kantor di Bandung.",
     "ja": "バンドンの帰宅ラッシュをバイクですり抜ける無料3Dゲーム。",
     "ru": "Бесплатная 3D-игра: протискивайтесь на мотоцикле через пробки по Бандунгу.",
-    "hi": "मुफ़्त 3D बाइक गेम: बांडुंग के भीड़-भरे ट्रैफ़िक में से निकलें।"
+    "hi": "मुफ़्त 3D बाइक गेम: बांडुंग के भीड़-भरे ट्रैफ़िक में से निकलें।",
+    "ar": "لعبة دراجة نارية ثلاثية الأبعاد مجانية: شق طريقك بين زحام ساعة الذروة في باندونغ.",
+    "es": "Juego gratuito de motos en 3D: abre paso entre el tráfico de hora punta en Bandung.",
+    "fr": "Jeu de moto 3D gratuit : slalomez dans le trafic de l'heure de pointe à Bandung.",
+    "ko": "무료 3D 오토바이 게임: 러시아워 반둥의 교통 체증 사이를 빠져나가세요.",
+    "pt": "Jogo gratuito de moto em 3D: espreme-se pelo trânsito da hora do rush em Bandung.",
+    "th": "เกมมอเตอร์ไซค์ 3D ฟรี ลอดผ่านการจราจรชั่วโมงเร่งด่วนในบันดุง",
+    "vi": "Game xe máy 3D miễn phí: luồn lách qua dòng xe giờ cao điểm ở Bandung.",
+    "zh": "免费 3D 摩托车游戏：在万隆高峰时段的车流中穿行。"
    },
    "playlists": [
     "nyelip",
@@ -451,7 +587,15 @@
     "id": "Game motor 3D gratis: nyelip di kemacetan jam pulang kantor di Surabaya.",
     "ja": "スラバヤの帰宅ラッシュをバイクですり抜ける無料3Dゲーム。",
     "ru": "Бесплатная 3D-игра: протискивайтесь на мотоцикле через пробки по Сурабае.",
-    "hi": "मुफ़्त 3D बाइक गेम: सुराबाया के भीड़-भरे ट्रैफ़िक में से निकलें।"
+    "hi": "मुफ़्त 3D बाइक गेम: सुराबाया के भीड़-भरे ट्रैफ़िक में से निकलें।",
+    "ar": "لعبة دراجة نارية ثلاثية الأبعاد مجانية: شق طريقك بين زحام ساعة الذروة في سورابايا.",
+    "es": "Juego gratuito de motos en 3D: abre paso entre el tráfico de hora punta en Surabaya.",
+    "fr": "Jeu de moto 3D gratuit : slalomez dans le trafic de l'heure de pointe à Surabaya.",
+    "ko": "무료 3D 오토바이 게임: 러시아워 수라바야의 교통 체증 사이를 빠져나가세요.",
+    "pt": "Jogo gratuito de moto em 3D: espreme-se pelo trânsito da hora do rush em Surabaya.",
+    "th": "เกมมอเตอร์ไซค์ 3D ฟรี ลอดผ่านการจราจรชั่วโมงเร่งด่วนในสุราบายา",
+    "vi": "Game xe máy 3D miễn phí: luồn lách qua dòng xe giờ cao điểm ở Surabaya.",
+    "zh": "免费 3D 摩托车游戏：在泗水高峰时段的车流中穿行。"
    },
    "playlists": [
     "nyelip",
@@ -484,7 +628,15 @@
     "id": "Game motor 3D gratis: nyelip di kemacetan jam pulang kantor di Medan.",
     "ja": "メダンの帰宅ラッシュをバイクですり抜ける無料3Dゲーム。",
     "ru": "Бесплатная 3D-игра: протискивайтесь на мотоцикле через пробки по Медану.",
-    "hi": "मुफ़्त 3D बाइक गेम: मेदान के भीड़-भरे ट्रैफ़िक में से निकलें।"
+    "hi": "मुफ़्त 3D बाइक गेम: मेदान के भीड़-भरे ट्रैफ़िक में से निकलें।",
+    "ar": "لعبة دراجة نارية ثلاثية الأبعاد مجانية: شق طريقك بين زحام ساعة الذروة في ميدان.",
+    "es": "Juego gratuito de motos en 3D: abre paso entre el tráfico de hora punta en Medan.",
+    "fr": "Jeu de moto 3D gratuit : slalomez dans le trafic de l'heure de pointe à Medan.",
+    "ko": "무료 3D 오토바이 게임: 러시아워 메단의 교통 체증 사이를 빠져나가세요.",
+    "pt": "Jogo gratuito de moto em 3D: espreme-se pelo trânsito da hora do rush em Medan.",
+    "th": "เกมมอเตอร์ไซค์ 3D ฟรี ลอดผ่านการจราจรชั่วโมงเร่งด่วนในเมดาน",
+    "vi": "Game xe máy 3D miễn phí: luồn lách qua dòng xe giờ cao điểm ở Medan.",
+    "zh": "免费 3D 摩托车游戏：在棉兰高峰时段的车流中穿行。"
    },
    "playlists": [
     "nyelip",
@@ -517,7 +669,15 @@
     "id": "Cabut alis yang berantakan pakai pinset.",
     "ja": "はみ出た毛をピンセットでつまんで抜こう。",
     "ru": "Поймайте волосок пинцетом и выдерните его.",
-    "hi": "चिमटी से बिखरा बाल पकड़कर निकालें।"
+    "hi": "चिमटी से बिखरा बाल पकड़कर निकालें।",
+    "ar": "التقط شعرة شاردة بالملقط، ثم اسحبها.",
+    "es": "Atrapa un pelo suelto con las pinzas y luego sácalo.",
+    "fr": "Attrapez un poil rebelle avec la pince à épiler, puis arrachez-le.",
+    "ko": "핀셋으로 삐져나온 털을 집은 뒤 뽑아내세요.",
+    "pt": "Pegue um fio de cabelo rebelde com a pinça e depois arranque-o.",
+    "th": "คีบเส้นขนจรด้วยแหนบ แล้วดึงออกให้หลุด",
+    "vi": "Dùng nhíp gắp sợi lông đi lạc, rồi nhổ nó ra.",
+    "zh": "用镊子夹住一根乱眉，然后把它拔掉。"
    },
    "playlists": [
     "viral",
@@ -551,7 +711,15 @@
     "id": "Berkendara 24 km dari danau Alpen ke pesisir Italia.",
     "ja": "アルプスの湖からイタリアの海岸まで24kmをドライブ。",
     "ru": "Проедьте 24 км от альпийского озера до побережья Италии.",
-    "hi": "आल्प्स की झील से इटली के तट तक 24 किमी ड्राइव करें।"
+    "hi": "आल्प्स की झील से इटली के तट तक 24 किमी ड्राइव करें।",
+    "ar": "قُد 24 كم من بحيرة ألبية حتى ساحل إيطاليا.",
+    "es": "Conduce 24 km desde un lago alpino hasta la costa italiana.",
+    "fr": "Conduisez 24 km depuis un lac alpin jusqu'à la côte italienne.",
+    "ko": "알프스 호수에서 이탈리아 해안까지 24km를 운전하세요.",
+    "pt": "Dirija 24 km de um lago alpino até a costa italiana.",
+    "th": "ขับ 24 กิโลเมตรจากทะเลสาบบนเทือกเขาแอลป์ไปสู่ชายฝั่งอิตาลี",
+    "vi": "Lái 24 km từ hồ núi Alps tới bờ biển Ý.",
+    "zh": "驾车行驶 24 公里，从阿尔卑斯湖一路抵达意大利海岸。"
    },
    "playlists": [
     "viral",
@@ -586,7 +754,15 @@
     "id": "Bawa coupe biru melewati Kitano menuju Lembah Kasumi.",
     "ja": "青いクーペで北野を抜け、霞の谷へ。",
     "ru": "Проедьте на синем купе через Китано в долину Касуми.",
-    "hi": "नीली कूपे से कितानो होते हुए कासुमी घाटी जाएँ।"
+    "hi": "नीली कूपे से कितानो होते हुए कासुमी घाटी जाएँ।",
+    "ar": "قُد كوبيه أزرق عبر كيتانو وصولًا إلى وادي كاسومي.",
+    "es": "Conduce un cupé azul por Kitano y hasta el valle de Kasumi.",
+    "fr": "Prenez un coupé bleu à travers Kitano jusqu'à la vallée de Kasumi.",
+    "ko": "파란색 쿠페를 타고 키타노를 지나 카스미 계곡으로 달리세요.",
+    "pt": "Leve um cupê azul por Kitano e pelo Vale Kasumi.",
+    "th": "ขับคูเป้สีน้ำเงินผ่านคิตาโนะและเข้าสู่หุบเขาคาสุมิ",
+    "vi": "Lái chiếc coupe màu xanh qua Kitano và vào thung lũng Kasumi.",
+    "zh": "驾驶蓝色双门轿跑穿过北野，驶入霞谷。"
    },
    "playlists": [
     "viral",
@@ -621,7 +797,15 @@
     "id": "Jelajahi Kanpur dengan dunia terbuka dan kabur dari kejaran polisi.",
     "ja": "オープンワールドのカーンプルを走り、警察から逃げよう。",
     "ru": "Открытый мир Канпура: катайтесь и уходите от полиции.",
-    "hi": "खुली दुनिया वाले कानपुर में घूमें और पुलिस से बचें।"
+    "hi": "खुली दुनिया वाले कानपुर में घूमें और पुलिस से बचें।",
+    "ar": "اركب وقُد واهرب من الشرطة عبر مدينة كانبور المفتوحة، من محطة كانبور المركزية حتى سد نهر الغانج.",
+    "es": "Conduce, maneja y huye de la policía en un Kanpur de mundo abierto, desde la estación central hasta la presa del Ganges.",
+    "fr": "Roulez, conduisez et échappez à la police dans un Kanpur en monde ouvert, de la gare centrale de Kanpur au barrage du Gange.",
+    "ko": "오픈월드 칸푸르에서 타고, 운전하고, 경찰을 따돌리세요. 칸푸르 센트럴에서 갠지스 댐까지 이동합니다.",
+    "pt": "Pilote, dirija e fuja da polícia por um Kanpur de mundo aberto, da estação central até a Barragem do Ganges.",
+    "th": "ขับ ปั่น และหนีตำรวจในกานปูร์แบบโลกเปิด ตั้งแต่สถานีกลางกานปูร์ไปจนถึงเขื่อนแม่น้ำคงคา",
+    "vi": "Cưỡi, lái xe và thoát khỏi cảnh sát trên thế giới mở Kanpur, từ ga Kanpur Central đến đập Ganga Barrage.",
+    "zh": "在开放世界的坎普尔骑行、驾驶并甩开警察，从坎普尔中央车站一路抵达恒河大坝。"
    },
    "playlists": [
     "viral",
@@ -655,7 +839,15 @@
     "id": "Sepak bola taman 4v4 bergaya anime, 2 pemain lokal dan online.",
     "ja": "アニメ風の4対4公園サッカー。ローカル2人とオンライン対戦。",
     "ru": "Дворовый футбол 4×4 в аниме-стиле: локально и онлайн.",
-    "hi": "ऐनिमे शैली का 4v4 पार्क फ़ुटबॉल, लोकल और ऑनलाइन।"
+    "hi": "ऐनिमे शैली का 4v4 पार्क फ़ुटबॉल, लोकल और ऑनलाइन।",
+    "ar": "كرة قدم بأسلوب الأنمي بنظام 4 ضد 4 في الحدائق، مع لاعب ثانٍ محلي، ولعب عبر الإنترنت، وصوت مُولَّد إجرائيًا.",
+    "es": "Fútbol de parque 4 contra 4 al estilo anime, con 2 jugadores en local, juego en línea y audio procedural.",
+    "fr": "Football de parc 4 contre 4 au style anime, avec 2 joueurs en local, jeu en ligne et audio procédural.",
+    "ko": "애니메이션 스타일의 4대4 파크 축구. 로컬 2P, 온라인 플레이, 절차적 오디오를 지원합니다.",
+    "pt": "Futebol de parque 4 contra 4 em estilo anime, com 2 jogadores locais, modo online e áudio procedural.",
+    "th": "ฟุตบอลในสวนสไตล์อนิเมะ 4 ต่อ 4 เล่นสองคนในเครื่องเดียวกัน เล่นออนไลน์ได้ และมีเสียงแบบ procedural",
+    "vi": "Bóng đá sân công viên 4 đấu 4 phong cách anime, có chơi 2 người cùng máy, chơi online và âm thanh tạo tự động.",
+    "zh": "动漫风格的 4 对 4 公园足球，支持本地双人、在线对战和程序化音频。"
    },
    "playlists": [
     "viral",
@@ -690,7 +882,15 @@
     "id": "Satu sel, 200 juta saingan, satu sel telur: balapan untuk lahir.",
     "ja": "2億のライバルと1つの卵子を目指すレース。",
     "ru": "Один из двухсот миллионов: гонка за право родиться.",
-    "hi": "बीस करोड़ प्रतिद्वंद्वी, एक अंडाणु: जन्म की दौड़।"
+    "hi": "बीस करोड़ प्रतिद्वंद्वी, एक अंडाणु: जन्म की दौड़।",
+    "ar": "خلية واحدة، ومئتا مليون منافس، وبيضة واحدة — تسابق لتولد.",
+    "es": "Una célula, doscientos millones de rivales, un óvulo: compite por nacer primero.",
+    "fr": "Une cellule, deux cents millions de rivaux, un seul œuf : course pour naître.",
+    "ko": "하나의 세포, 2억 명의 경쟁자, 하나의 난자. 태어나기 위해 경주하세요.",
+    "pt": "Uma célula, duzentos milhões de rivais, um óvulo: corra para nascer.",
+    "th": "เซลล์เดียว คู่แข่งสองร้อยล้าน ไข่ฟองเดียว แข่งให้ได้เกิด",
+    "vi": "Một tế bào, hai trăm triệu đối thủ, một quả trứng — đua để được sinh ra.",
+    "zh": "一个细胞，两亿个对手，一颗卵——赛跑，抢先出生。"
    },
    "playlists": [
     "viral",
@@ -723,7 +923,15 @@
     "id": "Pasang bulu mata satu per satu atau lakukan lash lift.",
     "ja": "まつげエクステを一本ずつ、またはまつげパーマ。",
     "ru": "Наращивайте ресницы по одной или сделайте ламинирование.",
-    "hi": "एक-एक पलक लगाएँ या लैश लिफ़्ट करें।"
+    "hi": "एक-एक पलक लगाएँ या लैश लिफ़्ट करें।",
+    "ar": "رَكِّب الرموش خصلةً خصلةً، أو قدّم لعميلتك رفع الرموش.",
+    "es": "Coloca extensiones pestaña por pestaña o dale un lifting de pestañas a tu clienta.",
+    "fr": "Posez les extensions un cil à la fois, ou faites un rehaussement de cils à votre cliente.",
+    "ko": "속눈썹 연장을 한 가닥씩 붙이거나, 고객에게 속눈썹 펌을 해 주세요.",
+    "pt": "Aplique extensões um cílio de cada vez ou faça um lifting de cílios na sua cliente.",
+    "th": "ต่อขนตาทีละเส้น หรือดัดขนตาให้ลูกค้า",
+    "vi": "Nối mi từng sợi một, hoặc uốn mi cho khách hàng.",
+    "zh": "逐根为客人接上睫毛，或为客人做睫毛提拉。"
    },
    "playlists": [
     "viral",
@@ -757,7 +965,15 @@
     "id": "Dua ikan berjoget di talenan, sementara pisau selalu mengintai.",
     "ja": "まな板で踊る2匹の魚に包丁が迫る。",
     "ru": "Две рыбы танцуют на разделочной доске, а нож рядом.",
-    "hi": "चॉपिंग बोर्ड पर नाचती दो मछलियाँ और पास में चाकू।"
+    "hi": "चॉपिंग बोर्ड पर नाचती दो मछलियाँ और पास में चाकू।",
+    "ar": "سمكتان تقفان على لوح التقطيع وتبدآن بالرقص — والسكين ليست بعيدة أبدًا.",
+    "es": "Dos peces se levantan sobre la tabla de cortar y empiezan a bailar, y el cuchillo nunca está lejos.",
+    "fr": "Deux poissons se dressent sur la planche à découper et se mettent à danser, et le couteau n'est jamais loin.",
+    "ko": "도마 위의 물고기 두 마리가 일어나 춤을 추기 시작합니다. 칼은 언제나 가까이에 있습니다.",
+    "pt": "Dois peixes se levantam na tábua de corte e começam a dançar, e a faca nunca está longe.",
+    "th": "ปลาสองตัวลุกขึ้นยืนบนเขียงแล้วเริ่มเต้น และมีดไม่เคยอยู่ไกลตัว",
+    "vi": "Hai con cá đứng dậy trên thớt và bắt đầu nhảy múa — còn con dao thì luôn ở gần đó.",
+    "zh": "两条鱼在砧板上站起来开始跳舞——而刀总是近在咫尺。"
    },
    "playlists": [
     "viral"
@@ -790,7 +1006,15 @@
     "id": "Balap motor sudut pandang orang pertama melawan rival nomor 27.",
     "ja": "一人称視点のバイクレースで27番のライバルと勝負。",
     "ru": "Мотогонка от первого лица против соперника №27.",
-    "hi": "प्रथम-व्यक्ति बाइक रेस, प्रतिद्वंद्वी नंबर 27 के ख़िलाफ़।"
+    "hi": "प्रथम-व्यक्ति बाइक रेस, प्रतिद्वंद्वी नंबर 27 के ख़िलाफ़।",
+    "ar": "سباق دراجات نارية واقعي بمنظور الشخص الأول ضد المنافس رقم 27",
+    "es": "Carreras de motos en primera persona con gráficos fotorrealistas contra el rival n.º 27",
+    "fr": "Course de moto photoréaliste à la première personne contre le rival n° 27",
+    "ko": "라이벌 No. 27과 겨루는 사실적인 1인칭 오토바이 로드 레이스.",
+    "pt": "Corrida de moto em primeira pessoa com visual fotorrealista contra o rival nº 27.",
+    "th": "แข่งมอเตอร์ไซค์บนถนนมุมมองบุคคลที่หนึ่งแบบสมจริงราวภาพถ่าย ต่อกรกับคู่แข่งหมายเลข 27",
+    "vi": "Đua mô tô đường trường góc nhìn thứ nhất, chân thực như ảnh, đấu với đối thủ số 27",
+    "zh": "写实的第一人称摩托车公路竞速，对手是 27 号车手。"
    },
    "playlists": [
     "viral",
@@ -825,7 +1049,15 @@
     "id": "Rias wajah 3D lengkap lalu bandingkan dengan wajah polos.",
     "ja": "3Dのお客様にフルメイクをしてすっぴんと比較。",
     "ru": "Сделайте полный макияж 3D-гостье и сравните результат.",
-    "hi": "3D मेहमान का पूरा मेकअप करें और तुलना करें।"
+    "hi": "3D मेहमान का पूरा मेकअप करें और तुलना करें।",
+    "ar": "قدّم مكياجًا كاملًا للوجه لضيفة ثلاثية الأبعاد، من الكريم الأساس حتى الرموش، وقارنها بالوجه الطبيعي.",
+    "es": "Dale a una invitada 3D un maquillaje completo, desde la base hasta las pestañas, y compáralo con el rostro sin maquillar.",
+    "fr": "Offrez un maquillage complet à un invité 3D, de la base aux cils, puis comparez avec le visage nu.",
+    "ko": "3D 게스트에게 파운데이션부터 속눈썹까지 전체 얼굴 메이크업을 해 주고, 맨 얼굴과 비교해 보세요.",
+    "pt": "Faça uma maquiagem completa em um convidado 3D, da base aos cílios, e compare com o rosto sem maquiagem.",
+    "th": "แต่งหน้าแขก 3D ตั้งแต่รองพื้นจนถึงขนตา แล้วเทียบกับใบหน้าเปล่า ๆ",
+    "vi": "Trang điểm toàn mặt cho khách 3D, từ kem nền đến mi, rồi so sánh với khuôn mặt mộc.",
+    "zh": "为 3D 来宾完成全脸化妆，从粉底到睫毛，再与素颜进行对比。"
    },
    "playlists": [
     "viral"
@@ -858,7 +1090,15 @@
     "id": "Bersihkan liang telinga pelan-pelan lewat kamera endoskop.",
     "ja": "内視鏡で耳の中をのぞき、耳あかをゆっくり取ろう。",
     "ru": "Аккуратно чистите ухо, глядя через эндоскоп.",
-    "hi": "एंडोस्कोप से देखते हुए कान धीरे-धीरे साफ़ करें।"
+    "hi": "एंडोस्कोप से देखते हुए कान धीरे-धीरे साफ़ करें।",
+    "ar": "انظر داخل قناة الأذن عبر منظار داخلي، وانزع ببطء، بخطاف وسحب، السدادات العنيدة من شمع الأذن.",
+    "es": "Mira dentro del canal auditivo con un endoscopio y ve sacando poco a poco, con gancho y tirón, los tapones de cerumen más difíciles.",
+    "fr": "Regardez dans un conduit auditif avec un endoscope et retirez lentement, en décollant, accrochant et tirant, les bouchons de cérumen tenaces.",
+    "ko": "내시경을 통해 귓속을 들여다보고, 완강한 귀지 덩어리를 천천히 벗겨내고 걸어서 꺼내세요.",
+    "pt": "Olhe dentro do canal auditivo por um endoscópio e retire, aos poucos, tampões de cerume teimosos, com descolar, fisgar e puxar.",
+    "th": "ส่องเข้าไปในช่องหูผ่านกล้องเอนโดสโคป แล้วค่อย ๆ ลอก เกี่ยว และดึงขี้หูที่ติดแน่นออกมา",
+    "vi": "Nhìn vào ống tai qua nội soi và từ từ bóc, móc, kéo ra những cục ráy tai bám chặt.",
+    "zh": "通过内窥镜窥探耳道，慢慢剥离、钩出并拉出顽固的耳垢栓。"
    },
    "playlists": [
     "viral",
@@ -891,7 +1131,15 @@
     "id": "Reli malam musim dingin menembus hutan pinus bersalju.",
     "ja": "雪の松林を駆ける一人称ナイトラリー。",
     "ru": "Ночное зимнее ралли по заснеженному сосновому лесу.",
-    "hi": "बर्फ़ीले जंगल में रात की विंटर रैली।"
+    "hi": "बर्फ़ीले जंगल में रात की विंटर रैली।",
+    "ar": "سباق رالي شتوي ليلي بمنظور الشخص الأول عبر غابة صنوبر مغطاة بالثلج، من داخل مقصورة قيادة كلاسيكية من التسعينيات.",
+    "es": "Rally nocturno de invierno en primera persona por un bosque de pinos cubierto de nieve, desde la cabina de un clásico de los 90.",
+    "fr": "Rallye d'hiver de nuit à la première personne dans une forêt de pins enneigée, depuis le cockpit d'une voiture classique des années 90.",
+    "ko": "90년대 클래식 운전석에서 바라보는 1인칭 시점, 눈 덮인 소나무 숲을 달리는 겨울밤 랠리.",
+    "pt": "Rali noturno de inverno em primeira pessoa por uma floresta de pinheiros coberta de neve, dentro de um clássico cockpit dos anos 90.",
+    "th": "แรลลี่ฤดูหนาวกลางคืนแบบมุมมองบุคคลที่หนึ่งผ่านป่าสนที่ปกคลุมด้วยหิมะ จากภายในห้องนักบินคลาสสิกยุค 90",
+    "vi": "Giải rally mùa đông ban đêm góc nhìn thứ nhất qua rừng thông phủ tuyết, từ buồng lái cổ điển thập niên 90.",
+    "zh": "在经典的 90 年代座舱内，以第一人称视角夜驰穿越被雪覆盖的松林，参加冬季拉力赛。"
    },
    "playlists": [
     "viral",
@@ -925,7 +1173,15 @@
     "id": "Jadi nyamuk semalam: menyelinap, minum, dan kabur sebelum ditepok.",
     "ja": "蚊になって忍び込み、血を吸い、叩かれる前に逃げろ。",
     "ru": "Станьте комаром: проберитесь, напейтесь и улетите.",
-    "hi": "मच्छर बनें: घुसें, ख़ून पिएँ और थप्पड़ से पहले भागें।"
+    "hi": "मच्छर बनें: घुसें, ख़ून पिएँ और थप्पड़ से पहले भागें।",
+    "ar": "ليلة صيفية كاملة كبعوضة: تسلّل إلى الداخل، واشرب حتى تشبع، واهرب قبل أن تسقط اليد.",
+    "es": "Una noche de verano como mosquito: entra, bebe hasta saciarte y escapa antes de que caiga la mano",
+    "fr": "Une nuit d'été dans la peau d'un moustique : entrez, buvez à volonté et échappez-vous avant que la main ne frappe.",
+    "ko": "어느 여름밤, 모기가 되어 몰래 들어가 실컷 피를 빨고, 손이 내려오기 전에 탈출하세요.",
+    "pt": "Uma noite de verão como mosquito: entre, sacie sua sede e escape antes que a mão caia.",
+    "th": "คืนฤดูร้อนคืนหนึ่งในฐานะยุง: แทรกตัวเข้าไป ดูดเลือดให้อิ่ม แล้วหนีไปก่อนที่มือจะฟาดลงมา",
+    "vi": "Một đêm hè làm muỗi: lẻn vào, hút no máu và thoát trước khi bàn tay ập xuống",
+    "zh": "一个夏夜，你是一只蚊子：潜入、吸饱血，然后在手掌落下前逃走。"
    },
    "playlists": [
     "viral"
@@ -958,7 +1214,15 @@
     "id": "Nyetir, jadi sopir taksi, balapan, dan jalan kaki di Tashkent 3D.",
     "ja": "3Dのタシケントで運転、タクシー、レース、散歩。",
     "ru": "Водите, работайте в такси и гуляйте по 3D-Ташкенту.",
-    "hi": "3D ताशकंद में गाड़ी चलाएँ, टैक्सी चलाएँ और घूमें।"
+    "hi": "3D ताशकंद में गाड़ी चलाएँ, टैक्सी चलाएँ और घूमें।",
+    "ar": "قُد، واعمل في مناوبة سيارة أجرة، وسابِق، وامشِ في طشقند ثلاثية الأبعاد، مع شرطة المرور والمخالفات واختبار القيادة وقصة.",
+    "es": "Conduce, haz un turno de taxi, corre y camina por un Taskent en 3D con policía de tráfico, multas, examen de conducir y una historia.",
+    "fr": "Conduisez, travaillez un service de taxi, courez et marchez dans un Tachkent 3D avec la police de la route, les amendes, un examen de conduite et une histoire.",
+    "ko": "3D 타슈켄트에서 운전하고, 택시 근무를 하고, 레이스를 펼치고, 걸어 다니세요. 교통경찰, 벌금, 운전면허 시험, 스토리가 함께합니다.",
+    "pt": "Dirija, faça um turno de táxi, corra e ande por um Tashkent 3D com polícia de trânsito, multas, prova de direção e uma história.",
+    "th": "ขับรถ ทำกะแท็กซี่ แข่ง และเดินในทาชเคนต์ 3D พร้อมตำรวจจราจร ค่าปรับ การสอบขับขี่ และเนื้อเรื่อง",
+    "vi": "Lái xe, làm ca taxi, đua và đi bộ trong Tashkent 3D với cảnh sát giao thông, phạt nguội, bài thi lái xe và một cốt truyện.",
+    "zh": "在 3D 塔什干驾车、跑出租车班次、竞速并步行穿行，应对交警、罚单，参加驾驶考试，并体验完整剧情。"
    },
    "playlists": [
     "viral",
@@ -992,7 +1256,15 @@
     "id": "Naik skuter menembus pasar ramai sambil ambil orderan kurir.",
     "ja": "混雑した市場をスクーターで走り、配達をこなそう。",
     "ru": "Гоняйте на скутере по рынку и берите заказы курьера.",
-    "hi": "भीड़ वाले बाज़ार में स्कूटर चलाकर कूरियर का काम करें।"
+    "hi": "भीड़ वाले बाज़ार में स्कूटर चलाकर कूरियर का काम करें।",
+    "ar": "قُد دراجة نارية عبر سوق مزدحم والتقط مهام التوصيل على الطريق.",
+    "es": "Conduce una scooter por un mercado abarrotado y recoge trabajos de mensajería por el camino.",
+    "fr": "Roulez en scooter dans un marché bondé et prenez des livraisons en chemin.",
+    "ko": "붐비는 시장을 스쿠터로 누비며 가는 길에 배달 일을 맡으세요.",
+    "pt": "Pilote uma scooter por um mercado lotado e pegue entregas no caminho.",
+    "th": "ขับสกู๊ตเตอร์ผ่านตลาดที่แออัด และรับงานส่งของระหว่างทาง",
+    "vi": "Đi xe tay ga qua khu chợ đông đúc và nhận việc giao hàng trên đường.",
+    "zh": "骑着摩托车穿过拥挤的市场，沿途接取快递单。"
    },
    "playlists": [
     "viral",
@@ -1026,7 +1298,15 @@
     "id": "Kenali pelanggan bukan manusia saat shift malam di minimarket.",
     "ja": "深夜のコンビニで人間でない客を見抜け。",
     "ru": "Распознавайте нелюдей в ночную смену в магазине.",
-    "hi": "रात की शिफ़्ट में ग़ैर-इंसान ग्राहकों को पहचानें।"
+    "hi": "रात की शिफ़्ट में ग़ैर-इंसान ग्राहकों को पहचानें।",
+    "ar": "اكتشف الزبائن غير البشريين خلال مناوبة ليلية في متجر بقالة ثلاثي الأبعاد، باستخدام خمس قواعد متصاعدة.",
+    "es": "Detecta a los clientes que no son humanos durante un turno nocturno en una tienda de conveniencia 3D, con cinco reglas cada vez más exigentes.",
+    "fr": "Repérez les clients non humains pendant un service nocturne dans une supérette 3D, avec cinq règles de plus en plus strictes.",
+    "ko": "3D 심야 편의점 근무 중 다섯 가지 점점 어려워지는 규칙을 따라 비인간 손님을 찾아내세요.",
+    "pt": "Encontre clientes que não são humanos durante um turno noturno em uma loja de conveniência 3D, seguindo cinco regras cada vez mais difíceis.",
+    "th": "ตรวจหาลูกค้าที่ไม่ใช่มนุษย์ระหว่างกะดึกในร้านสะดวกซื้อ 3D ตามกฎห้าข้อที่ยากขึ้นเรื่อย ๆ",
+    "vi": "Tìm khách không phải người trong ca làm đêm khuya tại cửa hàng tiện lợi 3D, theo năm quy tắc ngày càng khó.",
+    "zh": "在 3D 深夜便利店的轮班中，依据五条逐步升级的规则，找出非人类顾客。"
    },
    "playlists": [
     "viral",
@@ -1059,7 +1339,15 @@
     "id": "Bersihkan karang gigi dan noda kopi di model gigi 3D.",
     "ja": "3Dの歯の歯石とコーヒー汚れをきれいにしよう。",
     "ru": "Удаляйте зубной камень и налёт на 3D-зубах.",
-    "hi": "3D दाँतों से टार्टर और दाग़ साफ़ करें।"
+    "hi": "3D दाँतों से टार्टर और दाग़ साफ़ करें।",
+    "ar": "فتّت الجير المتصلب، واحكّ بقع القهوة، وصقّل الأسنان ثلاثية الأبعاد عبر 12 منطقة باستخدام خمس أدوات طب أسنان.",
+    "es": "Rompe el sarro endurecido, frota las manchas de café y pule dientes 3D en 12 zonas con cinco herramientas dentales.",
+    "fr": "Brisez le tartre durci, frottez les taches de café et polissez des dents 3D en 12 zones avec cinq outils dentaires.",
+    "ko": "굳은 치석을 깨뜨리고, 커피 얼룩을 문지르고, 다섯 가지 치과 도구로 12개 구역의 3D 치아를 닦으세요.",
+    "pt": "Quebre tártaro endurecido, esfregue manchas de café e polir os dentes 3D em 12 zonas usando cinco ferramentas odontológicas.",
+    "th": "ขูดหินปูนที่แข็ง ขัดคราบกาแฟ และขัดฟัน 3D ทั้ง 12 โซนด้วยเครื่องมือทันตกรรม 5 ชนิด",
+    "vi": "Đập mảng cao răng cứng, chà vết cà phê và đánh bóng răng 3D qua 12 vùng bằng năm dụng cụ nha khoa.",
+    "zh": "用五种牙科工具敲碎硬化牙垢、擦去咖啡渍，并打磨 3D 牙齿的 12 个区域。"
    },
    "playlists": [
     "viral"
@@ -1091,7 +1379,15 @@
     "id": "Racik bánh mì Vietnam sendiri lalu selipkan pesan rahasia.",
     "ja": "自分だけのバインミーを作り、秘密のメモを隠そう。",
     "ru": "Соберите свой бань-ми и спрячьте секретную записку.",
-    "hi": "अपना बान-मी बनाएँ और उसमें गुप्त संदेश छिपाएँ।"
+    "hi": "अपना बान-मी बनाएँ और उसमें गुप्त संदेश छिपाएँ।",
+    "ar": "حضّر خبز «بان مي» فيتنامي مخصصًا، وارسم قلبًا بصلصة الفلفل الحار، وأخفِ رسالة سرية داخل رابط هدية قابل للعب.",
+    "es": "Prepara un bánh mì vietnamita a tu gusto, dibuja un corazón con salsa de chile y esconde una nota secreta dentro de un enlace de regalo jugable.",
+    "fr": "Préparez un bánh mì vietnamien personnalisé, dessinez un cœur de sauce pimentée et cachez un mot secret dans un lien-cadeau jouable.",
+    "ko": "맞춤형 베트남 반미를 만들고, 칠리 소스로 하트를 그리고, 플레이 가능한 선물 링크 안에 비밀 메모를 숨기세요.",
+    "pt": "Monte um bánh mì vietnamita personalizado, desenhe um coração de molho de pimenta e esconda um bilhete secreto dentro de um link de presente jogável.",
+    "th": "ทำแซนด์วิชบั๋นหมี่เวียดนามตามสั่ง วาดหัวใจด้วยซอสพริก และซ่อนโน้ตลับไว้ในลิงก์ของขวัญที่เล่นได้",
+    "vi": "Làm bánh mì Việt Nam theo ý thích, vẽ trái tim bằng tương ớt và giấu một tờ giấy bí mật trong liên kết quà tặng có thể chơi được.",
+    "zh": "制作定制的越南法棍三明治，画一颗辣酱心形，并在可游玩的礼物链接中藏一张秘密纸条。"
    },
    "playlists": [
     "viral",
@@ -1125,7 +1421,15 @@
     "id": "Terbang dengan baju bertenaga, meliuk di antara gedung kota.",
     "ja": "パワードスーツで高層ビルの間を飛び回ろう。",
     "ru": "Летайте в силовом костюме между небоскрёбами.",
-    "hi": "पावर सूट पहनकर इमारतों के बीच उड़ें।"
+    "hi": "पावर सूट पहनकर इमारतों के बीच उड़ें।",
+    "ar": "انطلق بدرع قتالي مزوّد بمحرّك، واعبر أفق المدينة بالدفعات والحلقات والدورات البرميلية.",
+    "es": "Despega con un traje motorizado y atraviesa el horizonte de la ciudad con impulsos, bucles y tonneaus.",
+    "fr": "Décollez en armure motorisée et traversez la skyline de la ville entre accélérations, boucles et tonneaux.",
+    "ko": "동력 슈트를 입고 날아올라 부스트, 루프, 배럴 롤로 도시 스카이라인을 누비세요.",
+    "pt": "Decole com uma armadura motorizada e atravesse o skyline da cidade com impulsos, loopings e rolamentos de barril.",
+    "th": "บินขึ้นด้วยชุดพลังงาน แล้วร่อนผ่านเส้นขอบฟ้าเมืองด้วยการเร่งความเร็ว ลูปและบาร์เรลโรล",
+    "vi": "Cất cánh trong bộ giáp năng lượng và luồn qua đường chân trời thành phố với tăng tốc, vòng lượn và xoay cuộn.",
+    "zh": "穿上动力装甲升空，借助加速、翻滚和桶滚穿梭于城市天际线之间。"
    },
    "playlists": [
     "viral",
@@ -1159,7 +1463,15 @@
     "id": "Keliling Jakarta di browser: bajaj, ojol, angkot, dan 42 kendaraan.",
     "ja": "ブラウザでジャカルタを走ろう。42種の乗り物。",
     "ru": "Катайтесь по Джакарте: 42 вида транспорта.",
-    "hi": "पूरा जकार्ता घूमें: 42 वाहन और दूसरे खिलाड़ी।"
+    "hi": "पूरा जकार्ता घूमें: 42 वाहन और दूसरे खिलाड़ी।",
+    "ar": "قُد في جاكرتا كلها عبر متصفحك — bajaj وojol وangkot و42 مركبة، مع لاعبين آخرين على الطريق.",
+    "es": "Conduce todo Yakarta desde tu navegador: bajaj, ojol, angkot y 42 vehículos, con otros jugadores en la carretera.",
+    "fr": "Conduisez tout Jakarta dans votre navigateur : bajaj, ojol, angkot et 42 véhicules, avec d'autres joueurs sur la route.",
+    "ko": "브라우저에서 자카르타 전역을 운전하세요. 바자이, 오지을, 앙꼴 등 42종의 차량과 함께, 도로 위의 다른 플레이어도 만날 수 있습니다.",
+    "pt": "Dirija por todo o Jacarta no navegador: bajaj, ojol, angkot e 42 veículos, com outros jogadores na estrada.",
+    "th": "ขับรถทั่วจาการ์ตาบนเบราว์เซอร์ ทั้งบาจาจ โอจอล อังกอต และยานพาหนะ 42 คัน พร้อมผู้เล่นคนอื่นบนถนน",
+    "vi": "Lái khắp Jakarta ngay trên trình duyệt — bajaj, ojol, angkot và 42 phương tiện, cùng người chơi khác trên đường.",
+    "zh": "在浏览器中驾驶遍布雅加达的全城——包括 bajaj、ojol、angkot 在内的 42 种车辆，道路上还有其他玩家。"
    },
    "playlists": [
     "viral",
@@ -1194,7 +1506,15 @@
     "id": "Sepeda gunung kamera helm, ngebut menembus hutan pinus.",
     "ja": "ヘルメット視点で松林を全開ダウンヒル。",
     "ru": "Даунхилл от первого лица через сосновый лес.",
-    "hi": "हेलमेट कैम से जंगल में तेज़ माउंटेन बाइकिंग।"
+    "hi": "हेलमेट कैम से जंगल में तेज़ माउंटेन बाइकिंग।",
+    "ar": "ركوب دراجة جبلية بكاميرا الخوذة بأقصى سرعة بين الصنوبر على قمم فرنسية حقيقية.",
+    "es": "Bajada en bicicleta de montaña con cámara en el casco, a toda velocidad entre los pinos de cumbres reales de Francia.",
+    "fr": "VTT de descente en caméra casque à fond à travers les pins, sur de vrais sommets français.",
+    "ko": "헬멧 카메라 시점으로 프랑스 실제 봉우리 사이 소나무 숲을 전속력으로 달리는 산악자전거.",
+    "pt": "Mountain bike em câmera de capacete, a toda velocidade pelos pinheiros de picos reais da França.",
+    "th": "ปั่นจักรยานเสือภูเขาแบบกล้องติดหมวกกันน็อก พุ่งสุดแรงผ่านป่าสนบนยอดเขาในฝรั่งเศสจริง",
+    "vi": "Đạp xe địa hình nhìn từ mũ bảo hiểm, phóng hết tốc qua rừng thông trên các đỉnh núi thật ở Pháp.",
+    "zh": "头盔摄像机视角，在真实法国山峰的松林间全速山地骑行。"
    },
    "playlists": [
     "viral",
@@ -1227,7 +1547,15 @@
     "id": "Off-road di semak Australia: lumpur, sungai, dan bebatuan.",
     "ja": "オーストラリアの原野で本格オフロード。",
     "ru": "Бездорожье в австралийском буше: грязь и броды.",
-    "hi": "ऑस्ट्रेलिया के जंगल में ऑफ़-रोडिंग।"
+    "hi": "ऑस्ट्रेलिया के जंगल में ऑफ़-रोडिंग।",
+    "ar": "قيادة على الطرق الوعرة في الأدغال الأسترالية، بمحرك المؤلف المبني على Rust + WebGPU: طين، وعبور مجاري مائية، وتسلق صخور، وأقفال تفاضلية، وضغط إطارات، وطقس متغير ديناميكيًا.",
+    "es": "Todoterreno por el bush australiano con el motor Rust + WebGPU propio del autor: barro, cruces de arroyos, escalada de rocas, bloqueos de diferencial, presión de neumáticos y clima dinámico",
+    "fr": "Tout-terrain dans le bush australien avec le moteur Rust + WebGPU de l'auteur : boue, passages de ruisseaux, crawling sur rochers, blocages de différentiel, pression des pneus et météo dynamique",
+    "ko": "작가 자신의 Rust + WebGPU 엔진으로 구현한 호주 오지 오프로드: 진흙, 개울 건너기, 바위 오르기, 디퍼렌셜 락, 타이어 공기압, 동적 날씨.",
+    "pt": "Off-road no interior australiano, com o motor Rust + WebGPU do próprio autor: lama, travessias de riachos, escalada de rochas, bloqueios de diferencial, calibragem de pneus e clima dinâmico",
+    "th": "ออฟโรดในป่าพุ่มออสเตรเลียด้วยเอนจินที่ผู้สร้างเขียนขึ้นเองด้วย Rust + WebGPU: โคลน ข้ามลำธาร ไต่หิน ล็อกเฟือง ปรับแรงดันยาง และสภาพอากาศแบบไดนามิก",
+    "vi": "Off-road giữa bụi rậm Australia, chạy trên engine Rust + WebGPU do tác giả tự phát triển: bùn, vượt suối, leo đá, khóa vi sai, áp suất lốp và thời tiết động",
+    "zh": "在澳大利亚灌木丛中越野驾驶，基于作者自研的 Rust + WebGPU 引擎：泥泞、过溪、攀岩、差速锁、胎压和动态天气。"
    },
    "playlists": [
     "viral",
@@ -1262,7 +1590,15 @@
     "id": "Game tembak-menembak polisi dengan tampilan kamera badan.",
     "ja": "ボディカメラ視点のポリスシューター。",
     "ru": "Полицейский шутер с видом нагрудной камеры.",
-    "hi": "बॉडी-कैम दृश्य वाला पुलिस शूटर।"
+    "hi": "बॉडी-कैम दृश्य वाला पुलिस शूटर।",
+    "ar": "لعبة تصويب شرطية واقعية بكاميرا الجسد: نفّذ مذكرة توقيف في شارع إلم 1147 وفتّش منزلًا متداعيًا غرفةً غرفةً مع فريقك. أكثر لعبة لعبًا على Tesana هذا الأسبوع.",
+    "es": "Un tirador policial realista con cámara corporal: cumple una orden de registro en 1147 Elm St. y despeja una casa venida a menos habitación por habitación con tu escuadrón. El juego más jugado de Tesana esta semana.",
+    "fr": "Un simulateur de tir policier réaliste avec caméra-piéton : exécutez un mandat au 1147 Elm St. et nettoyez une maison délabrée pièce par pièce avec votre escouade. Le jeu le plus joué sur Tesana cette semaine.",
+    "ko": "사실적인 바디캠 경찰 슈터: 엘름 가 1147번지에서 영장을 집행하고 분대와 함께 낡은 집을 방마다 소탕하세요. 이번 주 Tesana에서 가장 많이 플레이된 게임입니다.",
+    "pt": "Um tiro policial realista com câmera corporal: cumpra um mandado na Rua Elm, 1147, e limpe uma casa abandonada cômodo por cômodo com sua equipe. O jogo mais jogado na Tesana nesta semana.",
+    "th": "เกมยิงตำรวจกล้องติดตัวแบบสมจริง: ไปปฏิบัติหมายจับที่ 1147 Elm St. และเคลียร์บ้านทรุดโทรมทีละห้องพร้อมหมู่ของคุณ เกมที่มีคนเล่นมากที่สุดบน Tesana ในสัปดาห์นี้",
+    "vi": "Game bắn súng cảnh sát với camera đeo người chân thực: thi hành lệnh khám tại 1147 Elm St. và dọn từng phòng của căn nhà xuống cấp cùng đội của bạn. Game được chơi nhiều nhất trên Tesana tuần này.",
+    "zh": "写实的执法记录仪警察射击游戏：在 1147 Elm St. 执行搜查令，与小队逐间清理一栋破旧的房屋。本周是 Tesana 上玩得最多的游戏。"
    },
    "playlists": [
     "viral",
@@ -1297,7 +1633,15 @@
     "id": "Taklukkan 6 jalur off-road berbatu dengan diff lock dan winch.",
     "ja": "6つの岩場コースをクロール走行で攻略。",
     "ru": "Шесть сложных трасс для рок-краулинга.",
-    "hi": "छह कठिन ऑफ़-रोड रास्ते पार करें।"
+    "hi": "छह कठिन ऑफ़-रोड रास्ते पार करें।",
+    "ar": "اعبر ستة مسارات وعرة في متنزه Blackridge الوطني بنظام التروس 4H/4L/Crawl، وأقفال تفاضلية، وضغط الإطارات، والسحب بالونش.",
+    "es": "Recorre seis rugosos senderos todoterreno en el Parque Nacional Blackridge con marchas 4H/4L/Crawl, bloqueos de diferencial, presión de neumáticos y cabrestante.",
+    "fr": "Franchissez six sentiers tout-terrain accidentés du parc national de Blackridge avec les réducteurs 4H/4L/Crawl, les blocages de différentiel, la pression des pneus et le treuillage.",
+    "ko": "블랙릿지 국립공원의 여섯 개 험준한 오프로드 코스를 4H/4L/크롤 기어, 디퍼렌셜 락, 타이어 공기압, 윈치로 기어가듯 넘어가세요.",
+    "pt": "Atravesse seis trilhas acidentadas no Parque Nacional Blackridge com marchas 4H/4L/Crawl, bloqueios de diferencial, calibragem de pneus e guincho.",
+    "th": "ไต่ผ่านเส้นทางออฟโรดขรุขระ 6 เส้นทางในอุทยานแห่งชาติ Blackridge พร้อมเกียร์ 4H/4L/Crawl ล็อกเฟือง แรงดันยาง และการใช้วินช์",
+    "vi": "Vượt sáu cung đường off-road gồ ghề trong Công viên Quốc gia Blackridge với số 4H/4L/Crawl, khóa vi sai, áp suất lốp và tời kéo.",
+    "zh": "在 Blackridge 国家公园的六条崎岖越野路线上攀爬，可使用 4H/4L/Crawl 挡位、差速锁、胎压和绞盘。"
    },
    "playlists": [
     "viral",
@@ -1331,7 +1675,15 @@
     "id": "Balap downhill di tangga batu dan gang sempit Genoa.",
     "ja": "ジェノバの石段と路地を下るレース。",
     "ru": "Городской даунхилл по лестницам Генуи.",
-    "hi": "जेनोआ की सीढ़ियों और गलियों में डाउनहिल रेस।"
+    "hi": "जेनोआ की सीढ़ियों और गलियों में डाउनहिल रेस।",
+    "ar": "سباق دراجات جبلية حضرية ثلاثي الأبعاد بمنظور الشخص الأول، نزولًا عبر درجات حجرية وأزقة ضيقة في جنوة",
+    "es": "Carrera de bicicleta de descenso urbana en 3D, en primera persona, por las escaleras de piedra y los callejones estrechos de Génova",
+    "fr": "Course de VTT de descente urbaine en 3D à la première personne, dans les escaliers de pierre et les ruelles étroites de Gênes",
+    "ko": "제노바의 돌계단과 좁은 골목을 내려가는 1인칭 3D 도시 다운힐 산악자전거 레이스.",
+    "pt": "Corrida de mountain bike urbana em downhill, em 3D e em primeira pessoa, descendo as escadarias de pedra e os becos estreitos de Gênova",
+    "th": "แข่งจักรยานดาวน์ฮิลล์ในเมืองแบบมุมมองบุคคลที่หนึ่ง 3D ลงบันไดหินและตรอกแคบ ๆ ในเจนัว",
+    "vi": "Đua xe đạp địa hình đô thị góc nhìn thứ nhất 3D, xuống những bậc đá và các con hẻm hẹp ở Genoa",
+    "zh": "第一人称 3D 城市山地速降竞速，穿过热那亚的石阶和狭窄小巷。"
    },
    "playlists": [
     "viral",
@@ -1365,7 +1717,15 @@
     "id": "Turuni bukit Valparaíso: 1,82 km dan 9 lompatan.",
     "ja": "バルパライソの丘を下る。9つのジャンプ。",
     "ru": "Спуск по холмам Вальпараисо с 9 трамплинами.",
-    "hi": "वालपाराइसो की पहाड़ियों से नौ जंप वाली उतराई।"
+    "hi": "वालपाराइसो की पहाड़ियों से नौ जंप वाली उतराई।",
+    "ar": "انطلق نحو تلال فالباراييزو على دراجة نزول — 1.82 كم، و230 متر ارتفاعًا، وتسع قفزات عبر مدينة ميناء تشيلية حقيقية.",
+    "es": "Lánzate por las colinas de Valparaíso en una bici de descenso: 1,82 km, 230 m de desnivel y nueve saltos por una auténtica ciudad portuaria chilena.",
+    "fr": "Dévalez les collines de Valparaíso en VTT de descente : 1,82 km, 230 m de dénivelé et neuf sauts à travers une vraie ville portuaire chilienne.",
+    "ko": "발파라이소의 언덕으로 다운힐 자전거를 타고 뛰어드세요. 1.82km, 고도차 230m, 칠레 항구 도시를 관통하는 아홉 번의 점프.",
+    "pt": "Desça as colinas de Valparaíso em uma bike de downhill: 1,82 km, 230 m de desnível e nove saltos por uma cidade portuária chilena de verdade.",
+    "th": "พุ่งลงเนินเขาของบัลปาไรโซบนจักรยานดาวน์ฮิลล์ — 1.82 กม. ความสูงลง 230 ม. และกระโดด 9 จุดผ่านเมืองท่าชิลีจริง",
+    "vi": "Lao xuống đồi Valparaíso trên xe đạp downhill — 1,82 km, độ cao giảm 230 m và chín cú nhảy qua thành phố cảng thật của Chile.",
+    "zh": "驾驶山地速降车冲入瓦尔帕莱索的山丘——全长 1.82 公里，落差 230 米，穿越智利真实港口城市中的九个跳台。"
    },
    "playlists": [
     "viral",
@@ -1399,7 +1759,15 @@
     "id": "Meluncur dengan longboard di ngarai pesisir saat senja.",
     "ja": "夕日の海岸峡谷をロングボードで滑走。",
     "ru": "Мчитесь на лонгборде по прибрежному каньону.",
-    "hi": "तटीय घाटी में लॉन्गबोर्ड से तेज़ सफ़र।"
+    "hi": "तटीय घाटी में लॉन्गबोर्ड से तेज़ सफ़र।",
+    "ar": "انحنِ بسرعة تتجاوز 70 ميلًا في الساعة، وانزلق بمنعطفات Coleman بقفازين عبر وادٍ ساحلي مشمس، لتسبق نيكو إلى البحر.",
+    "es": "Agáchate a más de 110 km/h y traza con guantes deslizamientos de Coleman por un cañón costero bañado por el sol para llegar al mar antes que Nico.",
+    "fr": "Calez-vous au-delà de 110 km/h et glissez avec des gants Coleman dans un canyon côtier ensoleillé pour atteindre la mer avant Nico.",
+    "ko": "시속 70마일을 넘기며 몸을 웅크린 채, 햇살 가득한 해안 협곡을 장갑 낀 콜먼 슬라이드로 누비고 니코보다 먼저 바다에 도착하세요.",
+    "pt": "Agache-se acima de 110 km/h e faça curvas com slides de longboard de luva por um cânion costeiro ensolarado para chegar ao mar antes do Nico.",
+    "th": "ก้มตัวเกิน 70 ไมล์ต่อชั่วโมง และโต้คลื่นสไลด์ลงหุบเขาชายฝั่งที่แสงอาทิตย์ส่องถึง เพื่อไปถึงทะเลก่อนนิโก้",
+    "vi": "Cúi người vượt 70 mph và lướt ván dài có găng tay Coleman xuống hẻm núi ven biển đầy nắng để về đích trước Nico.",
+    "zh": "时速超过 70 英里，俯身穿过沐浴在阳光中的海岸峡谷，带着戴手套的 Coleman 式滑行，抢在 Nico 之前抵达大海。"
    },
    "playlists": [
     "viral",
@@ -1433,7 +1801,15 @@
     "id": "Bertahan dari gelombang zombi di jalanan Manhattan.",
     "ja": "マンハッタンでゾンビの波を生き延びろ。",
     "ru": "Отбивайте волны зомби на Манхэттене.",
-    "hi": "मैनहटन में ज़ॉम्बी की लहरों से लड़ें।"
+    "hi": "मैनहटन में ज़ॉम्बी की लहरों से लड़ें।",
+    "ar": "قاتِل عبر موجات من الزومبي على شارع مانهاتن المشمس، في لعبة نجاة وتصويب بمنظور الشخص الثالث بتقنية WebGPU.",
+    "es": "Lucha contra oleadas de zombis por una avenida soleada de Manhattan en un shooter de supervivencia en tercera persona con WebGPU.",
+    "fr": "Combattez des vagues de zombies sur une avenue de Manhattan ensoleillée dans un shooter de survie WebGPU à la troisième personne.",
+    "ko": "WebGPU 3인칭 생존 슈터로, 햇살 가득한 맨해튼 대로를 따라 밀려오는 좀비 떼와 싸우세요.",
+    "pt": "Lute contra ondas de zumbis por uma avenida ensolarada de Manhattan, em um shooter de sobrevivência em terceira pessoa com WebGPU.",
+    "th": "ต่อสู้ผ่านฝูงซอมบี้ตามถนนใหญ่แมนฮัตตันที่มีแสงแดดส่องถึง ในเกมเอาตัวรอดมุมมองบุคคลที่สามด้วย WebGPU",
+    "vi": "Chiến đấu qua từng đợt zombie trên đại lộ Manhattan đầy nắng trong game sinh tồn bắn súng góc nhìn thứ ba WebGPU.",
+    "zh": "在阳光普照的曼哈顿大道上与一波波僵尸战斗，这是一款 WebGPU 第三人称生存射击游戏。"
    },
    "playlists": [
     "viral",
@@ -1467,7 +1843,15 @@
     "id": "Kemudikan kereta bawah tanah 3D di 13 jalur ala Tokyo.",
     "ja": "13路線の地下鉄を3Dで運転。",
     "ru": "Водите поезда метро на 13 линиях в духе Токио.",
-    "hi": "टोक्यो जैसी 13 लाइनों पर सबवे ट्रेन चलाएँ।"
+    "hi": "टोक्यो जैसी 13 लाइनों पर सबवे ट्रेन चलाएँ।",
+    "ar": "قُد قطارات مترو ثلاثية الأبعاد عبر 13 خطًا خياليًا لمترو طوكيو، مع خدمات تُتتبع مباشرة، وضوابط كاملة لمقصورة القيادة، وخمس زوايا كاميرا.",
+    "es": "Conduce o maneja trenes de metro 3D por 13 líneas ficticias del metro de Tokio, con servicios rastreados en directo, controles completos de cabina y cinco vistas de cámara.",
+    "fr": "Conduisez ou pilotez des rames de métro 3D sur 13 lignes fictives du métro de Tokyo, avec des services suivis en direct, des commandes de cabine complètes et cinq vues caméra.",
+    "ko": "실시간 운행 정보가 반영된 13개 가상 도쿄 지하철 노선에서 3D 지하철 열차를 타거나 운전하세요. 전체 운전석 조작과 다섯 가지 카메라 시점을 지원합니다.",
+    "pt": "Conduza ou dirija trens de metrô 3D por 13 linhas fictícias do metrô de Tóquio, com serviços rastreados ao vivo, controles completos de cabine e cinco visões de câmera.",
+    "th": "ขับหรือควบคุมรถไฟใต้ดิน 3D ข้าม 13 สายรถไฟฟ้าโตเกียวที่ปรับแต่งขึ้น พร้อมตารางเดินรถติดตามแบบเรียลไทม์ การควบคุมห้องคนขับเต็มรูปแบบ และมุมกล้อง 5 แบบ",
+    "vi": "Đi hoặc lái tàu điện ngầm 3D qua 13 tuyến metro hư cấu của Tokyo, có lịch chạy theo thời gian thực, đầy đủ bảng điều khiển buồng lái và năm góc máy.",
+    "zh": "在 13 条虚构化的东京地铁线路上驾驶 3D 地铁列车，配有实时追踪的班次、完整的驾驶台操作和五种视角。"
    },
    "playlists": [
     "viral",
@@ -1501,7 +1885,15 @@
     "id": "Nyalakan Mustang dan masuk ke jalan tol Akari.",
     "ja": "マスタングで高速道路へ合流しよう。",
     "ru": "Заведите «Мустанг» и выезжайте на скоростное шоссе.",
-    "hi": "मस्टैंग स्टार्ट कर एक्सप्रेसवे पर उतरें।"
+    "hi": "मस्टैंग स्टार्ट कर एक्सप्रेसवे पर उतरें।",
+    "ar": "ابدأ بسيارة Mustang في موقف السيارات واندمج في طريق أكاري السريع.",
+    "es": "Arranca un Mustang en el aparcamiento y incorpórate a la autopista Akari.",
+    "fr": "Démarrez une Mustang sur le parking et insérez-vous sur l'autoroute Akari.",
+    "ko": "주차장에서 머스탱에 시동을 걸고 아카리 고속도로에 합류하세요.",
+    "pt": "Ligue um Mustang no estacionamento e entre na Autoestrada Akari.",
+    "th": "สตาร์ตมัสแตงในลานจอดรถ แล้วเข้าทางด่วนอาการิ",
+    "vi": "Khởi động chiếc Mustang ở bãi đỗ xe và nhập làn vào Đường cao tốc Akari.",
+    "zh": "在停车场启动一辆野马，驶入 Akari 高速公路。"
    },
    "playlists": [
     "viral",
@@ -1535,7 +1927,15 @@
     "id": "Rem di kerb merah-putih lalu gas penuh di bawah lampu Las Vegas.",
     "ja": "ラスベガスの夜を駆けるフォーミュラレース。",
     "ru": "Формульная гонка под огнями Лас-Вегаса.",
-    "hi": "लास वेगास की रोशनी में फ़ॉर्मूला रेस।"
+    "hi": "लास वेगास की रोशनी में फ़ॉर्मूला रेस।",
+    "ar": "اضغط الفرامل عند حواف الأحمر والأبيض، ثم افتح دواسة الوقود تحت أضواء لاس فيغاس.",
+    "es": "Frena en los pianos rojos y blancos y luego acelera bajo las luces de Las Vegas.",
+    "fr": "Freinez sur les bordures rouges et blanches, puis accélérez à fond sous les lumières de Las Vegas.",
+    "ko": "빨강과 흰색 연석에서 브레이크를 밟은 뒤, 라스베이거스의 조명 아래에서 액셀을 밟으세요.",
+    "pt": "Freie nas guias vermelhas e brancas e depois acelere sob as luzes de Las Vegas.",
+    "th": "เบรกก่อนถึงขอบทางสีแดงขาว แล้วเหยียบคันเร่งภายใต้แสงไฟของลาสเวกัส",
+    "vi": "Phanh trước những bờ lề đỏ-trắng, rồi nhấn ga dưới ánh đèn của Las Vegas.",
+    "zh": "在红白相间的路肩前刹车，然后在拉斯维加斯的灯光下猛踩油门。"
    },
    "playlists": [
     "viral",
@@ -1569,7 +1969,15 @@
     "id": "Nyetir coupe merah di jalan Alpen tanpa ujung, hujan dan malam.",
     "ja": "雨や夜の果てしないアルプスの道をドライブ。",
     "ru": "Бесконечное альпийское шоссе: лес, дождь и ночь.",
-    "hi": "बारिश और रात में अंतहीन पहाड़ी हाईवे पर ड्राइव।"
+    "hi": "बारिश और रात में अंतहीन पहाड़ी हाईवे पर ड्राइव।",
+    "ar": "قُد كوبيه رياضيًا أحمر عبر غابات الصنوبر والمطر وحلول الليل على طريق جبلي لا ينتهي.",
+    "es": "Conduce un cupé deportivo rojo por bosques de pinos, lluvia y anochecer en una carretera alpina interminable.",
+    "fr": "Prenez un coupé sport rouge à travers les forêts de pins, la pluie et la nuit tombante, sur une route alpine sans fin.",
+    "ko": "끝없이 이어지는 알프스 고속도로에서 소나무 숲, 비, 해질녘을 지나며 빨간 스포츠 쿠페를 몰아 보세요.",
+    "pt": "Dirija um cupê esportivo vermelho por florestas de pinheiros, chuva e anoitecer em uma estrada alpina sem fim.",
+    "th": "ขับคูเป้สปอร์ตสีแดงผ่านป่าสน ฝน และยามค่ำคืนบนทางหลวงอัลไพน์ที่ไม่มีที่สิ้นสุด",
+    "vi": "Lái chiếc coupe thể thao màu đỏ qua rừng thông, mưa và đêm xuống trên đường cao tốc núi Alps bất tận.",
+    "zh": "驾驶红色跑车，穿越松林、雨幕与夜色，驰骋在无尽的阿尔卑斯高速公路上。"
    },
    "playlists": [
     "viral",
@@ -1603,7 +2011,15 @@
     "id": "Berkendara antarkota atau jelajah bebas jalan yang belum dikenal.",
     "ja": "街から街へ、または自由に知らない道を走ろう。",
     "ru": "Езжайте из города в город или исследуйте свободно.",
-    "hi": "शहर से शहर जाएँ या अनजान सड़क खोजें।"
+    "hi": "शहर से शहर जाएँ या अनजान सड़क खोजें।",
+    "ar": "قُد من مدينة إلى أخرى، أو اتبع طريقًا غير مألوف في وضع الاستكشاف الحر.",
+    "es": "Conduce de ciudad en ciudad o sigue una carretera desconocida en Exploración libre.",
+    "fr": "Roulez de ville en ville ou suivez une route inconnue en exploration libre.",
+    "ko": "도시에서 도시로 이동하거나, 자유 탐험 모드에서 낯선 도로를 따라가 보세요.",
+    "pt": "Dirija de cidade em cidade ou siga uma estrada desconhecida no modo Exploração Livre.",
+    "th": "ขับจากเมืองหนึ่งไปอีกเมือง หรือตามถนนที่ไม่คุ้นเคยในโหมดสำรวจอิสระ",
+    "vi": "Lái từ thành phố này sang thành phố khác hoặc đi theo một con đường lạ trong chế độ Khám phá tự do.",
+    "zh": "在“自由探索”模式中城市间驾驶，或沿着陌生的道路前行。"
    },
    "playlists": [
     "viral",
@@ -1637,7 +2053,15 @@
     "id": "Balap kayak laut 3D: tiga stage, penyelamatan satwa, dan mode endless.",
     "ja": "3ステージとエンドレスの3Dシーカヤックレース。",
     "ru": "3D-гонка на морском каяке: три этапа и бесконечный режим.",
-    "hi": "तीन चरण और एंडलेस मोड वाली 3D सी कयाक रेस।"
+    "hi": "तीन चरण और एंडलेस मोड वाली 3D सी कयाक रेस।",
+    "ar": "سباق كاياك بحري ثلاثي الأبعاد بثلاث مراحل، وإنقاذ للحياة البرية، وجولة لا تنتهي.",
+    "es": "Carrera de kayak de mar en 3D con tres etapas, rescates de fauna y una carrera sin fin.",
+    "fr": "Course de kayak de mer 3D en trois étapes, avec sauvetages d'animaux et course sans fin.",
+    "ko": "세 단계의 코스, 야생동물 구조, 끝없는 질주가 있는 3D 바다 카약 레이스.",
+    "pt": "Corrida de caiaque de mar em 3D, com três etapas, resgates de animais selvagens e um percurso sem fim.",
+    "th": "แข่งเรือคายัคทะเลแบบ 3D 3 ด่าน พร้อมภารกิจช่วยเหลือสัตว์ป่า และโหมดวิ่งไม่รู้จบ",
+    "vi": "Cuộc đua kayak biển 3D với ba chặng, cứu hộ động vật hoang dã và chế độ chạy vô tận.",
+    "zh": "3D 海上皮划艇竞速，共三个阶段，包括野生动物救援和无尽跑酷。"
    },
    "playlists": [],
    "developer": {
@@ -1667,7 +2091,15 @@
     "id": "Simulator kereta api Jawa 3D: jelajahi peron dan kemudikan KRL sampai KA jarak jauh.",
     "ja": "ジャワ島の3D鉄道シミュレーター。",
     "ru": "3D-симулятор поездов острова Ява.",
-    "hi": "जावा की 3D ट्रेन सिम्युलेटर।"
+    "hi": "जावा की 3D ट्रेन सिम्युलेटर।",
+    "ar": "محاكي قطارات ثلاثي الأبعاد لجاوة: امشِ على الأرصفة، وقُد قطارات الضواحي أو قطارات المسافات الطويلة.",
+    "es": "Simulador de trenes en 3D de Java: camina por los andenes y conduce trenes de cercanías o de larga distancia.",
+    "fr": "Simulateur de train 3D de Java : marchez sur les quais et conduisez des trains de banlieue ou de longue distance.",
+    "ko": "자바의 3D 열차 시뮬레이터: 승강장을 걷고, 통근 열차 또는 장거리 열차를 운전하세요.",
+    "pt": "Simulador de trem 3D de Java: ande pelas plataformas e dirija trens de subúrbio ou de longa distância.",
+    "th": "เกมจำลองรถไฟ 3D ของชวา เดินบนชานชาลาและขับรถไฟโดยสารหรือรถไฟทางไกล",
+    "vi": "Game mô phỏng tàu hỏa 3D ở Java: đi bộ trên sân ga và lái tàu đi làm hoặc tàu đường dài.",
+    "zh": "爪哇 3D 火车模拟器：走过站台，驾驶通勤列车或长途列车。"
    },
    "playlists": [
     "indonesia"
@@ -1699,7 +2131,15 @@
     "id": "Touring motor keliling Indonesia, dari kebun teh Ciwidey sampai Pantai Cidaun.",
     "ja": "インドネシアをバイクで旅するツーリングゲーム。",
     "ru": "Мотопутешествие по Индонезии.",
-    "hi": "इंडोनेशिया में बाइक टूरिंग।"
+    "hi": "इंडोनेशिया में बाइक टूरिंग।",
+    "ar": "رحلة دراجة نارية عبر إندونيسيا، تبدأ من حقول شاي تشيويدي وتنتهي على شاطئ تشيداون.",
+    "es": "Viaje en moto por Indonesia, desde los campos de té de Ciwidey hasta la playa de Cidaun.",
+    "fr": "Voyage à moto à travers l'Indonésie, des plantations de thé de Ciwidey jusqu'à la plage de Cidaun.",
+    "ko": "찌위데이 차밭에서 찌다운 해변까지, 인도네시아를 가로지르는 오토바이 투어.",
+    "pt": "Viagem de moto pela Indonésia, saindo dos campos de chá de Ciwidey até a praia de Cidaun.",
+    "th": "ท่องเที่ยวด้วยมอเตอร์ไซค์ทั่วอินโดนีเซีย เริ่มจากไร่ชาที่ซิวิเดย์ไปจนถึงชายหาดซีดาอุน",
+    "vi": "Du lịch bằng xe máy khắp Indonesia, xuất phát từ đồi chè Ciwidey đến bãi biển Cidaun.",
+    "zh": "在印度尼西亚骑摩托车环岛旅行，从 Ciwidey 茶园出发，抵达 Cidaun 海滩。"
    },
    "playlists": [
     "indonesia"
@@ -1731,7 +2171,15 @@
     "id": "Jelajahi IKN Nusantara dalam 3D skala asli: jalan, lari, dan berkendara.",
     "ja": "インドネシアの新首都を実寸大の3Dで探索。",
     "ru": "Исследуйте новую столицу Индонезии в 3D.",
-    "hi": "इंडोनेशिया की नई राजधानी को 3D में घूमें।"
+    "hi": "इंडोनेशिया की नई राजधानी को 3D में घूमें।",
+    "ar": "استكشف العاصمة الإندونيسية المخططة بثلاثة أبعاد وبالحجم الحقيقي: امشِ واركض وقُد.",
+    "es": "Explora en 3D la capital planificada de Indonesia a escala real: camina, corre y conduce.",
+    "fr": "Explorez en 3D, à l'échelle réelle, la future capitale de l'Indonésie : marchez, courez et conduisez.",
+    "ko": "인도네시아의 계획 수도를 실제 크기 그대로 3D로 탐험하세요. 걷고, 뛰고, 운전할 수 있습니다.",
+    "pt": "Explore em 3D, em escala real, a capital planejada da Indonésia: ande, corra e dirija.",
+    "th": "สำรวจเมืองหลวงใหม่ที่วางแผนไว้ของอินโดนีเซียแบบ 3D ในขนาดจริง เดิน วิ่ง และขับได้",
+    "vi": "Khám phá thủ đô mới được quy hoạch của Indonesia ở 3D với tỷ lệ thật: đi bộ, chạy và lái xe.",
+    "zh": "以真实比例在 3D 中探索印度尼西亚规划中的新首都：步行、奔跑和驾驶。"
    },
    "playlists": [
     "indonesia"
@@ -1764,7 +2212,15 @@
     "id": "Balap bis 3D: rebutan penumpang lawan PO Sebelah, lengkap dengan klakson telolet.",
     "ja": "インドネシアの道路で乗客を奪い合う3Dバスレース。",
     "ru": "3D-гонки автобусов по дорогам Индонезии.",
-    "hi": "इंडोनेशियाई हाईवे पर 3D बस रेस।"
+    "hi": "इंडोनेशियाई हाईवे पर 3D बस रेस।",
+    "ar": "سباق حافلات ثلاثي الأبعاد على الطرق السريعة الإندونيسية: تنافس على الركاب، مع أبواق telolet.",
+    "es": "Carrera de autobuses en 3D por carreteras indonesias: lucha por los pasajeros, con bocinas telolet.",
+    "fr": "Course de bus 3D sur les autoroutes indonésiennes : luttez pour les passagers, avec des klaxons telolet.",
+    "ko": "인도네시아 고속도로에서 벌이는 3D 버스 레이스. 승객을 두고 경쟁하고, 텔롤렛 경적을 울리세요.",
+    "pt": "Corrida de ônibus em 3D pelas rodovias da Indonésia: brigue por passageiros, com buzinas telolet.",
+    "th": "แข่งรถบัส 3D บนทางหลวงอินโดนีเซีย สู้แย่งผู้โดยสาร พร้อมเสียงแตร telolet",
+    "vi": "Đua xe buýt 3D trên các đường cao tốc Indonesia: tranh giành hành khách, có còi telolet.",
+    "zh": "印尼高速公路上的 3D 巴士竞速：争抢乘客，并伴有 telolet 喇叭声。"
    },
    "playlists": [
     "indonesia",
@@ -1798,7 +2254,15 @@
     "id": "Mancing santai di danau sendirian atau melaut bareng teman.",
     "ja": "湖でのんびり、または友達と海釣り。",
     "ru": "Рыбалка в одиночку или с друзьями.",
-    "hi": "अकेले या दोस्तों के साथ मछली पकड़ें।"
+    "hi": "अकेले या दोस्तों के साथ मछली पकड़ें।",
+    "ar": "اصطد وحدك عند البحيرة، أو اخرج إلى البحر مع أصدقائك، على الهاتف أو الحاسوب.",
+    "es": "Pesca en solitario junto al lago o sal al mar con amigos, desde el teléfono o el ordenador.",
+    "fr": "Pêchez seul au bord du lac ou partez en mer avec des amis, sur téléphone ou ordinateur.",
+    "ko": "호수에서 혼자 낚시하거나, 친구들과 바다로 나가세요. 휴대폰이나 데스크톱에서 플레이할 수 있습니다.",
+    "pt": "Pesque sozinho no lago ou vá para o mar com amigos, no celular ou no computador.",
+    "th": "ตกปลาคนเดียวริมทะเลสาบ หรือออกทะเลกับเพื่อน ทั้งบนโทรศัพท์และคอมพิวเตอร์",
+    "vi": "Câu cá một mình bên hồ hoặc ra biển cùng bạn bè, trên điện thoại hoặc máy tính.",
+    "zh": "独自在湖边钓鱼，或与朋友一起出海，手机或电脑均可游玩。"
    },
    "playlists": [
     "multiplayer"
@@ -1831,7 +2295,15 @@
     "id": "Proyek penggemar: Need for Speed Underground 2 di browser. Tidak berafiliasi dengan Electronic Arts.",
     "ja": "Need for Speed: Underground 2 をブラウザで動かすファンプロジェクト。EAとは無関係です。",
     "ru": "Фанатский проект: Need for Speed Underground 2 в браузере. Не связан с Electronic Arts.",
-    "hi": "ब्राउज़र में Need for Speed Underground 2 वाला फ़ैन प्रोजेक्ट। Electronic Arts से संबद्ध नहीं।"
+    "hi": "ब्राउज़र में Need for Speed Underground 2 वाला फ़ैन प्रोजेक्ट। Electronic Arts से संबद्ध नहीं।",
+    "ar": "مشروع معجبين يشغّل Need for Speed: Underground 2 في المتصفح. غير تابع لشركة Electronic Arts.",
+    "es": "Proyecto de fans que ejecuta Need for Speed: Underground 2 en el navegador. Sin afiliación con Electronic Arts.",
+    "fr": "Projet de fans qui fait tourner Need for Speed: Underground 2 dans le navigateur. Non affilié à Electronic Arts.",
+    "ko": "브라우저에서 Need for Speed: Underground 2를 실행하는 팬 프로젝트. Electronic Arts와 제휴하지 않았습니다.",
+    "pt": "Projeto de fãs que roda Need for Speed: Underground 2 no navegador. Não é afiliado à Electronic Arts.",
+    "th": "โปรเจกต์แฟนเมดที่รัน Need for Speed: Underground 2 บนเบราว์เซอร์ ไม่มีความเกี่ยวข้องกับ Electronic Arts",
+    "vi": "Dự án fan chạy Need for Speed: Underground 2 trên trình duyệt. Không liên kết với Electronic Arts.",
+    "zh": "粉丝项目，可在浏览器中运行《极品飞车：地下狂飙 2》。与 Electronic Arts 无关。"
    },
    "playlists": [
     "multiplayer",
@@ -1861,7 +2333,15 @@
     "id": "Direktori independen game yang di-port agar jalan di browser.",
     "ja": "ブラウザに移植されたゲームの独立系ディレクトリ。",
     "ru": "Независимый каталог игр, портированных в браузер.",
-    "hi": "ब्राउज़र में पोर्ट किए गए गेम की स्वतंत्र डायरेक्टरी।"
+    "hi": "ब्राउज़र में पोर्ट किए गए गेम की स्वतंत्र डायरेक्टरी।",
+    "ar": "دليل مستقل للألعاب المنقولة لتعمل في متصفح الويب.",
+    "es": "Directorio independiente de juegos portados para funcionar en un navegador web.",
+    "fr": "Répertoire indépendant de jeux portés pour fonctionner dans un navigateur web.",
+    "ko": "웹 브라우저에서 실행되도록 이식된 게임을 모은 독립 디렉터리.",
+    "pt": "Diretório independente de jogos adaptados para rodar em navegadores web.",
+    "th": "สารบัญอิสระของเกมที่ถูกพอร์ตให้รันบนเว็บเบราว์เซอร์",
+    "vi": "Thư mục độc lập các game được chuyển để chạy trên trình duyệt web.",
+    "zh": "移植到网页浏览器中运行的游戏独立目录。"
    },
    "playlists": [
     "portals",
@@ -1893,7 +2373,15 @@
     "id": "Main bareng di layar besar, HP jadi controller.",
     "ja": "スマホをコントローラーにして大画面でみんなで遊ぼう。",
     "ru": "Играйте вместе на большом экране, телефон вместо геймпада.",
-    "hi": "फ़ोन को कंट्रोलर बनाकर बड़ी स्क्रीन पर साथ खेलें।"
+    "hi": "फ़ोन को कंट्रोलर बनाकर बड़ी स्क्रीन पर साथ खेलें।",
+    "ar": "العبوا معًا على الشاشة الكبيرة، مستخدمين هاتفكم كوحدة تحكم.",
+    "es": "Juega en la pantalla grande usando tu teléfono como mando.",
+    "fr": "Jouez ensemble sur grand écran, avec votre téléphone comme manette.",
+    "ko": "큰 화면에서 함께 플레이하고, 휴대폰을 컨트롤러로 사용하세요.",
+    "pt": "Jogue juntos na tela grande, usando o celular como controle.",
+    "th": "เล่นด้วยกันบนหน้าจอใหญ่ โดยใช้โทรศัพท์เป็นจอยคอนโทรล",
+    "vi": "Chơi cùng nhau trên màn hình lớn, dùng điện thoại làm tay cầm.",
+    "zh": "在大屏幕上一起玩，用手机当手柄。"
    },
    "playlists": [
     "portals",
@@ -1927,7 +2415,15 @@
     "id": "Game pesta di satu layar untuk 1–16 pemain, tiap HP jadi controller.",
     "ja": "1画面で1〜16人。スマホがコントローラーになるパーティーゲーム。",
     "ru": "Игры для компании на одном экране, 1–16 игроков, телефон как геймпад.",
-    "hi": "एक स्क्रीन पर 1–16 खिलाड़ियों के पार्टी गेम; हर फ़ोन कंट्रोलर।"
+    "hi": "एक स्क्रीन पर 1–16 खिलाड़ियों के पार्टी गेम; हर फ़ोन कंट्रोलर।",
+    "ar": "ألعاب جماعية على شاشة واحدة لـ 1–16 لاعبًا؛ كل هاتف يعمل كوحدة تحكم.",
+    "es": "Juegos de fiesta en una sola pantalla para 1–16 jugadores; cada teléfono es un mando.",
+    "fr": "Jeux de soirée sur un seul écran pour 1 à 16 joueurs ; chaque téléphone est une manette.",
+    "ko": "한 화면에서 1–16명이 즐기는 파티 게임. 모든 휴대폰이 컨트롤러가 됩니다.",
+    "pt": "Jogos para festa em uma tela só, para 1 a 16 jogadores; cada celular é um controle.",
+    "th": "เกมปาร์ตี้บนหน้าจอเดียวสำหรับผู้เล่น 1–16 คน โทรศัพท์ทุกเครื่องคือจอยคอนโทรล",
+    "vi": "Game party trên một màn hình cho 1–16 người chơi; mỗi điện thoại là một tay cầm.",
+    "zh": "一屏多人派对游戏，支持 1–16 名玩家；每部手机都是手柄。"
    },
    "playlists": [
     "portals",
@@ -1959,7 +2455,15 @@
     "id": "Portal besar berisi game online gratis, langsung main tanpa unduh.",
     "ja": "ダウンロード不要で遊べる無料ゲームの大型ポータル。",
     "ru": "Крупный портал бесплатных онлайн-игр без скачивания.",
-    "hi": "बिना डाउनलोड के मुफ़्त ऑनलाइन गेम का बड़ा पोर्टल।"
+    "hi": "बिना डाउनलोड के मुफ़्त ऑनलाइन गेम का बड़ा पोर्टल।",
+    "ar": "بوابة كبيرة للألعاب الإلكترونية المجانية، تُلعب فورًا دون تنزيل.",
+    "es": "Gran portal de juegos en línea gratuitos, jugables al instante sin descargas.",
+    "fr": "Grand portail de jeux en ligne gratuits, jouables instantanément sans téléchargement.",
+    "ko": "설치 없이 즉시 플레이할 수 있는 무료 온라인 게임 대형 포털.",
+    "pt": "Grande portal de jogos online gratuitos, jogáveis na hora, sem downloads.",
+    "th": "พอร์ทัลเกมออนไลน์ฟรีขนาดใหญ่ เล่นได้ทันทีโดยไม่ต้องดาวน์โหลด",
+    "vi": "Cổng game trực tuyến miễn phí khổng lồ, chơi ngay không cần tải về.",
+    "zh": "大型免费在线游戏门户，无需下载，即点即玩。"
    },
    "playlists": [
     "portals"
@@ -1992,7 +2496,15 @@
     "id": "Naik sembilan gunung dari Andong sampai Semeru dan Fuji, bisa bareng teman.",
     "ja": "アンドンからスメル、富士山まで9つの山に登ろう。友達とも一緒に。",
     "ru": "Поднимитесь на девять гор, от Андонга до Семеру и Фудзи, в одиночку или с друзьями.",
-    "hi": "अंडोंग से सेमेरू और फ़ूजी तक नौ पहाड़ चढ़ें, अकेले या दोस्तों के साथ।"
+    "hi": "अंडोंग से सेमेरू और फ़ूजी तक नौ पहाड़ चढ़ें, अकेले या दोस्तों के साथ।",
+    "ar": "تسلّق تسعة جبال من أندونغ إلى سيميرو وفوجي، وحدك أو مع أصدقائك.",
+    "es": "Recorre nueve montañas, desde Andong hasta Semeru y Fuji, en solitario o con amigos.",
+    "fr": "Gravissez neuf montagnes, de Andong au Semeru et au Fuji, seul ou entre amis.",
+    "ko": "안동에서 세메루와 후지까지, 아홉 개의 산을 혼자 또는 친구와 함께 등반하세요.",
+    "pt": "Faça trilha em nove montanhas, de Andong ao Semeru e ao Fuji, sozinho ou com amigos.",
+    "th": "เดินป่าขึ้นภูเขาเก้าลูก ตั้งแต่อันดงถึงเซอมารูและฟูจิ เดินคนเดียวหรือไปกับเพื่อนก็ได้",
+    "vi": "Leo chín ngọn núi, từ Andong đến Semeru và Fuji, một mình hoặc cùng bạn bè.",
+    "zh": "徒步攀登九座山，从 Andong 到 Semeru 再到富士山，可独自或与朋友同行。"
    },
    "playlists": [
     "indonesia",
@@ -2026,7 +2538,15 @@
     "id": "Daki sepuluh gunung Indonesia dalam 3D, termasuk Semeru, Rinjani, dan Kerinci.",
     "ja": "スメルやリンジャニなど、インドネシアの10の山を3Dで登ろう。",
     "ru": "Покорите десять гор Индонезии в 3D, включая Семеру и Ринджани.",
-    "hi": "सेमेरू और रिंजानी समेत इंडोनेशिया के दस पहाड़ 3D में चढ़ें।"
+    "hi": "सेमेरू और रिंजानी समेत इंडोनेशिया के दस पहाड़ 3D में चढ़ें।",
+    "ar": "تسلّق عشرة جبال إندونيسية ثلاثية الأبعاد، من بينها سيميرو وريينجاني وكيرينشي.",
+    "es": "Escala diez montañas indonesias en 3D, incluidas Semeru, Rinjani y Kerinci.",
+    "fr": "Gravissez dix montagnes indonésiennes en 3D, dont le Semeru, le Rinjani et le Kerinci.",
+    "ko": "세메루, 리작, 케린치를 포함한 인도네시아의 열 개 산을 3D로 등반하세요.",
+    "pt": "Escale dez montanhas indonésias em 3D, incluindo Semeru, Rinjani e Kerinci.",
+    "th": "ปีนภูเขาอินโดนีเซีย 10 ลูกแบบ 3D รวมถึงเซอมารู รินจานี และเกอรินชี",
+    "vi": "Leo mười ngọn núi Indonesia ở 3D, gồm Semeru, Rinjani và Kerinci.",
+    "zh": "在 3D 中攀登十座印尼山峰，包括 Semeru、Rinjani 和 Kerinci。"
    },
    "playlists": [
     "indonesia",
@@ -2058,7 +2578,15 @@
     "id": "Game jelajah buatan Malaysia yang ramai di Threads.",
     "ja": "Threadsで話題のマレーシア製探索ゲーム。",
     "ru": "Малайзийская игра-исследование, популярная в Threads.",
-    "hi": "Threads पर चर्चित मलेशियाई एक्सप्लोरेशन गेम।"
+    "hi": "Threads पर चर्चित मलेशियाई एक्सप्लोरेशन गेम।",
+    "ar": "لعبة استكشاف من ماليزيا انتشرت على Threads.",
+    "es": "Un juego de exploración de Malasia que se hizo viral en Threads.",
+    "fr": "Un jeu d'exploration venu de Malaisie qui s'est répandu sur Threads.",
+    "ko": "말레이시아에서 만들어져 Threads에서 입소문이 난 탐험 게임.",
+    "pt": "Um jogo de exploração da Malásia que se espalhou pelo Threads.",
+    "th": "เกมสำรวจจากมาเลเซียที่แพร่หลายบน Threads",
+    "vi": "Game khám phá đến từ Malaysia, lan truyền trên Threads.",
+    "zh": "一款来自马来西亚的探索游戏，在 Threads 上走红。"
    },
    "playlists": [
     "viral"
@@ -2089,7 +2617,15 @@
     "id": "Petualangan rimba buatan Malaysia yang ramai di Threads.",
     "ja": "Threadsで話題のマレーシア製ジャングル冒険。",
     "ru": "Малайзийское приключение в джунглях, популярное в Threads.",
-    "hi": "Threads पर चर्चित मलेशियाई जंगल एडवेंचर।"
+    "hi": "Threads पर चर्चित मलेशियाई जंगल एडवेंचर।",
+    "ar": "مغامرة في الغابة من صنع ماليزي انتشرت على Threads.",
+    "es": "Una aventura en la selva hecha en Malasia que se hizo viral en Threads.",
+    "fr": "Une aventure dans la jungle made in Malaysia qui s'est répandue sur Threads.",
+    "ko": "말레이시아에서 만들어져 Threads에서 입소문이 난 정글 모험 게임.",
+    "pt": "Uma aventura na selva feita na Malásia que se espalhou pelo Threads.",
+    "th": "การผจญภัยในป่าฝนที่ผลิตในมาเลเซีย ซึ่งแพร่หลายบน Threads",
+    "vi": "Cuộc phiêu lưu rừng nhiệt đới do người Malaysia làm, lan truyền trên Threads.",
+    "zh": "马来西亚制作的丛林冒险游戏，在 Threads 上走红。"
    },
    "playlists": [
     "viral"
@@ -2120,7 +2656,15 @@
     "id": "Game bangsal rumah sakit yang ramai di Threads.",
     "ja": "Threadsで話題の病棟ゲーム。",
     "ru": "Игра про больничную палату, популярная в Threads.",
-    "hi": "Threads पर चर्चित अस्पताल वार्ड गेम।"
+    "hi": "Threads पर चर्चित अस्पताल वार्ड गेम।",
+    "ar": "لعبة عن جناح في مستشفى انتشرت على Threads.",
+    "es": "Un juego de hospital que se hizo viral en Threads.",
+    "fr": "Un jeu d'hôpital qui s'est répandu sur Threads.",
+    "ko": "Threads에서 입소문이 난 병원 병동 게임.",
+    "pt": "Um jogo de enfermaria de hospital que se espalhou pelo Threads.",
+    "th": "เกมโรงพยาบาลที่แพร่หลายบน Threads",
+    "vi": "Game về một khu bệnh viện, lan truyền trên Threads.",
+    "zh": "一款医院病房游戏，在 Threads 上走红。"
    },
    "playlists": [
     "viral"
@@ -2151,7 +2695,15 @@
     "id": "Jadi admin kantor yang dikejar kerjaan Excel.",
     "ja": "表計算に追われる事務員になろう。",
     "ru": "Побудьте офисным администратором, заваленным таблицами.",
-    "hi": "स्प्रेडशीट में डूबे ऑफ़िस एडमिन बनें।"
+    "hi": "स्प्रेडशीट में डूबे ऑफ़िस एडमिन बनें।",
+    "ar": "العب دور موظف إداري غارق في جداول البيانات.",
+    "es": "Juega como administrativo de oficina sepultado bajo hojas de cálculo.",
+    "fr": "Incarnez un employé administratif débordé par les tableurs.",
+    "ko": "스프레드시트에 파묻힌 사무직 행정 직원이 되어 보세요.",
+    "pt": "Jogue como um administrador de escritório soterrado em planilhas.",
+    "th": "เล่นเป็นแอดมินสำนักงานที่จมอยู่กับสเปรดชีต",
+    "vi": "Vào vai nhân viên hành chính văn phòng chìm trong bảng tính.",
+    "zh": "扮演一名被电子表格淹没的办公室行政人员。"
    },
    "playlists": [
     "indonesia",
@@ -2183,7 +2735,15 @@
     "id": "Narik angkot keliling Nusantara dan angkut penumpang.",
     "ja": "インドネシア各地で乗合バスを運転して客を乗せよう。",
     "ru": "Водите маршрутку по Индонезии и подбирайте пассажиров.",
-    "hi": "इंडोनेशिया में अंगकोट चलाएँ और सवारियाँ बैठाएँ।"
+    "hi": "इंडोनेशिया में अंगकोट चलाएँ और सवारियाँ बैठाएँ।",
+    "ar": "قُد أنغكوت في أنحاء إندونيسيا والتقط الركاب.",
+    "es": "Conduce un angkot por Indonesia y recoge pasajeros.",
+    "fr": "Conduisez un angkot à travers l'Indonésie et prenez des passagers.",
+    "ko": "인도네시아 곳곳에서 앙꼴을 몰며 승객을 태우세요.",
+    "pt": "Dirija um angkot pela Indonésia e pegue passageiros.",
+    "th": "ขับแองกอตไปทั่วอินโดนีเซียและรับผู้โดยสาร",
+    "vi": "Lái xe angkot quanh Indonesia và đón hành khách.",
+    "zh": "驾驶 angkot 小巴穿行印度尼西亚各地，接载乘客。"
    },
    "playlists": [
     "indonesia",
@@ -2217,7 +2777,15 @@
     "id": "Mancing online bareng teman, bisa voice chat.",
     "ja": "ボイスチャットで友達と楽しむオンライン釣り。",
     "ru": "Онлайн-рыбалка с друзьями и голосовым чатом.",
-    "hi": "वॉइस चैट के साथ दोस्तों संग ऑनलाइन मछली पकड़ें।"
+    "hi": "वॉइस चैट के साथ दोस्तों संग ऑनलाइन मछली पकड़ें।",
+    "ar": "صيد سمك عبر الإنترنت مع الأصدقاء، مع محادثة صوتية.",
+    "es": "Pesca en línea con amigos, con chat de voz.",
+    "fr": "Pêche en ligne entre amis, avec chat vocal.",
+    "ko": "음성 채팅을 하며 친구들과 온라인으로 낚시하세요.",
+    "pt": "Pesca online com amigos, com chat de voz.",
+    "th": "ตกปลาออนไลน์กับเพื่อน พร้อมแชทเสียง",
+    "vi": "Câu cá trực tuyến cùng bạn bè, có chat thoại.",
+    "zh": "与朋友在线钓鱼，支持语音聊天。"
    },
    "playlists": [
     "indonesia",
@@ -2249,7 +2817,15 @@
     "id": "Taklukkan lumpur ala Pantura dengan truk dan 4x4. Masih dikembangkan.",
     "ja": "トラックや4WDで泥道を走破しよう。開発中。",
     "ru": "Преодолевайте грязь на грузовиках и внедорожниках. В разработке.",
-    "hi": "ट्रक और 4x4 से कीचड़ भरे रास्ते पार करें। अभी विकास में।"
+    "hi": "ट्रक और 4x4 से कीचड़ भरे रास्ते पार करें। अभी विकास में।",
+    "ar": "قُد شاحنات وسيارات دفع رباعي عبر طين على طريقة بانتورا. قيد التطوير.",
+    "es": "Conduce camiones y 4x4 por barro al estilo Pantura. En desarrollo.",
+    "fr": "Conduisez des camions et des 4x4 dans la boue façon Pantura. En développement.",
+    "ko": "판투라 스타일의 진흙탕에서 트럭과 4x4를 운전하세요. 개발 중입니다.",
+    "pt": "Dirija caminhões e 4x4 pela lama no estilo Pantura. Em desenvolvimento.",
+    "th": "ขับรถบรรทุกและรถ 4x4 ผ่านโคลนแบบ Pantura กำลังพัฒนา",
+    "vi": "Lái xe tải và xe 4x4 qua bùn kiểu Pantura. Đang phát triển.",
+    "zh": "驾驶卡车和四驱车穿越 Pantura 式泥泞路段。开发中。"
    },
    "playlists": [
     "indonesia"
@@ -2279,7 +2855,15 @@
     "id": "Sepak bola antarkampung.",
     "ja": "村対抗のサッカー。",
     "ru": "Футбол деревня против деревни.",
-    "hi": "गाँव बनाम गाँव फ़ुटबॉल।"
+    "hi": "गाँव बनाम गाँव फ़ुटबॉल।",
+    "ar": "كرة قدم بين القرى.",
+    "es": "Fútbol de aldea contra aldea.",
+    "fr": "Football village contre village.",
+    "ko": "마을 대 마을의 축구 경기.",
+    "pt": "Futebol de vila contra vila.",
+    "th": "ฟุตบอลระหว่างหมู่บ้าน",
+    "vi": "Bóng đá giữa các làng.",
+    "zh": "村庄对抗村庄的足球赛。"
    },
    "playlists": [
     "indonesia"
@@ -2309,7 +2893,15 @@
     "id": "Rasakan perjalanan mudik Lebaran.",
     "ja": "年に一度の帰省の旅を体験しよう。",
     "ru": "Испытайте ежегодную поездку домой на праздник.",
-    "hi": "त्योहार पर घर लौटने का सफ़र अनुभव करें।"
+    "hi": "त्योहार पर घर लौटने का सफ़र अनुभव करें।",
+    "ar": "عِش تجربة رحلة العودة السنوية إلى القرية.",
+    "es": "Vive el viaje anual de regreso a casa.",
+    "fr": "Vivez le voyage annuel de retour au village.",
+    "ko": "매년 열리는 귀향 여행을 체험하세요.",
+    "pt": "Viva a viagem anual de volta para casa.",
+    "th": "สัมผัสการเดินทางกลับบ้านประจำปี",
+    "vi": "Trải nghiệm chuyến về quê đón Tết hằng năm.",
+    "zh": "体验一年一度的归乡之旅。"
    },
    "playlists": [
     "indonesia"
@@ -2340,7 +2932,15 @@
     "id": "Kisah Cing Oyen di Kampung Kemuning.",
     "ja": "クムニン村で暮らす猫の物語。",
     "ru": "Жизнь кота в деревне Кемунинг.",
-    "hi": "कम्पुंग केमुनिंग में एक बिल्ली की ज़िंदगी।"
+    "hi": "कम्पुंग केमुनिंग में एक बिल्ली की ज़िंदगी।",
+    "ar": "حياة قطة في كامبونغ كيمونينغ.",
+    "es": "La vida de un gato en Kampung Kemuning.",
+    "fr": "La vie d'un chat dans le Kampung Kemuning.",
+    "ko": "캄풍 케무닝에 사는 고양이의 삶.",
+    "pt": "A vida de um gato no Kampung Kemuning.",
+    "th": "ชีวิตของแมวในกัมปุงเกอมูนิง",
+    "vi": "Cuộc sống của một chú mèo ở Kampung Kemuning.",
+    "zh": "在 Kampung Kemuning 过一只猫的生活。"
    },
    "playlists": [
     "indonesia"
@@ -2370,7 +2970,15 @@
     "id": "Buka lapak boba dan racik pesanan.",
     "ja": "タピオカ屋を開いて注文を作ろう。",
     "ru": "Держите ларёк с боба-чаем и готовьте заказы.",
-    "hi": "बोबा स्टॉल चलाएँ और ऑर्डर बनाएँ।"
+    "hi": "बोबा स्टॉल चलाएँ और ऑर्डर बनाएँ।",
+    "ar": "أدِر كشكًا للبوبا وحضّر الطلبات.",
+    "es": "Dirige un puesto de bubble tea y prepara los pedidos.",
+    "fr": "Tenez un stand de bubble tea et préparez les commandes.",
+    "ko": "버블티 가게를 운영하며 주문을 처리하세요.",
+    "pt": "Administre uma barraca de bubble tea e atenda os pedidos.",
+    "th": "เปิดร้านชานมไข่มุกและรับออเดอร์",
+    "vi": "Điều hành quán trà sữa trân châu và làm các đơn hàng.",
+    "zh": "经营一家珍珠奶茶摊，并完成订单。"
    },
    "playlists": [
     "viral"
@@ -2402,7 +3010,15 @@
     "id": "Bumi jadi kue: habiskan sendiri atau bareng tiga teman.",
     "ja": "宇宙人がケーキに変えた地球を、一人か友達3人と食べ尽くそう。",
     "ru": "Пришельцы превратили Землю в торт: съешьте его один или с тремя друзьями.",
-    "hi": "एलियंस ने धरती को केक बना दिया: अकेले या तीन दोस्तों संग खा जाएँ।"
+    "hi": "एलियंस ने धरती को केक बना दिया: अकेले या तीन दोस्तों संग खा जाएँ।",
+    "ar": "حوّل الفضائيون الأرض إلى كعكة: كلها، وحدك أو مع ثلاثة أصدقاء.",
+    "es": "Unos extraterrestres convirtieron la Tierra en pastel: cómetela, en solitario o con tres amigos.",
+    "fr": "Des extraterrestres ont transformé la Terre en gâteau : mangez-la, seul ou avec trois amis.",
+    "ko": "외계인이 지구를 케이크로 바꿔 놓았습니다. 혼자서 또는 친구 세 명과 함께 먹어 치우세요.",
+    "pt": "Alienígenas transformaram a Terra em bolo: coma tudo, sozinho ou com três amigos.",
+    "th": "มนุษย์ต่างดาวเปลี่ยนโลกให้เป็นเค้ก: กินให้หมด คนเดียวหรือกับเพื่อนสามคน",
+    "vi": "Người ngoài hành tinh biến Trái Đất thành bánh kem: ăn nó, chơi một mình hoặc cùng ba người bạn.",
+    "zh": "外星人把地球变成了蛋糕：独自或与三位朋友一起把它吃掉。"
    },
    "playlists": [
     "viral",
@@ -2435,7 +3051,15 @@
     "id": "Tukik berjuang menyeberangi pantai yang kacau menuju laut.",
     "ja": "子ガメが混乱の浜辺を駆け抜けて海を目指す。",
     "ru": "Черепашонок прорывается через хаос на пляже к морю.",
-    "hi": "कछुए का बच्चा अफ़रा-तफ़री भरे तट से समंदर तक दौड़ता है।"
+    "hi": "कछुए का बच्चा अफ़रा-तफ़री भरे तट से समंदर तक दौड़ता है।",
+    "ar": "سلحفاة بحر صغيرة تندفع عبر شاطئ فوضوي نحو البحر.",
+    "es": "Una cría de tortuga marina corre por una playa caótica hasta el mar.",
+    "fr": "Un bébé tortue de mer traverse en courant une plage chaotique jusqu'à la mer.",
+    "ko": "아기 바다거북이 혼란스러운 해변을 가로질러 바다로 달려갑니다.",
+    "pt": "Uma tartaruga-marinha bebê corre por uma praia caótica até o mar.",
+    "th": "เต่าทะเลตัวเล็ก ๆ วิ่งข้ามชายหาดที่วุ่นวายไปสู่ทะเล",
+    "vi": "Một chú rùa biển con chạy băng qua bãi biển hỗn loạn để ra biển.",
+    "zh": "一只小海龟宝宝穿过混乱的海滩，奔向大海。"
    },
    "playlists": [
     "viral",
@@ -2467,7 +3091,15 @@
     "id": "Kuis: jawaban benar paling langka dapat skor tertinggi.",
     "ja": "珍しい正解ほど高得点になるクイズ。",
     "ru": "Викторина: чем реже верный ответ, тем больше очков.",
-    "hi": "क्विज़: सही जवाब जितना दुर्लभ, उतने ज़्यादा अंक।"
+    "hi": "क्विज़: सही जवाब जितना दुर्लभ, उतने ज़्यादा अंक।",
+    "ar": "مسابقة معلومات تحصد فيها الإجابة الصحيحة الأندر أعلى النقاط.",
+    "es": "Preguntas en las que la respuesta correcta más rara da más puntos.",
+    "fr": "Quiz où la bonne réponse la plus rare rapporte le plus de points.",
+    "ko": "가장 드물게 맞힌 정답이 가장 높은 점수를 주는 퀴즈.",
+    "pt": "Jogo de perguntas e respostas em que a resposta correta mais rara vale mais pontos.",
+    "th": "เกมตอบคำถามความรู้ทั่วไปที่คำตอบที่ถูกและหายากที่สุดได้คะแนนสูงสุด",
+    "vi": "Đố vui mà đáp án đúng hiếm nhất sẽ được điểm cao nhất.",
+    "zh": "答对最稀有答案得分最高的知识问答。"
    },
    "playlists": [
     "viral"
@@ -2497,7 +3129,15 @@
     "id": "Game balap turunan yang ramai di Threads.",
     "ja": "Threadsで人気のダウンヒルレース。",
     "ru": "Гонка по спуску, популярная в Threads.",
-    "hi": "Threads पर लोकप्रिय डाउनहिल रेस।"
+    "hi": "Threads पर लोकप्रिय डाउनहिल रेस।",
+    "ar": "لعبة سباق نزول جبلي تحظى بشعبية على Threads.",
+    "es": "Un juego de carreras de descenso muy popular en Threads.",
+    "fr": "Un jeu de course de descente populaire sur Threads.",
+    "ko": "Threads에서 인기를 끈 다운힐 레이싱 게임.",
+    "pt": "Um jogo de corrida de downhill popular no Threads.",
+    "th": "เกมแข่งดาวน์ฮิลล์ที่ได้รับความนิยมบน Threads",
+    "vi": "Game đua xe downhill được yêu thích trên Threads.",
+    "zh": "在 Threads 上流行的山地速降竞速游戏。"
    },
    "playlists": [
     "indonesia",
@@ -2528,7 +3168,15 @@
     "id": "Game nyetir rem blong yang ramai di Threads.",
     "ja": "Threadsで人気の、ブレーキが効かない運転ゲーム。",
     "ru": "Игра про машину без тормозов, популярная в Threads.",
-    "hi": "Threads पर लोकप्रिय ब्रेक-फ़ेल ड्राइविंग गेम।"
+    "hi": "Threads पर लोकप्रिय ब्रेक-फ़ेल ड्राइविंग गेम।",
+    "ar": "لعبة قيادة بفرامل معطّلة تحظى بشعبية على Threads.",
+    "es": "Un juego de conducción con frenos averiados muy popular en Threads.",
+    "fr": "Un jeu de conduite avec freins défaillants, populaire sur Threads.",
+    "ko": "Threads에서 인기를 끈, 브레이크가 고장 난 운전 게임.",
+    "pt": "Um jogo de direção com freios que falham, popular no Threads.",
+    "th": "เกมขับรถเบรกแตกขณะหนีที่ได้รับความนิยมบน Threads",
+    "vi": "Game lái xe bị hỏng phanh được yêu thích trên Threads.",
+    "zh": "在 Threads 上流行的刹车失灵驾驶游戏。"
    },
    "playlists": [
     "indonesia",
@@ -2558,7 +3206,15 @@
     "id": "Kurasi game browser dari Indonesia, Malaysia, dan negara lain.",
     "ja": "インドネシアやマレーシアなどのブラウザゲーム集。",
     "ru": "Подборка браузерных игр из Индонезии, Малайзии и других стран.",
-    "hi": "इंडोनेशिया, मलेशिया और अन्य देशों के ब्राउज़र गेम का संग्रह।"
+    "hi": "इंडोनेशिया, मलेशिया और अन्य देशों के ब्राउज़र गेम का संग्रह।",
+    "ar": "قائمة مختارة من ألعاب المتصفح من إندونيسيا وماليزيا وما بعدهما.",
+    "es": "Una lista seleccionada de juegos de navegador de Indonesia, Malasia y más allá.",
+    "fr": "Une liste sélectionnée de jeux en navigateur d'Indonésie, de Malaisie et d'ailleurs.",
+    "ko": "인도네시아, 말레이시아 등지에서 엄선한 브라우저 게임 목록.",
+    "pt": "Uma lista selecionada de jogos de navegador da Indonésia, da Malásia e de outros lugares.",
+    "th": "รายการเกมเบราว์เซอร์ที่คัดสรรจากอินโดนีเซีย มาเลเซีย และที่อื่น ๆ",
+    "vi": "Danh sách chọn lọc các game trình duyệt từ Indonesia, Malaysia và xa hơn nữa.",
+    "zh": "精选的印度尼西亚、马来西亚及其他地区的浏览器游戏列表。"
    },
    "playlists": [
     "portals",
@@ -2573,6 +3229,545 @@
    "addedAt": "2026-12-30",
    "history": [],
    "image": "https://kamusgame.id/ikon/share.jpg?v=b27d2e49"
+  },
+  {
+   "slug": "pinion",
+   "title": "Pinion — Mini 4WD Garage",
+   "type": "external",
+   "url": "https://pinion.pixinia.web.id/",
+   "genres": [
+    "racing",
+    "simulation"
+   ],
+   "emoji": "🏁",
+   "accent": "#7C3AED",
+   "description": {
+    "en": "Build and tune a mini 4WD, then race it.",
+    "id": "Rakit dan setel mini 4WD lalu adu balap.",
+    "ar": "ابنِ سيارة 4WD صغيرة وعدّلها، ثم سابِق بها.",
+    "es": "Construye y ajusta un mini 4WD y luego corre con él.",
+    "fr": "Assemblez et réglez une mini 4WD, puis faites-la courir.",
+    "hi": "मिनी 4WD बनाएँ और उसे ट्यून करें, फिर उसकी रेस लगाएँ।",
+    "ja": "ミニ四駆を組み立ててチューニングし、レースに出場しよう。",
+    "ko": "미니 4WD를 조립하고 튜닝한 뒤 경주하세요.",
+    "pt": "Monte e ajuste um mini 4WD e depois corra com ele.",
+    "ru": "Соберите и настройте мини-4WD, а затем устройте гонку.",
+    "th": "ประกอบและปรับแต่งมินิ 4WD แล้วนำไปแข่ง",
+    "vi": "Lắp ráp và chỉnh một chiếc 4WD mini, rồi đua nó.",
+    "zh": "组装并调校一辆迷你 4WD，然后进行竞速。"
+   },
+   "playlists": [
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Pinion",
+    "url": "https://pinion.pixinia.web.id/"
+   },
+   "source": "https://pinion.pixinia.web.id/",
+   "releasedAt": null,
+   "addedAt": "2026-12-31",
+   "history": [],
+   "image": "assets/shots/pinion.png"
+  },
+  {
+   "slug": "wings-of-tide",
+   "title": "Wings of Tide",
+   "type": "external",
+   "url": "https://wings-of-tide.pages.dev/",
+   "genres": [
+    "racing",
+    "3d"
+   ],
+   "emoji": "🌊",
+   "accent": "#0E7490",
+   "description": {
+    "en": "Colourful water racing for the Scarlet Wheel Cup.",
+    "id": "Balapan air penuh warna memperebutkan Scarlet Wheel Cup.",
+    "ar": "سباق مائي ملوّن من أجل كأس Scarlet Wheel.",
+    "es": "Carreras acuáticas coloridas para la Copa Rueda Escarlata.",
+    "fr": "Course aquatique colorée pour la Coupe de la Roue écarlate.",
+    "hi": "स्कार्लेट व्हील कप के लिए रंग-बिरंगी पानी की रेसिंग।",
+    "ja": "スカーレット・ホイール・カップに向けた、カラフルな水上レース。",
+    "ko": "스칼렛 휠 컵을 위한 다채로운 수상 레이싱.",
+    "pt": "Corridas aquáticas coloridas para a Copa Scarlet Wheel.",
+    "ru": "Яркие гонки по воде за Кубок Scarlet Wheel.",
+    "th": "แข่งน้ำสีสันสดใสเพื่อชิง Scarlet Wheel Cup",
+    "vi": "Đua trên mặt nước đầy màu sắc cho Scarlet Wheel Cup.",
+    "zh": "为 Scarlet Wheel Cup 准备的多彩水上竞速。"
+   },
+   "playlists": [],
+   "developer": {
+    "name": "Wings of Tide",
+    "url": "https://wings-of-tide.pages.dev/"
+   },
+   "source": "https://wings-of-tide.pages.dev/",
+   "releasedAt": null,
+   "addedAt": "2026-12-31",
+   "history": [],
+   "image": "assets/shots/wings-of-tide.png"
+  },
+  {
+   "slug": "pickle-glory",
+   "title": "Pickle Glory",
+   "type": "external",
+   "url": "https://pickleglory.jentera.games/",
+   "genres": [
+    "sports",
+    "3d",
+    "multiplayer"
+   ],
+   "emoji": "🏓",
+   "accent": "#C2410C",
+   "description": {
+    "en": "Free 3D pickleball against the computer or a friend online.",
+    "id": "Pickleball 3D gratis lawan komputer atau teman secara online.",
+    "ar": "بيكلبول ثلاثي الأبعاد مجاني ضد الحاسوب أو صديق عبر الإنترنت.",
+    "es": "Pickleball 3D gratuito contra la computadora o un amigo en línea.",
+    "fr": "Pickleball 3D gratuit contre l'ordinateur ou un ami en ligne.",
+    "hi": "कंप्यूटर या ऑनलाइन दोस्त के खिलाफ मुफ़्त 3D पिकलबॉल।",
+    "ja": "コンピューターや友達とオンラインで対戦できる、無料の3Dピックルボール。",
+    "ko": "컴퓨터 또는 온라인 친구와 겨루는 무료 3D 피클볼.",
+    "pt": "Pickleball 3D gratuito contra o computador ou um amigo online.",
+    "ru": "Бесплатный 3D-пиклбол против компьютера или друга онлайн.",
+    "th": "พิกเคิลบอล 3D ฟรี ประลองกับคอมพิวเตอร์หรือเพื่อนออนไลน์",
+    "vi": "Pickleball 3D miễn phí với máy hoặc bạn bè trực tuyến.",
+    "zh": "免费 3D 匹克球，可对战电脑，或在线与朋友对战。"
+   },
+   "playlists": [
+    "multiplayer"
+   ],
+   "developer": {
+    "name": "Jentera Games",
+    "url": "https://jentera.games/"
+   },
+   "source": "https://pickleglory.jentera.games/",
+   "releasedAt": null,
+   "addedAt": "2026-12-31",
+   "history": [],
+   "image": "https://pickleglory.jentera.games/assets/og.jpg?v=1"
+  },
+  {
+   "slug": "sunset-moto",
+   "title": "黃昏山道 Sunset Moto",
+   "type": "external",
+   "url": "https://sunset-moto.pages.dev/",
+   "genres": [
+    "driving",
+    "3d"
+   ],
+   "emoji": "🌇",
+   "accent": "#15803D",
+   "description": {
+    "en": "Ride a motorbike along a mountain road at dusk.",
+    "id": "Berkendara motor menyusuri jalan gunung saat senja.",
+    "ar": "قُد دراجة نارية على طريق جبلي عند الغسق.",
+    "es": "Conduce una moto por una carretera de montaña al anochecer.",
+    "fr": "Roulez à moto sur une route de montagne au crépuscule.",
+    "hi": "शाम के समय पहाड़ी सड़क पर मोटरसाइकिल चलाएँ।",
+    "ja": "夕暮れの山道をバイクで走ろう。",
+    "ko": "해질녘 산길을 따라 오토바이를 타세요.",
+    "pt": "Pilote uma moto por uma estrada de montanha ao entardecer.",
+    "ru": "Прокатитесь на мотоцикле по горной дороге на закате.",
+    "th": "ขับมอเตอร์ไซค์ตามถนนบนภูเขาตอนพระอาทิตย์ตกดิน",
+    "vi": "Lái xe máy trên con đường núi lúc hoàng hôn.",
+    "zh": "黄昏时分沿山路骑摩托车。"
+   },
+   "playlists": [],
+   "developer": {
+    "name": "PorscheLin",
+    "url": "https://sunset-moto.pages.dev/"
+   },
+   "source": "https://sunset-moto.pages.dev/",
+   "releasedAt": null,
+   "addedAt": "2026-12-31",
+   "history": []
+  },
+  {
+   "slug": "kimyou-cymbal",
+   "title": "Cymbal — Kimyou Museum",
+   "type": "external",
+   "url": "https://kimyou-museum.com/cymbal/",
+   "genres": [
+    "casual",
+    "music"
+   ],
+   "emoji": "🥁",
+   "accent": "#1D4ED8",
+   "description": {
+    "en": "Tap to crash the cymbal at just the right moment in a live performance.",
+    "id": "Ketuk untuk membunyikan simbal di momen yang pas saat pertunjukan.",
+    "ar": "اضغط لتقرع الصنج في اللحظة المناسبة تمامًا في عرض حي.",
+    "es": "Toca para golpear el platillo en el momento justo en una actuación en directo.",
+    "fr": "Tapez pour frapper la cymbale au bon moment pendant un concert en direct.",
+    "hi": "लाइव परफॉर्मेंस में सही पल पर टैप करके झांझ बजाएँ।",
+    "ja": "ライブ演奏中、ここぞというタイミングをタップしてシンバルを叩こう。",
+    "ko": "라이브 공연에서 딱 맞는 순간에 탭하여 심벌즈를 치세요.",
+    "pt": "Toque para bater o prato no momento exato de uma apresentação ao vivo.",
+    "ru": "Нажимайте, чтобы ударить по тарелке в нужный момент живого выступления.",
+    "th": "แตะเพื่อตีฉาบให้ตรงจังหวะที่สุดในการแสดงสด",
+    "vi": "Chạm để đánh chũm chọe đúng thời điểm trong buổi biểu diễn trực tiếp.",
+    "zh": "在现场演出中，于恰到好处的时机轻点敲击镲片。"
+   },
+   "playlists": [],
+   "developer": {
+    "name": "Kimyou Museum",
+    "url": "https://kimyou-museum.com/"
+   },
+   "source": "https://kimyou-museum.com/cymbal/",
+   "releasedAt": null,
+   "addedAt": "2026-12-31",
+   "history": [],
+   "image": "https://kimyou-museum.com/cymbal/stage-share.jpg"
+  },
+  {
+   "slug": "jetsim",
+   "title": "JetSim",
+   "type": "external",
+   "url": "https://jetsim-3do.pages.dev/",
+   "genres": [
+    "simulation",
+    "action",
+    "3d"
+   ],
+   "emoji": "✈️",
+   "accent": "#B45309",
+   "description": {
+    "en": "Free 3D jet flight simulator with carrier landings and air combat.",
+    "id": "Simulator jet 3D gratis dengan pendaratan kapal induk dan duel udara.",
+    "ar": "محاكي طيران نفاث ثلاثي الأبعاد مجاني، مع هبوط على حاملات الطائرات ومعارك جوية.",
+    "es": "Simulador de vuelo en reactor 3D gratuito, con aterrizajes en portaaviones y combate aéreo.",
+    "fr": "Simulateur de vol de jet 3D gratuit avec atterrissages sur porte-avions et combat aérien.",
+    "hi": "कैरियर लैंडिंग और हवाई युद्ध के साथ मुफ़्त 3D जेट फ्लाइट सिमुलेटर।",
+    "ja": "空母への着艦や空中戦が楽しめる、無料の3Dジェット機フライトシミュレーター。",
+    "ko": "항공모함 착륙과 공중전을 지원하는 무료 3D 제트기 비행 시뮬레이터.",
+    "pt": "Simulador de voo de jato 3D gratuito, com pousos em porta-aviões e combate aéreo.",
+    "ru": "Бесплатный 3D-симулятор реактивного самолёта с посадками на авианосец и воздушным боем.",
+    "th": "เกมจำลองการบินเจ็ต 3D ฟรี พร้อมการลงจอดบนเรือบรรทุกเครื่องบินและการต่อสู้ทางอากาศ",
+    "vi": "Game mô phỏng bay phản lực 3D miễn phí với hạ cánh trên tàu sân bay và không chiến.",
+    "zh": "免费 3D 喷气式飞机模拟器，包含航母降落与空战。"
+   },
+   "playlists": [],
+   "developer": {
+    "name": "JetSim",
+    "url": "https://jetsim-3do.pages.dev/"
+   },
+   "source": "https://jetsim-3do.pages.dev/",
+   "releasedAt": null,
+   "addedAt": "2026-12-31",
+   "history": [],
+   "image": "https://jetsim-3do.pages.dev/cover.jpg"
+  },
+  {
+   "slug": "akiba-repairs",
+   "title": "One Sec! Akiba Repairs",
+   "type": "external",
+   "url": "https://www.samaote.com/game/akiba-repairs/",
+   "genres": [
+    "simulation",
+    "3d"
+   ],
+   "emoji": "🔧",
+   "accent": "#7C3AED",
+   "description": {
+    "en": "First-person phone repair shop in Akihabara.",
+    "id": "Jadi teknisi reparasi ponsel di Akihabara.",
+    "ar": "متجر لإصلاح الهواتف بمنظور الشخص الأول في أكيهابارا.",
+    "es": "Tienda de reparación de teléfonos en primera persona en Akihabara.",
+    "fr": "Atelier de réparation de téléphones en vue à la première personne, à Akihabara.",
+    "hi": "अकिहबारा में फ़र्स्ट-पर्सन फ़ोन मरम्मत की दुकान।",
+    "ja": "秋葉原にある一人称視点のスマホ修理店を経営しよう。",
+    "ko": "아키하바라의 1인칭 휴대폰 수리점.",
+    "pt": "Loja de conserto de celulares em primeira pessoa em Akihabara.",
+    "ru": "Мастерская по ремонту телефонов от первого лица в Акихабаре.",
+    "th": "ร้านซ่อมโทรศัพท์แบบมุมมองบุคคลที่หนึ่งในอากิฮาบาระ",
+    "vi": "Tiệm sửa điện thoại góc nhìn thứ nhất ở Akihabara.",
+    "zh": "在秋叶原经营的第一人称手机维修店。"
+   },
+   "playlists": [],
+   "developer": {
+    "name": "Sam Aoteman",
+    "url": "https://www.samaote.com/"
+   },
+   "source": "https://www.samaote.com/game/akiba-repairs/",
+   "releasedAt": null,
+   "addedAt": "2026-12-31",
+   "history": [],
+   "image": "https://www.samaote.com/media/share/akiba-repairs-en.jpg?v=2"
+  },
+  {
+   "slug": "tukang-siomay",
+   "title": "Tukang Siomay",
+   "type": "external",
+   "url": "https://demo.tukangsiomay.com/",
+   "genres": [
+    "simulation",
+    "casual"
+   ],
+   "emoji": "🥟",
+   "accent": "#0E7490",
+   "description": {
+    "en": "Playtest of a street siomay seller game; asks for a name and email first.",
+    "id": "Playtest game jualan siomay; perlu daftar nama dan email dulu.",
+    "ar": "نسخة تجريبية للعبة بائع سيومي في الشارع؛ تطلب اسمك وبريدك الإلكتروني أولًا.",
+    "es": "Versión de prueba de un juego sobre un vendedor callejero de siomay; pide primero un nombre y un correo.",
+    "fr": "Version test d'un jeu sur un vendeur de siomay de rue ; demande d'abord un nom et un e-mail.",
+    "hi": "स्ट्रीट सियोमाय विक्रेता के गेम का प्लेटेस्ट; पहले नाम और ईमेल माँगता है।",
+    "ja": "屋台のシオマイ売りゲームの試遊版。最初に名前とメールアドレスの入力が必要です。",
+    "ko": "길거리 시오마이 판매원 게임의 플레이테스트. 시작 전에 이름과 이메일을 입력해야 합니다.",
+    "pt": "Teste de um jogo sobre um vendedor de siomay de rua; pede nome e e-mail antes.",
+    "ru": "Тестовая версия игры про уличного продавца сиомая; перед началом запрашивает имя и email.",
+    "th": "เวอร์ชันทดสอบเกมคนขายซีอิ๊วมายข้างถนน ต้องกรอกชื่อและอีเมลก่อน",
+    "vi": "Bản thử nghiệm game về người bán siomay vỉa hè; yêu cầu nhập tên và email trước.",
+    "zh": "街头烧卖小贩游戏的试玩版；需先输入姓名和邮箱。"
+   },
+   "playlists": [
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Tukang Siomay",
+    "url": "https://demo.tukangsiomay.com/"
+   },
+   "source": "https://demo.tukangsiomay.com/",
+   "releasedAt": null,
+   "addedAt": "2026-12-31",
+   "history": []
+  },
+  {
+   "slug": "padelogia",
+   "title": "Padelogia",
+   "type": "external",
+   "url": "https://padelogia.my.id/main",
+   "genres": [
+    "sports",
+    "3d",
+    "multiplayer"
+   ],
+   "emoji": "🎾",
+   "accent": "#C2410C",
+   "description": {
+    "en": "Two-versus-two padel against the CPU, with friends or ranked.",
+    "id": "Padel 2 lawan 2: lawan CPU, bareng teman, atau ranked.",
+    "ar": "بادل 2 ضد 2 ضد الحاسوب، مع الأصدقاء أو في تصنيف.",
+    "es": "Pádel 2 contra 2 contra la CPU, con amigos o en modo clasificatorio.",
+    "fr": "Padel deux contre deux contre l'ordinateur, avec des amis ou en classé.",
+    "hi": "CPU के खिलाफ, दोस्तों के साथ या रैंक्ड मोड में, दो-बनाम-दो पैडल।",
+    "ja": "CPU や友達と戦う2対2のパデル。ランクマッチにも対応。",
+    "ko": "CPU 또는 친구와 함께, 혹은 랭크전으로 즐기는 2대2 파델.",
+    "pt": "Padel de duplas contra a CPU, com amigos ou em partidas ranqueadas.",
+    "ru": "Падел 2 на 2 против компьютера, с друзьями или в рейтинговом режиме.",
+    "th": "ปาเดลสองต่อสองกับ CPU หรือกับเพื่อน หรือแข่งจัดอันดับ",
+    "vi": "Padel hai đấu hai với máy, cùng bạn bè hoặc thi xếp hạng.",
+    "zh": "与 CPU 或朋友进行二对二帕德尔球，也可参加排位赛。"
+   },
+   "playlists": [
+    "indonesia",
+    "multiplayer"
+   ],
+   "developer": {
+    "name": "Padelogia",
+    "url": "https://padelogia.my.id/"
+   },
+   "source": "https://padelogia.my.id/main",
+   "releasedAt": null,
+   "addedAt": "2026-12-31",
+   "history": [],
+   "image": "assets/shots/padelogia.png"
+  },
+  {
+   "slug": "dango",
+   "title": "Dango!",
+   "type": "external",
+   "url": "https://dango4wd.com/",
+   "genres": [
+    "racing",
+    "3d"
+   ],
+   "emoji": "🍡",
+   "accent": "#15803D",
+   "description": {
+    "en": "Build your mini 4WD, race five tracks and beat other players’ times.",
+    "id": "Rakit Mini 4WD, adu di lima lintasan, dan kalahkan waktu pemain lain.",
+    "ar": "ابنِ سيارتك 4WD الصغيرة، وسابِق على خمسة مسارات، وتفوّق على أوقات اللاعبين الآخرين.",
+    "es": "Construye tu mini 4WD, corre cinco circuitos y bate los tiempos de otros jugadores.",
+    "fr": "Montez votre mini 4WD, courez sur cinq circuits et battez les temps des autres joueurs.",
+    "hi": "अपनी मिनी 4WD बनाएँ, पाँच ट्रैक पर रेस लगाएँ और दूसरे खिलाड़ियों का समय हराएँ।",
+    "ja": "ミニ四駆を組み立て、5つのコースでレースし、他のプレイヤーのタイムに挑戦しよう。",
+    "ko": "미니 4WD를 조립하고, 다섯 개 트랙을 달려 다른 플레이어의 기록을 깨세요.",
+    "pt": "Monte seu mini 4WD, corra em cinco pistas e vença os tempos de outros jogadores.",
+    "ru": "Соберите свой мини-4WD, проедьте пять трасс и побейте время других игроков.",
+    "th": "สร้างมินิ 4WD ของคุณ แข่งห้าสนาม และเอาชนะเวลาของผู้เล่นคนอื่น",
+    "vi": "Lắp ráp chiếc 4WD mini, đua trên năm đường đua và đánh bại thành tích của người chơi khác.",
+    "zh": "组装你的迷你 4WD，在五条赛道上竞速，并超越其他玩家的成绩。"
+   },
+   "playlists": [
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Dango4WD",
+    "url": "https://dango4wd.com/"
+   },
+   "source": "https://dango4wd.com/",
+   "releasedAt": null,
+   "addedAt": "2026-12-31",
+   "history": [],
+   "image": "https://dango4wd.com/preview.jpg"
+  },
+  {
+   "slug": "barelz-street",
+   "title": "Barelz Street",
+   "type": "external",
+   "url": "https://barelz-street.pages.dev/",
+   "genres": [
+    "sports",
+    "3d"
+   ],
+   "emoji": "⚽",
+   "accent": "#1D4ED8",
+   "description": {
+    "en": "3D street football in the browser.",
+    "id": "Sepak bola jalanan 3D di browser.",
+    "ar": "كرة قدم شوارع ثلاثية الأبعاد في المتصفح.",
+    "es": "Fútbol callejero 3D en el navegador.",
+    "fr": "Football de rue 3D dans le navigateur.",
+    "hi": "ब्राउज़र में 3D स्ट्रीट फुटबॉल।",
+    "ja": "ブラウザで遊べる3Dストリートサッカー。",
+    "ko": "브라우저에서 즐기는 3D 스트리트 축구.",
+    "pt": "Futebol de rua 3D no navegador.",
+    "ru": "3D-уличный футбол в браузере.",
+    "th": "ฟุตบอลข้างถนนแบบ 3D บนเบราว์เซอร์",
+    "vi": "Bóng đá đường phố 3D trên trình duyệt.",
+    "zh": "浏览器中的 3D 街头足球。"
+   },
+   "playlists": [],
+   "developer": {
+    "name": "Barelz Arena",
+    "url": "https://barelz-street.pages.dev/"
+   },
+   "source": "https://barelz-street.pages.dev/",
+   "releasedAt": null,
+   "addedAt": "2026-12-31",
+   "history": [],
+   "image": "assets/shots/barelz-street.png"
+  },
+  {
+   "slug": "republik-mayhem",
+   "title": "Republik Mayhem",
+   "type": "external",
+   "url": "https://republikmayhem.web.id/",
+   "genres": [
+    "action",
+    "shooter",
+    "3d"
+   ],
+   "emoji": "💥",
+   "accent": "#B45309",
+   "description": {
+    "en": "3D war game: 40 versus 40, tsunamis, giants and a destructible city.",
+    "id": "Game perang 3D: 40 lawan 40, tsunami, raksasa, dan kota yang bisa hancur.",
+    "ar": "لعبة حرب ثلاثية الأبعاد: 40 ضد 40، وتسونامي، وعمالقة، ومدينة قابلة للتدمير.",
+    "es": "Juego de guerra 3D: 40 contra 40, tsunamis, gigantes y una ciudad destructible.",
+    "fr": "Jeu de guerre 3D : 40 contre 40, tsunamis, géants et une ville destructible.",
+    "hi": "3D युद्ध गेम: 40 बनाम 40, सुनामी, दैत्य और नष्ट होने योग्य शहर।",
+    "ja": "3D戦争ゲーム。40対40の戦い、津波、巨人、破壊可能な都市が登場。",
+    "ko": "3D 전쟁 게임: 40대 40 대결, 쓰나미, 거인, 파괴 가능한 도시.",
+    "pt": "Jogo de guerra 3D: 40 contra 40, tsunamis, gigantes e uma cidade destrutível.",
+    "ru": "3D-военная игра: 40 на 40, цунами, гиганты и разрушаемый город.",
+    "th": "เกมสงคราม 3D: 40 ต่อ 40 สึนามิ ยักษ์ และเมืองที่ทำลายได้",
+    "vi": "Game chiến tranh 3D: 40 đấu 40, sóng thần, người khổng lồ và thành phố có thể phá hủy.",
+    "zh": "3D 战争游戏：40 对 40，包含海啸、巨人和可摧毁的城市。"
+   },
+   "playlists": [
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Republik Mayhem",
+    "url": "https://republikmayhem.web.id/"
+   },
+   "source": "https://republikmayhem.web.id/",
+   "releasedAt": null,
+   "addedAt": "2026-12-31",
+   "history": [],
+   "image": "https://republikmayhem.web.id/img/bagikan.jpg"
+  },
+  {
+   "slug": "mowlea",
+   "title": "Mowlea",
+   "type": "external",
+   "url": "https://mowlea.com/id",
+   "genres": [
+    "portal"
+   ],
+   "emoji": "🕹️",
+   "accent": "#7C3AED",
+   "description": {
+    "en": "Original browser games with no ads and no install.",
+    "id": "Game browser orisinal tanpa iklan dan tanpa instalasi.",
+    "ar": "ألعاب متصفح أصلية بلا إعلانات ودون تثبيت.",
+    "es": "Juegos originales de navegador sin anuncios y sin instalación.",
+    "fr": "Jeux originaux en navigateur, sans publicité et sans installation.",
+    "hi": "बिना विज्ञापन और बिना इंस्टॉल के मूल ब्राउज़र गेम।",
+    "ja": "広告なし・インストール不要のオリジナルブラウザゲーム集。",
+    "ko": "광고와 설치가 없는 오리지널 브라우저 게임.",
+    "pt": "Jogos originais de navegador, sem anúncios e sem instalação.",
+    "ru": "Оригинальные браузерные игры без рекламы и установки.",
+    "th": "เกมเบราว์เซอร์ออริจินัลที่ไม่มีโฆษณาและไม่ต้องติดตั้ง",
+    "vi": "Game trình duyệt gốc, không quảng cáo và không cần cài đặt.",
+    "zh": "无广告、无需安装的原创浏览器游戏。"
+   },
+   "playlists": [
+    "portals"
+   ],
+   "developer": {
+    "name": "Mowlea",
+    "url": "https://mowlea.com/"
+   },
+   "source": "https://mowlea.com/id",
+   "releasedAt": null,
+   "addedAt": "2026-12-31",
+   "history": [],
+   "image": "https://mowlea.com/opengraph-image?v=eb9ab17156a3"
+  },
+  {
+   "slug": "marathon-rage",
+   "title": "Marathon Rage",
+   "type": "external",
+   "url": "https://mkamalh.web.id/marathon-rage/",
+   "genres": [
+    "racing",
+    "action",
+    "3d",
+    "multiplayer"
+   ],
+   "emoji": "🏃",
+   "accent": "#0E7490",
+   "description": {
+    "en": "Run a chaotic 42K through Jakarta against 29 runners and 13 bosses, with up to 8 players.",
+    "id": "Lari 42K yang rusuh keliling Jakarta lawan 29 pelari dan 13 bos, bisa main bareng 8 orang.",
+    "ar": "اركض ماراثونًا فوضويًا بطول 42 كم عبر جاكرتا ضد 29 عداءً و13 زعيمًا، مع ما يصل إلى 8 لاعبين.",
+    "es": "Corre un caótico maratón de 42 km por Yakarta contra 29 corredores y 13 jefes, con hasta 8 jugadores.",
+    "fr": "Courez un marathon chaotique de 42 km à travers Jakarta contre 29 coureurs et 13 boss, jusqu'à 8 joueurs.",
+    "hi": "जकार्ता में 42K की अराजक दौड़ लगाएँ, 29 धावकों और 13 बॉस के खिलाफ, अधिकतम 8 खिलाड़ियों के साथ।",
+    "ja": "ジャカルタを舞台にした混沌の42kmマラソン。29人のランナーと13体のボスが待ち受け、最大8人で参加可能。",
+    "ko": "29명의 러너와 13명의 보스를 상대로 자카르타를 가로지르는 혼란스러운 42km 마라톤. 최대 8명이 함께 플레이할 수 있습니다.",
+    "pt": "Corra uma maratona caótica de 42 km por Jacarta contra 29 corredores e 13 chefes, com até 8 jogadores.",
+    "ru": "Пробегите хаотичный марафон на 42 км по Джакарте против 29 бегунов и 13 боссов, до 8 игроков.",
+    "th": "วิ่งมาราธอน 42 กม. อย่างวุ่นวายผ่านจาการ์ตา ต่อสู้กับนักวิ่ง 29 คนและบอส 13 ตัว รองรับได้สูงสุด 8 ผู้เล่น",
+    "vi": "Chạy 42K hỗn loạn qua Jakarta đấu với 29 vận động viên và 13 trùm, tối đa 8 người chơi.",
+    "zh": "在雅加达进行一场混乱的 42 公里长跑，对抗 29 名跑者和 13 个 Boss，最多支持 8 名玩家。"
+   },
+   "playlists": [
+    "indonesia",
+    "multiplayer"
+   ],
+   "developer": {
+    "name": "mkmlh",
+    "url": "https://github.com/mkmlh"
+   },
+   "source": "https://mkamalh.web.id/marathon-rage/",
+   "releasedAt": null,
+   "addedAt": "2026-12-31",
+   "history": [],
+   "image": "https://mkamalh.web.id/marathon-rage/assets/thumb.png"
   }
  ]
 }

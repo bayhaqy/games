@@ -1,5 +1,5 @@
 /* =================================================================
-   Bayhaqy Arcade — shared shell (header + footer + theme persistence)
+   Bayhaqy Games — shared shell (header + footer + theme persistence)
    v2 — Logo-only header (matches portfolio), copy/download/kbd helpers,
         visibility-based auto-clear for sensitive apps.
    Usage in any app:
@@ -45,9 +45,10 @@
         '</a>' +
         '<nav class="app-nav" aria-label="Primary">' +
           '<a class="nav-link" href="https://bayhaqy.my.id/" data-i18n="nav_portfolio">Portfolio</a>' +
+          '<a class="nav-link" href="https://bayhaqy.my.id/apps/">Apps</a>' +
+          '<a class="nav-link" href="https://bayhaqy.my.id/kids/">Kids</a>' +
           '<select class="lang-toggle" id="langToggle" aria-label="Language">' +
-            '<option value="en">EN</option><option value="id">ID</option><option value="ja">JP</option>' +
-            '<option value="ru">RU</option><option value="hi">IN</option>' +
+            '<option value="en">English</option><option value="id">Indonesia</option><option value="vi">Tiếng Việt</option><option value="th">ไทย</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="ar">العربية</option><option value="es">Español</option><option value="pt">Português</option><option value="fr">Français</option><option value="ru">Русский</option>' +
           '</select>' +
           '<button class="theme-toggle" type="button" aria-label="Toggle dark mode" id="themeToggle">' +
             '<svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>' +
@@ -63,7 +64,15 @@
       id: { nav_portfolio: 'Portofolio', language: 'Bahasa', toggle_theme: 'Ganti mode gelap' },
       ja: { nav_portfolio: 'ポートフォリオ', language: '言語', toggle_theme: 'ダークモード切替' },
       ru: { nav_portfolio: 'Портфолио', language: 'Язык', toggle_theme: 'Тёмная тема' },
-      hi: { nav_portfolio: 'पोर्टफ़ोलियो', language: 'भाषा', toggle_theme: 'डार्क मोड बदलें' }
+      hi: { nav_portfolio: 'पोर्टफ़ोलियो', language: 'भाषा', toggle_theme: 'डार्क मोड बदलें' },
+      vi: { nav_portfolio: 'Portfolio', language: 'Ngôn ngữ', toggle_theme: 'Đổi chế độ tối' },
+      th: { nav_portfolio: 'ผลงาน', language: 'ภาษา', toggle_theme: 'สลับโหมดมืด' },
+      ko: { nav_portfolio: '포트폴리오', language: '언어', toggle_theme: '다크 모드 전환' },
+      zh: { nav_portfolio: '作品集', language: '语言', toggle_theme: '切换深色模式' },
+      ar: { nav_portfolio: 'أعمالي', language: 'اللغة', toggle_theme: 'تبديل الوضع الداكن' },
+      es: { nav_portfolio: 'Portafolio', language: 'Idioma', toggle_theme: 'Cambiar modo oscuro' },
+      pt: { nav_portfolio: 'Portfólio', language: 'Idioma', toggle_theme: 'Alternar modo escuro' },
+      fr: { nav_portfolio: 'Portfolio', language: 'Langue', toggle_theme: 'Basculer le mode sombre' }
     };
     // English is the default; the visitor's own choice is remembered.
     var curLang = (function () {
@@ -82,6 +91,7 @@
       var tt = document.getElementById('themeToggle');
       if (tt) tt.setAttribute('aria-label', t.toggle_theme);
       document.documentElement.setAttribute('lang', curLang);
+      document.documentElement.setAttribute('dir', curLang === 'ar' ? 'rtl' : 'ltr');
     }
     applyShellI18n();
     langSel.addEventListener('change', function () {
@@ -91,7 +101,7 @@
       document.dispatchEvent(new CustomEvent('langchange', { detail: { lang: curLang } }));
     });
 
-    // Footer: logo + copyright (no "Bayhaqy Arcade" text).
+    // Footer: logo + copyright (no "Bayhaqy Games" text).
     var footer = document.createElement('footer');
     footer.className = 'app-footer';
     footer.innerHTML =
@@ -102,7 +112,7 @@
 
     // Set document title if app name provided.
     if (appName && appName !== 'App' && document.title.indexOf(appName) === -1) {
-      document.title = appName + ' · Bayhaqy Arcade';
+      document.title = appName + ' · Bayhaqy Games';
     }
 
     // Theme toggle.

@@ -1,4 +1,4 @@
-# Bayhaqy Arcade
+# Bayhaqy Games
 
 > Free browser games, no install needed: original mini games plus community picks and game portals, credited to their creators. By Achmad Bayhaqy.
 
@@ -79,3 +79,17 @@
 - [Downwild](https://downwild.pages.dev/): A downhill racing game popular on Threads. By iqbalsuryapr.
 - [Rem Blong](https://rem-blong.pages.dev/): A runaway-brakes driving game popular on Threads. By abay.edukasi.
 - [Kamus Game](https://kamusgame.id/): A curated list of browser games from Indonesia, Malaysia and beyond. By Kamus Game.
+- [Pinion — Mini 4WD Garage](https://pinion.pixinia.web.id/): Build and tune a mini 4WD, then race it. By Pinion.
+- [Wings of Tide](https://wings-of-tide.pages.dev/): Colourful water racing for the Scarlet Wheel Cup. By Wings of Tide.
+- [Pickle Glory](https://pickleglory.jentera.games/): Free 3D pickleball against the computer or a friend online. By Jentera Games.
+- [黃昏山道 Sunset Moto](https://sunset-moto.pages.dev/): Ride a motorbike along a mountain road at dusk. By PorscheLin.
+- [Cymbal — Kimyou Museum](https://kimyou-museum.com/cymbal/): Tap to crash the cymbal at just the right moment in a live performance. By Kimyou Museum.
+- [JetSim](https://jetsim-3do.pages.dev/): Free 3D jet flight simulator with carrier landings and air combat. By JetSim.
+- [One Sec! Akiba Repairs](https://www.samaote.com/game/akiba-repairs/): First-person phone repair shop in Akihabara. By Sam Aoteman.
+- [Tukang Siomay](https://demo.tukangsiomay.com/): Playtest of a street siomay seller game; asks for a name and email first. By Tukang Siomay.
+- [Padelogia](https://padelogia.my.id/main): Two-versus-two padel against the CPU, with friends or ranked. By Padelogia.
+- [Dango!](https://dango4wd.com/): Build your mini 4WD, race five tracks and beat other players’ times. By Dango4WD.
+- [Barelz Street](https://barelz-street.pages.dev/): 3D street football in the browser. By Barelz Arena.
+- [Republik Mayhem](https://republikmayhem.web.id/): 3D war game: 40 versus 40, tsunamis, giants and a destructible city. By Republik Mayhem.
+- [Mowlea](https://mowlea.com/id): Original browser games with no ads and no install. By Mowlea.
+- [Marathon Rage](https://mkamalh.web.id/marathon-rage/): Run a chaotic 42K through Jakarta against 29 runners and 13 bosses, with up to 8 players. By mkmlh.

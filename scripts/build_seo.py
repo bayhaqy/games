@@ -16,7 +16,7 @@ items = "".join(
     f'<p>{html.escape(text(g))} By {html.escape(g["developer"]["name"])}.</p></article>'
     for g in games)
 ld = json.dumps({
-    "@context": "https://schema.org", "@type": "ItemList", "name": "Bayhaqy Arcade Games", "url": base,
+    "@context": "https://schema.org", "@type": "ItemList", "name": "Bayhaqy Games Games", "url": base,
     "itemListElement": [{"@type": "ListItem", "position": i, "name": g["title"], "url": link(g)}
                         for i, g in enumerate(games, 1)],
 }, ensure_ascii=False, indent=1).replace("</", "<\\/")
@@ -30,7 +30,7 @@ page, b = re.subn(r'<script type="application/ld\+json">(?:(?!</script>).)*?"Ite
 if a != 1 or b != 1:
     sys.exit(f"index.html markers not found (grid={a}, jsonld={b})")
 
-llms = ("# Bayhaqy Arcade\n\n> Free browser games, no install needed: original mini games plus community "
+llms = ("# Bayhaqy Games\n\n> Free browser games, no install needed: original mini games plus community "
         "picks and game portals, credited to their creators. By Achmad Bayhaqy.\n\n## Games\n\n" +
         "".join(f'- [{g["title"]}]({link(g)}): {text(g)} By {g["developer"]["name"]}.\n' for g in games))
 

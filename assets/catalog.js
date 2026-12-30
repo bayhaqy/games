@@ -325,6 +325,46 @@ function countPlay(e) {
   if (window.gtag) window.gtag("event", "play_game", { game: a.dataset.play });
 }
 
+// Total Play clicks per game, shown to visitors and developers alike.
+const playsText = (g) => {
+  const all = state.clicks && state.clicks.all;
+  return all ? t("plays").replace("{n}", (all[g.slug] || 0).toLocaleString(lang)) : "";
+};
+const genreName = (x) => (x === "3d" ? "3D" : ((window.ARCADE_GENRES || {})[lang] || {})[x] || x);
+
+// Hero: the most clicked game and the latest addition (portals are sites, not games).
+function renderFeatured() {
+  const games = state.games.filter((g) => !g.genres.includes("portal"));
+  const all = (state.clicks && state.clicks.all) || {};
+  const top = games.filter((g) => all[g.slug]).sort((a, b) => all[b.slug] - all[a.slug])[0];
+  const newest = games.slice().reverse().sort((a, b) => dateOf(b).localeCompare(dateOf(a)))[0];
+  $("featured").replaceChildren(...[["most_played", top], ["newest_game", newest]].filter((x) => x[1]).map(([key, g]) => {
+    const box = el("article", "featured-card");
+    const pic = el("div", "featured-pic");
+    pic.style.background = "linear-gradient(135deg, " + g.accent + " 0%, #0F172A 100%)";
+    const emoji = () => pic.replaceChildren(el("span", null, g.emoji));
+    if (safeImage(g.image)) {
+      const img = media("img", "", g.image); img.loading = "eager";
+      img.alt = g.title;
+      img.addEventListener("error", emoji);
+      pic.append(img);
+    } else emoji();
+    const play = link(g.url, t("play") + (g.type === "external" ? " ↗" : " →"), "btn btn-primary");
+    play.dataset.play = g.slug;
+    const more = el("button", "btn", t("details"));
+    more.type = "button";
+    more.addEventListener("click", () => openGame(g.slug));
+    const actions = el("div", "featured-actions");
+    actions.append(play, more);
+    const body = el("div", "featured-body");
+    body.append(el("p", "featured-label", t(key)), el("h2", null, g.title),
+                el("p", "by", t("by").replace("{name}", g.developer.name)),
+                el("p", "plays", playsText(g)), actions);
+    box.append(pic, body);
+    return box;
+  }));
+}
+
 function card(g) {
   const c = el("article", "game-card");
   c.style.setProperty("--card-accent", g.accent);
@@ -352,11 +392,14 @@ function card(g) {
     prev.append(back, img);
   } else fallback();
   if (safeUrl(g.video)) addVideo(c, prev, g.video);
-  prev.append(el("span", "genre-tag", g.genres[0] || ""));
+  prev.append(el("span", "genre-tag", genreName(g.genres[0] || "")));
   const body = el("div", "card-body");
   body.append(el("div", "card-title", g.title),
               el("div", "by", t("by").replace("{name}", g.developer.name)),
               el("div", "card-desc", tr(g.description)));
+  const plays = el("div", "plays", playsText(g));
+  plays.dataset.plays = g.slug;
+  body.append(plays);
   if (g.progressKey) body.append(el("div", "card-progress", progressText(g)));
   const actions = el("div", "card-progress");
   const play = link(g.url, t("play") + (g.type === "external" ? " ↗" : " →"), "play-btn");
@@ -380,7 +423,7 @@ function render() {
   $("search").setAttribute("aria-label", t("search"));
 
   const genres = [...new Set(state.games.flatMap((g) => g.genres))].sort();
-  $("genre").replaceChildren(new Option(t("all_genres"), "all"), ...genres.map((x) => new Option(x, x)));
+  $("genre").replaceChildren(new Option(t("all_genres"), "all"), ...genres.map((x) => new Option(genreName(x), x)));
   $("genre").value = state.genre;
   $("genre").setAttribute("aria-label", t("genres"));
   $("sort").replaceChildren(new Option(t("sort_newest"), "newest"), new Option(t("sort_title"), "title"));
@@ -394,6 +437,7 @@ function render() {
     b.addEventListener("click", () => { state.playlist = p.id; render(); });
     return b;
   }));
+  renderFeatured();
   renderGrid();
 }
 
@@ -411,7 +455,8 @@ function openGame(slug, push = true) {
   const row = (label, value) => { if (value) { const dd = el("dd"); dd.append(value); dl.append(el("dt", null, label), dd); } };
   row(t("developer"), link(g.developer.url, g.developer.name));
   row(t("type"), t(g.type === "external" ? "external" : "hosted"));
-  row(t("genres"), g.genres.join(", "));
+  row(t("genres"), g.genres.map(genreName).join(", "));
+  if (state.clicks) row(t("plays_label"), (state.clicks.all[g.slug] || 0).toLocaleString(lang));
   row(t("source"), g.source && link(g.source, g.source));
   row(t("license"), g.license && link(g.license, g.license));
   row(t("released"), g.releasedAt);
@@ -433,8 +478,12 @@ document.addEventListener("click", countPlay);
 document.addEventListener("auxclick", (e) => { if (e.button === 1) countPlay(e); });
 fetch(CLICKS + "/top")
   .then((r) => (r.ok ? r.json() : null))
-  .then((c) => { state.clicks = c; if (state.games.length) renderGrid(); })
+  .then((c) => { state.clicks = c; if (state.games.length) { renderFeatured(); renderGrid(); } })
   .catch(() => {});
+
+const qris = $("qrisDialog");
+$("qrisButton").addEventListener("click", () => qris.showModal());
+qris.addEventListener("click", () => qris.close()); // tap anywhere to dismiss
 
 $("dialog").addEventListener("close", () => history.replaceState(null, "", location.pathname));
 $("search").addEventListener("input", (e) => { state.q = e.target.value.trim().toLowerCase(); renderGrid(); });
