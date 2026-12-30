@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>AR Fishing</title>
+<style>
+*{box-sizing:border-box;margin:0;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html,body{height:100%;overflow:hidden;background:#06222c;color:#fff;font:15px system-ui,sans-serif;touch-action:none}
+video,canvas{position:fixed;inset:0;width:100%;height:100%;object-fit:cover}
+video{display:none}
+.panel{position:fixed;left:12px;right:12px;bottom:12px;max-width:420px;margin:auto;background:#061a22ee;border:1px solid #ffffff33;border-radius:16px;padding:14px;display:grid;gap:10px;max-height:92%;overflow:auto;touch-action:pan-y}
+button,select{font:inherit;color:#fff;background:#12485a;border:0;border-radius:10px;padding:11px 14px;width:100%}
+button.main{background:#0f9d77;font-weight:700}
+button:disabled{opacity:.45}
+label{display:flex;justify-content:space-between;align-items:center;gap:10px}
+label select{width:55%}
+#hud{position:fixed;top:max(8px,env(safe-area-inset-top));left:10px;right:10px;display:flex;justify-content:space-between;text-shadow:0 1px 4px #000;pointer-events:none}
+#msg{position:fixed;top:48px;left:12px;right:12px;text-align:center;font-weight:700;font-size:19px;text-shadow:0 2px 6px #000;pointer-events:none}
+#bar{position:fixed;top:112px;left:12%;right:12%;height:10px;background:#0008;border-radius:9px;pointer-events:none}
+#bar i{display:block;height:100%;width:0;border-radius:9px}
+#act{position:fixed;right:18px;bottom:28px;width:112px;height:112px;border-radius:50%;font-weight:700;background:#0f9d77dd;touch-action:none}
+#menu{position:fixed;left:14px;bottom:28px;width:auto}
+[hidden]{display:none!important}
+small{opacity:.75}
+a{color:#8fe3ff}
+</style>
+</head>
+<body>
+<video id="cam" playsinline muted autoplay></video>
+<canvas id="cv"></canvas>
+<div id="hud" hidden><span id="coins"></span><span id="info"></span></div>
+<div id="msg" role="status"></div>
+<div id="bar" hidden><i id="ten"></i></div>
+<button id="menu" hidden></button>
+<button id="act" hidden></button>
+
+<div id="start" class="panel">
+  <b data-t="title" style="font-size:20px"></b>
+  <small data-t="safety"></small>
+  <label><span data-t="lang"></span><select id="lang"><option value="en">English</option><option value="id">Indonesia</option></select></label>
+  <label><span data-t="ctrl"></span><select id="ctrl"><option value="swipe" data-t="swipe"></option><option value="swing" data-t="swing"></option></select></label>
+  <label><span data-t="mode"></span><select id="mode"><option value="easy" data-t="easy"></option><option value="sim" data-t="sim"></option></select></label>
+  <label><span data-t="sound"></span><select id="sound"><option value="on" data-t="on"></option><option value="off" data-t="off"></option></select></label>
+  <button class="main" id="goCam" data-t="goCam"></button>
+  <button id="goPractice" data-t="goPractice"></button>
+  <small><a href="../" data-t="back"></a> · Nile tilapia photo: <a href="https://commons.wikimedia.org/wiki/File:Oreochromis-niloticus-Nairobi.JPG">Bjørn Christian Tørrissen</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> (background removed)</small>
+</div>
+
+<div id="shop" class="panel" hidden>
+  <b data-t="shop"></b>
+  <button data-part="rod"></button>
+  <button data-part="reel"></button>
+  <button data-part="line"></button>
+  <button class="main" id="close" data-t="close"></button>
+</div>
+
+<script src="logic.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

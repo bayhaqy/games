@@ -4,6 +4,7 @@
 
 ## Games
 
+- [AR Fishing](https://bayhaqy.my.id/games/fishing/): Point your phone camera at real water, tap to mark the spot, then cast, wait for a bite, strike, and reel in the fish before the line snaps. Upgrade your rod, reel, and line to land bigger catches. By Achmad Bayhaqy.
 - [Angry Birds](https://bayhaqy.my.id/games/angry-birds/): Drag the slingshot, launch birds, pop all the pigs. 5 levels with wood and stone obstacles. By Achmad Bayhaqy.
 - [Tetris](https://bayhaqy.my.id/games/tetris/): The timeless classic. 10 levels with varied objectives — clear lines, score points, survive, or chase Tetrises. By Achmad Bayhaqy.
 - [Flappy Bird](https://bayhaqy.my.id/games/flappy-bird/): Tap to flap through pipes. 10 levels with moving gaps, oscillating pipes, and a chaos finale. By Achmad Bayhaqy.

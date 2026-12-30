@@ -73,6 +73,44 @@
  ],
  "games": [
   {
+   "slug": "fishing",
+   "title": "AR Fishing",
+   "type": "hosted",
+   "url": "fishing/",
+   "genres": [
+    "action",
+    "simulation"
+   ],
+   "emoji": "🎣",
+   "accent": "#0f9d77",
+   "previewBg": "linear-gradient(180deg, #9fd0e8 0%, #e8d9b8 33%, #2f7f7a 34%, #062a30 100%)",
+   "description": {
+    "en": "Point your phone camera at real water, tap to mark the spot, then cast, wait for a bite, strike, and reel in the fish before the line snaps. Upgrade your rod, reel, and line to land bigger catches.",
+    "id": "Arahkan kamera HP ke air nyata, ketuk untuk menandai spot, lalu lempar, tunggu sambaran, sentak, dan gulung ikan sebelum senar putus. Upgrade joran, reel, dan senar untuk tangkap ikan yang lebih besar.",
+    "ja": "スマホカメラを本物の水面に向け、スポットをタップ。キャスト、アタリを待ち、合わせてリールを巻こう。ラインが切れる前に魚を取り込め！ロッド・リール・ラインをアップグレードして大物を狙え。",
+    "ru": "Наведите камеру телефона на воду, нажмите, чтобы отметить место, сделайте заброс, дождитесь поклёвки и подсечки — и тяните рыбу до берега, пока леска не лопнула. Улучшайте снасти для крупного улова.",
+    "hi": "फ़ोन कैमरा असली पानी पर लगाएं, स्पॉट टैप करें, कास्ट करें, काटने का इंतज़ार करें, स्ट्राइक मारें और लाइन टूटने से पहले मछली खींचें। बड़ी मछली पकड़ने के लिए रॉड, रील और लाइन अपग्रेड करें।"
+   },
+   "playlists": [],
+   "developer": {
+    "name": "Achmad Bayhaqy",
+    "url": "https://github.com/bayhaqy"
+   },
+   "source": "https://github.com/bayhaqy/games/tree/main/fishing",
+   "addedAt": "2026-12-30",
+   "releasedAt": "2026-12-30",
+   "difficulty": 2,
+   "progressKey": null,
+   "totalLevels": null,
+   "history": [
+    {
+     "date": "2026-12-30",
+     "note": "v1 — AR camera, one fish (nila), rod/reel/line upgrades, EN+ID"
+    }
+   ],
+   "image": "assets/shots/fishing.png"
+  },
+  {
    "slug": "angry-birds",
    "title": "Angry Birds",
    "type": "hosted",
