@@ -74,6 +74,12 @@ Pick a game from the grid. Your progress saves automatically. To reset progress 
 
 ---
 
+## 📈 Traffic and Rankings
+
+Page views go to Google Analytics 4. A small Cloudflare Worker with D1 (`clicks.bayhaqy.my.id`) counts Play clicks per game and day; no IP address or cookie is stored by it. Once at least five games have clicks, **Top this week** ranks the last 7 days and **Viral** ranks all time. Until then both show the curated lists.
+
+---
+
 ## 📚 Game Catalog
 
 The portal reads `games.json`. To add a game, add one entry, then run:

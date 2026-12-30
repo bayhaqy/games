@@ -266,7 +266,7 @@ function drawGravityFlip(ctx, W, H, t) {
 
 
 function matches(g) {
-  if (state.playlist !== "all" && !g.playlists.includes(state.playlist)) return false;
+  if (state.playlist !== "all" && !inPlaylist(g, state.playlist)) return false;
   if (state.genre !== "all" && !g.genres.includes(state.genre)) return false;
   const hay = [g.title, g.developer.name, g.genres.join(" "), tr(g.description)].join(" ").toLowerCase();
   return hay.includes(state.q);
@@ -309,6 +309,22 @@ const SORTS = {
   title: (a, b) => a.title.localeCompare(b.title)
 };
 
+// Play counts come from our Worker; without it the curated playlists stay as they are.
+const CLICKS = "https://clicks.bayhaqy.my.id";
+const RANKED = { "top-week": "week", viral: "all" };
+const counts = (id) => {
+  const c = state.clicks && state.clicks[RANKED[id]];
+  return c && Object.keys(c).length >= 5 ? c : null; // too few games clicked = not a ranking yet
+};
+const inPlaylist = (g, id) => (counts(id) ? Boolean(counts(id)[g.slug]) : g.playlists.includes(id));
+
+function countPlay(e) {
+  const a = e.target.closest("a[data-play]");
+  if (!a) return;
+  try { navigator.sendBeacon(CLICKS + "/click", a.dataset.play); } catch (err) {}
+  if (window.gtag) window.gtag("event", "play_game", { game: a.dataset.play });
+}
+
 function card(g) {
   const c = el("article", "game-card");
   c.style.setProperty("--card-accent", g.accent);
@@ -344,6 +360,7 @@ function card(g) {
   if (g.progressKey) body.append(el("div", "card-progress", progressText(g)));
   const actions = el("div", "card-progress");
   const play = link(g.url, t("play") + (g.type === "external" ? " ↗" : " →"), "play-btn");
+  play.dataset.play = g.slug;
   const more = el("button", "filter-chip", t("details"));
   more.type = "button";
   actions.append(play, more);
@@ -381,7 +398,8 @@ function render() {
 }
 
 function renderGrid() {
-  const list = state.games.filter(matches).sort(SORTS[state.sort]);
+  const ranked = state.sort === "newest" ? counts(state.playlist) : null;
+  const list = state.games.filter(matches).sort(ranked ? (a, b) => (ranked[b.slug] || 0) - (ranked[a.slug] || 0) || a.title.localeCompare(b.title) : SORTS[state.sort]);
   $("gamesGrid").replaceChildren(...(list.length ? list.map(card) : [el("p", null, t("empty"))]));
 }
 
@@ -403,11 +421,20 @@ function openGame(slug, push = true) {
   const close = el("button", "btn", t("close"));
   close.type = "button";
   close.addEventListener("click", () => d.close());
-  actions.append(link(g.url, t("play"), "btn btn-primary"), close);
+  const go = link(g.url, t("play"), "btn btn-primary");
+  go.dataset.play = g.slug;
+  actions.append(go, close);
   d.replaceChildren(el("h3", null, g.emoji + " " + g.title), el("p", null, tr(g.description)), dl, actions);
   if (!d.open) d.showModal();
   if (push) history.replaceState(null, "", "?game=" + encodeURIComponent(g.slug));
 }
+
+document.addEventListener("click", countPlay);
+document.addEventListener("auxclick", (e) => { if (e.button === 1) countPlay(e); });
+fetch(CLICKS + "/top")
+  .then((r) => (r.ok ? r.json() : null))
+  .then((c) => { state.clicks = c; if (state.games.length) renderGrid(); })
+  .catch(() => {});
 
 $("dialog").addEventListener("close", () => history.replaceState(null, "", location.pathname));
 $("search").addEventListener("input", (e) => { state.q = e.target.value.trim().toLowerCase(); renderGrid(); });
