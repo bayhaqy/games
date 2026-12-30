@@ -59,6 +59,16 @@
     "ru": "Мультиплеер",
     "hi": "मल्टीप्लेयर"
    }
+  },
+  {
+   "id": "pc-console",
+   "name": {
+    "en": "PC & Console",
+    "id": "PC & Konsol",
+    "ja": "PC・コンソール",
+    "ru": "ПК и консоли",
+    "hi": "PC और कंसोल"
+   }
   }
  ],
  "games": [
@@ -1786,7 +1796,8 @@
     "hi": "ब्राउज़र में Need for Speed Underground 2 वाला फ़ैन प्रोजेक्ट। Electronic Arts से संबद्ध नहीं।"
    },
    "playlists": [
-    "multiplayer"
+    "multiplayer",
+    "pc-console"
    ],
    "developer": {
     "name": "Underground 2 Revived",
@@ -1815,7 +1826,8 @@
     "hi": "ब्राउज़र में पोर्ट किए गए गेम की स्वतंत्र डायरेक्टरी।"
    },
    "playlists": [
-    "portals"
+    "portals",
+    "pc-console"
    ],
    "developer": {
     "name": "Ported2Browser",
@@ -1923,6 +1935,606 @@
    "addedAt": "2026-12-30",
    "history": [],
    "image": "https://a.poki-cdn.com/cdn-cgi/image/quality=78,width=1200,height=630,f=png/opengraph/74/home/home-1200x630.png"
+  },
+  {
+   "slug": "uphill",
+   "title": "Uphill: Simulator Naik Gunung",
+   "type": "external",
+   "url": "https://uphill.id/",
+   "genres": [
+    "simulation",
+    "adventure",
+    "3d",
+    "multiplayer"
+   ],
+   "emoji": "⛰️",
+   "accent": "#15803D",
+   "description": {
+    "en": "Hike nine mountains, from Andong to Semeru and Fuji, alone or with friends.",
+    "id": "Naik sembilan gunung dari Andong sampai Semeru dan Fuji, bisa bareng teman.",
+    "ja": "アンドンからスメル、富士山まで9つの山に登ろう。友達とも一緒に。",
+    "ru": "Поднимитесь на девять гор, от Андонга до Семеру и Фудзи, в одиночку или с друзьями.",
+    "hi": "अंडोंग से सेमेरू और फ़ूजी तक नौ पहाड़ चढ़ें, अकेले या दोस्तों के साथ।"
+   },
+   "playlists": [
+    "indonesia",
+    "viral",
+    "multiplayer"
+   ],
+   "developer": {
+    "name": "uphill.id",
+    "url": "https://uphill.id/"
+   },
+   "source": "https://uphill.id/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://uphill.id/kartu.jpg?v=5"
+  },
+  {
+   "slug": "mdpl",
+   "title": "MDPL",
+   "type": "external",
+   "url": "https://studio.seklik.com/mdpl/",
+   "genres": [
+    "simulation",
+    "adventure",
+    "3d"
+   ],
+   "emoji": "🏔️",
+   "accent": "#1D4ED8",
+   "description": {
+    "en": "Climb ten Indonesian mountains in 3D, including Semeru, Rinjani and Kerinci.",
+    "id": "Daki sepuluh gunung Indonesia dalam 3D, termasuk Semeru, Rinjani, dan Kerinci.",
+    "ja": "スメルやリンジャニなど、インドネシアの10の山を3Dで登ろう。",
+    "ru": "Покорите десять гор Индонезии в 3D, включая Семеру и Ринджани.",
+    "hi": "सेमेरू और रिंजानी समेत इंडोनेशिया के दस पहाड़ 3D में चढ़ें।"
+   },
+   "playlists": [
+    "indonesia",
+    "viral"
+   ],
+   "developer": {
+    "name": "Seklik Studio",
+    "url": "https://studio.seklik.com/mdpl/"
+   },
+   "source": "https://studio.seklik.com/mdpl/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://studio.seklik.com/mdpl/assets/tautan.jpg"
+  },
+  {
+   "slug": "berkelana",
+   "title": "Berkelana",
+   "type": "external",
+   "url": "https://kelana.ridhuandaud.my/",
+   "genres": [
+    "adventure",
+    "open-world"
+   ],
+   "emoji": "🧭",
+   "accent": "#B45309",
+   "description": {
+    "en": "An exploration game from Malaysia that spread on Threads.",
+    "id": "Game jelajah buatan Malaysia yang ramai di Threads.",
+    "ja": "Threadsで話題のマレーシア製探索ゲーム。",
+    "ru": "Малайзийская игра-исследование, популярная в Threads.",
+    "hi": "Threads पर चर्चित मलेशियाई एक्सप्लोरेशन गेम।"
+   },
+   "playlists": [
+    "viral"
+   ],
+   "developer": {
+    "name": "Ridhuan Daud",
+    "url": "https://kelana.ridhuandaud.my/"
+   },
+   "source": "https://kelana.ridhuandaud.my/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://kelana.ridhuandaud.my/berkelana-share.jpg"
+  },
+  {
+   "slug": "rimba-jejak-malaysia",
+   "title": "RIMBA: Jejak Malaysia",
+   "type": "external",
+   "url": "https://rimbajejakmalaysia.pages.dev/",
+   "genres": [
+    "adventure",
+    "3d"
+   ],
+   "emoji": "🌴",
+   "accent": "#7C3AED",
+   "description": {
+    "en": "A Malaysian-made jungle adventure that spread on Threads.",
+    "id": "Petualangan rimba buatan Malaysia yang ramai di Threads.",
+    "ja": "Threadsで話題のマレーシア製ジャングル冒険。",
+    "ru": "Малайзийское приключение в джунглях, популярное в Threads.",
+    "hi": "Threads पर चर्चित मलेशियाई जंगल एडवेंचर।"
+   },
+   "playlists": [
+    "viral"
+   ],
+   "developer": {
+    "name": "RIMBA",
+    "url": "https://rimbajejakmalaysia.pages.dev/"
+   },
+   "source": "https://rimbajejakmalaysia.pages.dev/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://rimbajejakmalaysia.pages.dev/pratonton.jpg"
+  },
+  {
+   "slug": "wardrun",
+   "title": "WardRun",
+   "type": "external",
+   "url": "https://wardrun.app/",
+   "genres": [
+    "simulation",
+    "casual"
+   ],
+   "emoji": "🏥",
+   "accent": "#0E7490",
+   "description": {
+    "en": "A hospital ward game that spread on Threads.",
+    "id": "Game bangsal rumah sakit yang ramai di Threads.",
+    "ja": "Threadsで話題の病棟ゲーム。",
+    "ru": "Игра про больничную палату, популярная в Threads.",
+    "hi": "Threads पर चर्चित अस्पताल वार्ड गेम।"
+   },
+   "playlists": [
+    "viral"
+   ],
+   "developer": {
+    "name": "WardRun",
+    "url": "https://wardrun.app/"
+   },
+   "source": "https://wardrun.app/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://wardrun.app/og-image.png"
+  },
+  {
+   "slug": "admin-excel",
+   "title": "Admin Excel Simulator",
+   "type": "external",
+   "url": "https://adminexcel.pages.dev/",
+   "genres": [
+    "simulation",
+    "casual"
+   ],
+   "emoji": "📊",
+   "accent": "#C2410C",
+   "description": {
+    "en": "Play an office admin buried in spreadsheets.",
+    "id": "Jadi admin kantor yang dikejar kerjaan Excel.",
+    "ja": "表計算に追われる事務員になろう。",
+    "ru": "Побудьте офисным администратором, заваленным таблицами.",
+    "hi": "स्प्रेडशीट में डूबे ऑफ़िस एडमिन बनें।"
+   },
+   "playlists": [
+    "indonesia",
+    "viral"
+   ],
+   "developer": {
+    "name": "Admin Excel Simulator",
+    "url": "https://adminexcel.pages.dev/"
+   },
+   "source": "https://adminexcel.pages.dev/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://adminexcel.pages.dev/assets/og-image.png"
+  },
+  {
+   "slug": "mang-angkot",
+   "title": "Mang Angkot: Nusantara",
+   "type": "external",
+   "url": "https://mangangkot.com/",
+   "genres": [
+    "driving",
+    "simulation"
+   ],
+   "emoji": "🚐",
+   "accent": "#15803D",
+   "description": {
+    "en": "Drive an angkot around Indonesia and pick up passengers.",
+    "id": "Narik angkot keliling Nusantara dan angkut penumpang.",
+    "ja": "インドネシア各地で乗合バスを運転して客を乗せよう。",
+    "ru": "Водите маршрутку по Индонезии и подбирайте пассажиров.",
+    "hi": "इंडोनेशिया में अंगकोट चलाएँ और सवारियाँ बैठाएँ।"
+   },
+   "playlists": [
+    "indonesia",
+    "viral"
+   ],
+   "developer": {
+    "name": "Mang Angkot",
+    "url": "https://mangangkot.com/"
+   },
+   "source": "https://mangangkot.com/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://mangangkot.com/berkas/merek/bagikan.jpg"
+  },
+  {
+   "slug": "mancing-sosial",
+   "title": "Mancing Sosial",
+   "type": "external",
+   "url": "https://mancingsosial.my.id/",
+   "genres": [
+    "sports",
+    "casual",
+    "multiplayer",
+    "3d"
+   ],
+   "emoji": "🐟",
+   "accent": "#1D4ED8",
+   "description": {
+    "en": "Online fishing with friends, with voice chat.",
+    "id": "Mancing online bareng teman, bisa voice chat.",
+    "ja": "ボイスチャットで友達と楽しむオンライン釣り。",
+    "ru": "Онлайн-рыбалка с друзьями и голосовым чатом.",
+    "hi": "वॉइस चैट के साथ दोस्तों संग ऑनलाइन मछली पकड़ें।"
+   },
+   "playlists": [
+    "indonesia",
+    "multiplayer"
+   ],
+   "developer": {
+    "name": "Mancing Sosial",
+    "url": "https://mancingsosial.my.id/"
+   },
+   "source": "https://mancingsosial.my.id/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://mancingsosial.my.id/og-2.jpg"
+  },
+  {
+   "slug": "extreme-pantura",
+   "title": "Extreme Pantura",
+   "type": "external",
+   "url": "https://dalban9940.itch.io/extreme-pantura",
+   "genres": [
+    "driving",
+    "3d"
+   ],
+   "emoji": "🛻",
+   "accent": "#B45309",
+   "description": {
+    "en": "Drive trucks and 4x4s through Pantura-style mud. In development.",
+    "id": "Taklukkan lumpur ala Pantura dengan truk dan 4x4. Masih dikembangkan.",
+    "ja": "トラックや4WDで泥道を走破しよう。開発中。",
+    "ru": "Преодолевайте грязь на грузовиках и внедорожниках. В разработке.",
+    "hi": "ट्रक और 4x4 से कीचड़ भरे रास्ते पार करें। अभी विकास में।"
+   },
+   "playlists": [
+    "indonesia"
+   ],
+   "developer": {
+    "name": "dalban9940",
+    "url": "https://dalban9940.itch.io/extreme-pantura"
+   },
+   "source": "https://dalban9940.itch.io/extreme-pantura",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://img.itch.zone/aW1nLzM0ODY1NTcxLmpwZw==/original/iYB0QL.jpg"
+  },
+  {
+   "slug": "tarkam",
+   "title": "Tarkam: Antar Kampung",
+   "type": "external",
+   "url": "https://tarkam.awtian.com/",
+   "genres": [
+    "sports"
+   ],
+   "emoji": "⚽",
+   "accent": "#7C3AED",
+   "description": {
+    "en": "Village-versus-village football.",
+    "id": "Sepak bola antarkampung.",
+    "ja": "村対抗のサッカー。",
+    "ru": "Футбол деревня против деревни.",
+    "hi": "गाँव बनाम गाँव फ़ुटबॉल।"
+   },
+   "playlists": [
+    "indonesia"
+   ],
+   "developer": {
+    "name": "awtian",
+    "url": "https://tarkam.awtian.com/"
+   },
+   "source": "https://tarkam.awtian.com/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": []
+  },
+  {
+   "slug": "mudik-simulator",
+   "title": "Mudik Simulator",
+   "type": "external",
+   "url": "https://heysolodev.com/mudiksimulator/id/",
+   "genres": [
+    "driving",
+    "simulation"
+   ],
+   "emoji": "🚗",
+   "accent": "#0E7490",
+   "description": {
+    "en": "Experience the yearly homecoming trip.",
+    "id": "Rasakan perjalanan mudik Lebaran.",
+    "ja": "年に一度の帰省の旅を体験しよう。",
+    "ru": "Испытайте ежегодную поездку домой на праздник.",
+    "hi": "त्योहार पर घर लौटने का सफ़र अनुभव करें।"
+   },
+   "playlists": [
+    "indonesia"
+   ],
+   "developer": {
+    "name": "heysolodev",
+    "url": "https://heysolodev.com/mudiksimulator/id/"
+   },
+   "source": "https://heysolodev.com/mudiksimulator/id/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://heysolodev.com/mudiksimulator/assets/hero.jpg"
+  },
+  {
+   "slug": "cing-oyen",
+   "title": "Cing Oyen: Kampung Kemuning",
+   "type": "external",
+   "url": "https://cingoyen.web.app/",
+   "genres": [
+    "adventure",
+    "casual"
+   ],
+   "emoji": "🐈",
+   "accent": "#C2410C",
+   "description": {
+    "en": "Life of a cat in Kampung Kemuning.",
+    "id": "Kisah Cing Oyen di Kampung Kemuning.",
+    "ja": "クムニン村で暮らす猫の物語。",
+    "ru": "Жизнь кота в деревне Кемунинг.",
+    "hi": "कम्पुंग केमुनिंग में एक बिल्ली की ज़िंदगी।"
+   },
+   "playlists": [
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Cing Oyen",
+    "url": "https://cingoyen.web.app/"
+   },
+   "source": "https://cingoyen.web.app/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": []
+  },
+  {
+   "slug": "zhennai",
+   "title": "Zhennai: Bikin Boba",
+   "type": "external",
+   "url": "https://zhennai.pages.dev/",
+   "genres": [
+    "simulation",
+    "casual"
+   ],
+   "emoji": "🧋",
+   "accent": "#15803D",
+   "description": {
+    "en": "Run a boba stall and make the orders.",
+    "id": "Buka lapak boba dan racik pesanan.",
+    "ja": "タピオカ屋を開いて注文を作ろう。",
+    "ru": "Держите ларёк с боба-чаем и готовьте заказы.",
+    "hi": "बोबा स्टॉल चलाएँ और ऑर्डर बनाएँ।"
+   },
+   "playlists": [
+    "viral"
+   ],
+   "developer": {
+    "name": "Zhennai",
+    "url": "https://zhennai.pages.dev/"
+   },
+   "source": "https://zhennai.pages.dev/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://zhennai.pages.dev/og/og-main.jpg"
+  },
+  {
+   "slug": "eat-the-earth",
+   "title": "Eat the Earth",
+   "type": "external",
+   "url": "https://patch.gg/games/jakey/eat-the-earth",
+   "genres": [
+    "casual",
+    "3d",
+    "multiplayer"
+   ],
+   "emoji": "🍰",
+   "accent": "#1D4ED8",
+   "description": {
+    "en": "Aliens turned Earth into cake: eat it, solo or with three friends.",
+    "id": "Bumi jadi kue: habiskan sendiri atau bareng tiga teman.",
+    "ja": "宇宙人がケーキに変えた地球を、一人か友達3人と食べ尽くそう。",
+    "ru": "Пришельцы превратили Землю в торт: съешьте его один или с тремя друзьями.",
+    "hi": "एलियंस ने धरती को केक बना दिया: अकेले या तीन दोस्तों संग खा जाएँ।"
+   },
+   "playlists": [
+    "viral",
+    "multiplayer"
+   ],
+   "developer": {
+    "name": "Jakey",
+    "url": "https://patch.gg/games/jakey/eat-the-earth"
+   },
+   "source": "https://patch.gg/games/jakey/eat-the-earth",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://patch.gg/api/cards/game/jakey/eat-the-earth?v=2fdf1a46ebc2e285"
+  },
+  {
+   "slug": "t-day",
+   "title": "T-DAY",
+   "type": "external",
+   "url": "https://play.blueprintbin.com/t-day",
+   "genres": [
+    "action",
+    "3d",
+    "multiplayer"
+   ],
+   "emoji": "🐢",
+   "accent": "#B45309",
+   "description": {
+    "en": "A baby sea turtle dashes across a chaotic beach to the sea.",
+    "id": "Tukik berjuang menyeberangi pantai yang kacau menuju laut.",
+    "ja": "子ガメが混乱の浜辺を駆け抜けて海を目指す。",
+    "ru": "Черепашонок прорывается через хаос на пляже к морю.",
+    "hi": "कछुए का बच्चा अफ़रा-तफ़री भरे तट से समंदर तक दौड़ता है।"
+   },
+   "playlists": [
+    "viral",
+    "multiplayer"
+   ],
+   "developer": {
+    "name": "MBC",
+    "url": "https://play.blueprintbin.com/t-day"
+   },
+   "source": "https://play.blueprintbin.com/t-day",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://play.blueprintbin.com/t-day/files/landing-1eb46f31776a274f.webp"
+  },
+  {
+   "slug": "krillion",
+   "title": "Krillion",
+   "type": "external",
+   "url": "https://krillion.io/",
+   "genres": [
+    "puzzle",
+    "trivia"
+   ],
+   "emoji": "🦐",
+   "accent": "#7C3AED",
+   "description": {
+    "en": "Trivia where the rarest correct answer scores highest.",
+    "id": "Kuis: jawaban benar paling langka dapat skor tertinggi.",
+    "ja": "珍しい正解ほど高得点になるクイズ。",
+    "ru": "Викторина: чем реже верный ответ, тем больше очков.",
+    "hi": "क्विज़: सही जवाब जितना दुर्लभ, उतने ज़्यादा अंक।"
+   },
+   "playlists": [
+    "viral"
+   ],
+   "developer": {
+    "name": "Krillion",
+    "url": "https://krillion.io/"
+   },
+   "source": "https://krillion.io/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://krillion.io/og.png"
+  },
+  {
+   "slug": "downwild",
+   "title": "Downwild",
+   "type": "external",
+   "url": "https://downwild.pages.dev/",
+   "genres": [
+    "racing"
+   ],
+   "emoji": "🚵",
+   "accent": "#0E7490",
+   "description": {
+    "en": "A downhill racing game popular on Threads.",
+    "id": "Game balap turunan yang ramai di Threads.",
+    "ja": "Threadsで人気のダウンヒルレース。",
+    "ru": "Гонка по спуску, популярная в Threads.",
+    "hi": "Threads पर लोकप्रिय डाउनहिल रेस।"
+   },
+   "playlists": [
+    "indonesia",
+    "viral"
+   ],
+   "developer": {
+    "name": "iqbalsuryapr",
+    "url": "https://downwild.pages.dev/"
+   },
+   "source": "https://downwild.pages.dev/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://downwild.pages.dev/assets/ui/share.jpg"
+  },
+  {
+   "slug": "rem-blong",
+   "title": "Rem Blong",
+   "type": "external",
+   "url": "https://rem-blong.pages.dev/",
+   "genres": [
+    "driving"
+   ],
+   "emoji": "🚛",
+   "accent": "#C2410C",
+   "description": {
+    "en": "A runaway-brakes driving game popular on Threads.",
+    "id": "Game nyetir rem blong yang ramai di Threads.",
+    "ja": "Threadsで人気の、ブレーキが効かない運転ゲーム。",
+    "ru": "Игра про машину без тормозов, популярная в Threads.",
+    "hi": "Threads पर लोकप्रिय ब्रेक-फ़ेल ड्राइविंग गेम।"
+   },
+   "playlists": [
+    "indonesia",
+    "viral"
+   ],
+   "developer": {
+    "name": "abay.edukasi",
+    "url": "https://rem-blong.pages.dev/"
+   },
+   "source": "https://rem-blong.pages.dev/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": []
+  },
+  {
+   "slug": "kamus-game",
+   "title": "Kamus Game",
+   "type": "external",
+   "url": "https://kamusgame.id/",
+   "genres": [
+    "portal"
+   ],
+   "emoji": "📚",
+   "accent": "#15803D",
+   "description": {
+    "en": "A curated list of browser games from Indonesia, Malaysia and beyond.",
+    "id": "Kurasi game browser dari Indonesia, Malaysia, dan negara lain.",
+    "ja": "インドネシアやマレーシアなどのブラウザゲーム集。",
+    "ru": "Подборка браузерных игр из Индонезии, Малайзии и других стран.",
+    "hi": "इंडोनेशिया, मलेशिया और अन्य देशों के ब्राउज़र गेम का संग्रह।"
+   },
+   "playlists": [
+    "portals",
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Kamus Game",
+    "url": "https://kamusgame.id/"
+   },
+   "source": "https://kamusgame.id/",
+   "releasedAt": null,
+   "addedAt": "2026-12-30",
+   "history": [],
+   "image": "https://kamusgame.id/ikon/share.jpg?v=b27d2e49"
   }
  ]
 }

@@ -1,0 +1,80 @@
+# Bayhaqy Arcade
+
+> Free browser games, no install needed: original mini games plus community picks and game portals, credited to their creators. By Achmad Bayhaqy.
+
+## Games
+
+- [Angry Birds](https://bayhaqy.my.id/games/angry-birds/): Drag the slingshot, launch birds, pop all the pigs. 5 levels with wood and stone obstacles. By Achmad Bayhaqy.
+- [Tetris](https://bayhaqy.my.id/games/tetris/): The timeless classic. 10 levels with varied objectives — clear lines, score points, survive, or chase Tetrises. By Achmad Bayhaqy.
+- [Flappy Bird](https://bayhaqy.my.id/games/flappy-bird/): Tap to flap through pipes. 10 levels with moving gaps, oscillating pipes, and a chaos finale. By Achmad Bayhaqy.
+- [2048](https://bayhaqy.my.id/games/2048/): Slide and merge tiles to climb from 128 all the way to 65536. 10 goal-tile levels with move-count star ratings. By Achmad Bayhaqy.
+- [Stack Tower](https://bayhaqy.my.id/games/stack-tower/): Drop sliding blocks perfectly to build the tallest tower. Perfect drops preserve width. 10 height-target levels. By Achmad Bayhaqy.
+- [Color Switch](https://bayhaqy.my.id/games/color-switch/): Bounce the ball up through colored obstacles. Switch colors to match. 10 levels with rotating + moving obstacles. By Achmad Bayhaqy.
+- [Gravity Flip](https://bayhaqy.my.id/games/gravity-flip/): A novel runner where one tap flips gravity. Survive 30s to 180s across 10 levels of escalating chaos. By Achmad Bayhaqy.
+- [NYELIP! 2 · TB Simatupang, Jakarta](https://insyntive.com/nyelip/): Free 3D motorbike game: squeeze through rush-hour traffic in Jakarta. By Dhany Indraswara (INSYNTIVE).
+- [NYELIP! 2 · Kopo, Bandung](https://insyntive.com/nyelip/kopo/): Free 3D motorbike game: squeeze through rush-hour traffic in Bandung. By Dhany Indraswara (INSYNTIVE).
+- [NYELIP! 2 · Surabaya](https://insyntive.com/nyelip/surabaya/): Free 3D motorbike game: squeeze through rush-hour traffic in Surabaya. By Dhany Indraswara (INSYNTIVE).
+- [NYELIP! 2 · Medan – Binjai](https://insyntive.com/nyelip/medan/): Free 3D motorbike game: squeeze through rush-hour traffic in Medan. By Dhany Indraswara (INSYNTIVE).
+- [眉毛サロンシミュレーター](https://oichikonnyaku.com/mayuge/): Catch a stray hair with the tweezers, then pull it free. By 大市こんにゃく.
+- [STRADA — Passo Sera](https://strada-passo-sera.lexn8.chatgpt.site): Drive 24 km from an Alpine lake to the Italian coast. By LexnLin.
+- [Meridian](https://meridian-drive.basicdough1.chatgpt.site): Take a blue coupe through Kitano and into the Kasumi Valley. By MORAX.
+- [Bhaukal City](https://siddhanthkapoor.github.io/kanpur-game/): Ride, drive and outrun the police across an open-world Kanpur, from Kanpur Central to the Ganga Barrage. By Siddhanth Kapoor.
+- [Bicycle Kicks](https://bicycle-kicks-e179jl.uat.rive.to/): Anime-styled 4v4 park soccer with local 2P, online play, and procedural audio. By Guido Rosso.
+- [The Day You Were Born](https://www.spawn.co/@robot/the-day-you-were-born): One cell, two hundred million rivals, one egg — race to be born. By Unknown.
+- [まつげサロンシミュレーター](https://oichikonnyaku.com/matsuge/): Fit extensions one lash at a time, or give your client a lash lift. By 大市こんにゃく.
+- [Slice That Fish!](https://humpy2887.itch.io/slice-that-fish): Two fish stand up on the cutting board and start dancing — and the knife is never far away. By Unknown.
+- [Blind Crest](https://blind-crest.zavrenn.workers.dev/): Photorealistic first-person motorcycle road racing against rival No. 27 By Mohamed.
+- [メイクシミュレーター](https://oichikonnyaku.com/facemake/): Give a 3D guest a full-face makeover, from foundation to lashes, and compare it with the bare face. By 大市こんにゃく.
+- [EAR CLEANER](https://earcleaner.jp/): Peer into an ear canal through an endoscope and slowly peel, hook and pull out stubborn plugs of earwax. By kitakitastar.
+- [−34°](https://imperatoranton.github.io/severny-les/minus-34.html): First-person night winter rally through a snow-covered pine forest from inside a classic 90s cockpit. By imperatoranton.
+- [Mosquito](https://spawn.co/@robot/mosquito): One summer night as a mosquito: slip inside, drink your fill, and escape before the hand falls By Unknown.
+- [Tashkent Drive](https://tashkentdrive.com/en): Drive, work a taxi shift, race and walk through a 3D Tashkent with traffic police, fines, a driving test and a story. By Unknown.
+- [Gali Gali](https://gali-gali-market.vercel.app/): Ride a scooter through a crowded market and pick up courier jobs along the way. By Dennison Bertram.
+- [Human Customers Only](https://asobi-lounge.com/humans-only): Spot non-human customers during a 3D late-night convenience store shift using five escalating rules. By ZANGE.
+- [歯の歯石をとるゲーム](https://sakura-dental-studio.pages.dev/): Crack hardened tartar, scrub coffee stains, and polish 3D teeth across 12 zones using five dental tools. By ドクターK@歯石取るゲーム.
+- [Make a Bánh Mì](https://makeabanhmi.org/vi): Craft a custom Vietnamese bánh mì, draw a chili-sauce heart, and hide a secret note inside a playable gift link. By Bánh Mì Post.
+- [AEGIS](https://aegis.mnimiy.com): Lift off in a powered suit and thread the city skyline with boosts, loops and barrel rolls. By Mnilax.
+- [Muterin Jakarta](https://siapkerjadong.com/muterinjakarta): Drive all of Jakarta in your browser — bajaj, ojol, angkot and 42 vehicles, with other players on the road. By Unknown.
+- [Treeline Downhill](https://lch-games.itch.io/treeline-downhill): Helmet-cam mountain biking flat out through the pines on real French peaks. By Unknown.
+- [Aussie Outback 4x4](https://rust4x4.com/): Off-roading in the Australian bush on the author's own Rust + WebGPU engine: mud, creek crossings, rock crawling, diff locks, tyre pressure and dynamic weather By SamGCoder.
+- [BODY-CAM](https://tesana.com/game/body-cam): A realistic body-camera police shooter: serve a warrant at 1147 Elm St. and clear a run-down house room by room with your squad. The most-played game on Tesana this week. By Juicer.
+- [Blackridge Rock Crawler](https://rock-crawler-devils-ridge-4wd.hoohuungyii.chatgpt.site/): Crawl across six rugged off-road trails in Blackridge National Park with 4H/4L/Crawl gearing, diff locks, tire pressure, and winching. By hoohuungyii.
+- [No Flat Ground](https://split82.itch.io/no-flat-ground): First-person 3D urban downhill mountain bike race down the stone steps and narrow alleys of Genoa By Jan “Split” Ilavsky.
+- [Puerto Vertical](https://extreme.pplx.app): Drop into Valparaíso's hills on a downhill bike — 1.82 km, 230 m of vertical and nine jumps through a real Chilean port city. By Unknown.
+- [Low Sun Longboard](https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA): Tuck past 70 mph and carve gloved Coleman slides down a sunlit coastal canyon to beat Nico to the sea. By Brandon Galang.
+- [Last Light](https://play-last-light.kumodeckreview.chatgpt.site/): Fight through waves of zombies down a sunlit Manhattan avenue in a WebGPU third-person survival shooter. By kumodeckreview.
+- [Tokyo Subway Simulator](https://tokyo-subway-sim-13r.virtualreality602693.chatgpt.site/): Ride or drive 3D subway trains across 13 fictionalized Tokyo metro lines with live-tracked services, full cab controls, and five camera views. By Nameiseuforico.
+- [Skyline Run](https://skyline-run.basicdough1.chatgpt.site): Start a Mustang in the parking lot and merge onto the Akari Expressway. By MORAX.
+- [Formula Racer](https://formula.mindblown.ai/): Brake for the red-and-white kerbs, then open the throttle under the lights of Las Vegas. By Mindblown.
+- [Horizon Drive](https://vuyp.github.io/horizon-drive/): Take a red sports coupe through pine forests, rain and nightfall on an endless alpine highway. By leo 🐾.
+- [Sorpasso](https://sorpasso.club/): Drive from city to city or follow an unfamiliar road in Free Explore. By Arya Manjaramkar.
+- [Last Light (Sea Kayak)](https://ashutoshai.com/showcase/d/build-3d-game-with-perplexity-computer-astra-6-3): 3D sea kayak race with three stages, wildlife rescues and an endless run. By Ashutosh Shrivastava.
+- [Javaden](https://javaden.web.id/): 3D train simulator of Java: walk the platforms and drive commuter or long-distance trains. By Nekodan Haruno.
+- [Jalur Touring](https://jalurtouring.santodesign.id/): Motorbike touring across Indonesia, starting from Ciwidey tea fields to Cidaun beach. By santodesign.id.
+- [IKN Nusantara in 3D](https://ikn.kelanaplay.com/): Explore Indonesia's planned capital in 3D at true scale: walk, run and drive. By KelanaPlay.
+- [Kejar Setoran](https://insyntive.com/kejarsetoran/): 3D bus race on Indonesian highways: fight for passengers, with telolet horns. By INSYNTIVE.
+- [FISH GUYS 釣魚佬](https://fish-guys.pages.dev/): Fish alone by the lake or head out to sea with friends, on phone or desktop. By FISH GUYS.
+- [Underground 2 Revived](https://nfsu2.xyz/): Fan project that runs Need for Speed: Underground 2 in the browser. Not affiliated with Electronic Arts. By Underground 2 Revived.
+- [Ported2Browser](https://ported2browser.com/): Independent directory of games ported to run in a web browser. By Ported2Browser.
+- [Ayo Main!](https://ayomain.games/): Play together on the big screen, using your phone as the controller. By Ayo Main.
+- [PadConsole](https://padconsole.com/): Party games on one screen for 1–16 players; every phone is a controller. By PadConsole.
+- [Poki](https://poki.com/): Large portal of free online games, playable instantly without downloads. By Poki.
+- [Uphill: Simulator Naik Gunung](https://uphill.id/): Hike nine mountains, from Andong to Semeru and Fuji, alone or with friends. By uphill.id.
+- [MDPL](https://studio.seklik.com/mdpl/): Climb ten Indonesian mountains in 3D, including Semeru, Rinjani and Kerinci. By Seklik Studio.
+- [Berkelana](https://kelana.ridhuandaud.my/): An exploration game from Malaysia that spread on Threads. By Ridhuan Daud.
+- [RIMBA: Jejak Malaysia](https://rimbajejakmalaysia.pages.dev/): A Malaysian-made jungle adventure that spread on Threads. By RIMBA.
+- [WardRun](https://wardrun.app/): A hospital ward game that spread on Threads. By WardRun.
+- [Admin Excel Simulator](https://adminexcel.pages.dev/): Play an office admin buried in spreadsheets. By Admin Excel Simulator.
+- [Mang Angkot: Nusantara](https://mangangkot.com/): Drive an angkot around Indonesia and pick up passengers. By Mang Angkot.
+- [Mancing Sosial](https://mancingsosial.my.id/): Online fishing with friends, with voice chat. By Mancing Sosial.
+- [Extreme Pantura](https://dalban9940.itch.io/extreme-pantura): Drive trucks and 4x4s through Pantura-style mud. In development. By dalban9940.
+- [Tarkam: Antar Kampung](https://tarkam.awtian.com/): Village-versus-village football. By awtian.
+- [Mudik Simulator](https://heysolodev.com/mudiksimulator/id/): Experience the yearly homecoming trip. By heysolodev.
+- [Cing Oyen: Kampung Kemuning](https://cingoyen.web.app/): Life of a cat in Kampung Kemuning. By Cing Oyen.
+- [Zhennai: Bikin Boba](https://zhennai.pages.dev/): Run a boba stall and make the orders. By Zhennai.
+- [Eat the Earth](https://patch.gg/games/jakey/eat-the-earth): Aliens turned Earth into cake: eat it, solo or with three friends. By Jakey.
+- [T-DAY](https://play.blueprintbin.com/t-day): A baby sea turtle dashes across a chaotic beach to the sea. By MBC.
+- [Krillion](https://krillion.io/): Trivia where the rarest correct answer scores highest. By Krillion.
+- [Downwild](https://downwild.pages.dev/): A downhill racing game popular on Threads. By iqbalsuryapr.
+- [Rem Blong](https://rem-blong.pages.dev/): A runaway-brakes driving game popular on Threads. By abay.edukasi.
+- [Kamus Game](https://kamusgame.id/): A curated list of browser games from Indonesia, Malaysia and beyond. By Kamus Game.
