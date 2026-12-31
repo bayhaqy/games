@@ -7,10 +7,12 @@ A browser game portal: original mini-games built with vanilla HTML5 Canvas, plus
 ## ✨ Portal Features
 
 - 🗂️ Playlists: NYELIP!, Viral, Top this week, Indonesia, Game portals, Multiplayer, PC & Console
-- 🔎 Search by title, developer or genre, plus a genre filter and sorting (newest or name)
+- 🔎 Search by title, developer or genre, plus a genre filter and sorting (newest, popular or name)
+- 🏆 Swipeable hero with the 10 most played games and the newest one; public play-click count on every game
+- ❤️ Support via PayPal, Buy Me a Coffee or QRIS
 - 🖼️ 16:9 preview cards; video previews (▶) play on hover or focus
 - ℹ️ Details popup with developer, source, license and dates (shareable as `?game=<slug>`)
-- 🌏 English (default), Indonesian, Japanese, Russian and Hindi (the last three are machine translations)
+- 🌏 13 languages: English (default), Indonesian, Vietnamese, Thai, Korean, Japanese, Chinese, Hindi, Arabic (right-to-left), Spanish, Portuguese, French and Russian (translations are machine-made)
 - 🌗 Light / dark theme
 - 📲 Installable as an app (PWA) from the Install button
 - 📨 Game submissions through a GitHub issue form, reviewed before publishing
