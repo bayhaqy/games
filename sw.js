@@ -1,5 +1,5 @@
 // Network first, cache as offline fallback. Same-origin files under /games/ only.
-const CACHE = "arcade-v5";
+const CACHE = "arcade-v6";
 const CORE = ["/games/", "/games/games.json", "/games/assets/theme.css", "/games/assets/app-shell.js",
   "/games/assets/i18n.js", "/games/assets/catalog.js", "/games/assets/pwa.js"];
 self.addEventListener("install", (e) => {

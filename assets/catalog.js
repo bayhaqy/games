@@ -305,6 +305,7 @@ function addVideo(c, prev, src) {
 // Release date, else first history entry, else the date it joined the catalog.
 const dateOf = (g) => g.releasedAt || (g.history && g.history[0] && g.history[0].date) || g.addedAt || "";
 const SORTS = {
+  popular: (a, b) => (((state.clicks || {}).all || {})[b.slug] || 0) - (((state.clicks || {}).all || {})[a.slug] || 0) || a.title.localeCompare(b.title),
   newest: (a, b) => dateOf(b).localeCompare(dateOf(a)) || a.title.localeCompare(b.title),
   title: (a, b) => a.title.localeCompare(b.title)
 };
@@ -332,19 +333,25 @@ const playsText = (g) => {
 };
 const genreName = (x) => (x === "3d" ? "3D" : ((window.ARCADE_GENRES || {})[lang] || {})[x] || x);
 
-// Hero: the most clicked game and the latest addition (portals are sites, not games).
+// Hero slider: the ten most clicked games, then the latest addition (portals are sites, not games).
 function renderFeatured() {
   const games = state.games.filter((g) => !g.genres.includes("portal"));
   const all = (state.clicks && state.clicks.all) || {};
-  const top = games.filter((g) => all[g.slug]).sort((a, b) => all[b.slug] - all[a.slug])[0];
+  const top = games.filter((g) => all[g.slug]).sort((a, b) => all[b.slug] - all[a.slug]).slice(0, 10);
   const newest = games.slice().reverse().sort((a, b) => dateOf(b).localeCompare(dateOf(a)))[0];
-  $("featured").replaceChildren(...[["most_played", top], ["newest_game", newest]].filter((x) => x[1]).map(([key, g]) => {
+  const slides = top.map((g, i) => ["#" + (i + 1) + " · " + t("most_played"), g]);
+  if (newest && !top.includes(newest)) slides.push([t("newest_game"), newest]);
+
+  const track = el("div", "featured-track");
+  track.tabIndex = 0;
+  track.append(...slides.map(([label, g], i) => {
     const box = el("article", "featured-card");
     const pic = el("div", "featured-pic");
     pic.style.background = "linear-gradient(135deg, " + g.accent + " 0%, #0F172A 100%)";
     const emoji = () => pic.replaceChildren(el("span", null, g.emoji));
     if (safeImage(g.image)) {
-      const img = media("img", "", g.image); img.loading = "eager";
+      const img = media("img", "", g.image);
+      img.loading = i < 2 ? "eager" : "lazy";
       img.alt = g.title;
       img.addEventListener("error", emoji);
       pic.append(img);
@@ -357,12 +364,41 @@ function renderFeatured() {
     const actions = el("div", "featured-actions");
     actions.append(play, more);
     const body = el("div", "featured-body");
-    body.append(el("p", "featured-label", t(key)), el("h2", null, g.title),
-                el("p", "by", t("by").replace("{name}", g.developer.name)),
-                el("p", "plays", playsText(g)), actions);
+    body.append(el("p", "featured-label", label), el("h2", null, g.title),
+                el("p", "featured-desc", g.description[lang] || g.description.en),
+                el("p", "featured-meta", [t("by").replace("{name}", g.developer.name), playsText(g)].filter(Boolean).join(" · ")),
+                actions);
     box.append(pic, body);
     return box;
   }));
+
+  const offset = (s) => s.getBoundingClientRect().left - track.getBoundingClientRect().left;
+  const current = () => [...track.children].reduce((best, s, i) => (Math.abs(offset(s)) < Math.abs(offset(track.children[best])) ? i : best), 0);
+  const go = (i) => track.scrollBy({ left: offset(track.children[(i + slides.length) % slides.length]), behavior: "smooth" });
+
+  const dots = el("div", "featured-dots");
+  dots.append(...slides.map(([label, g], i) => {
+    const d = el("button", i ? "" : "on");
+    d.type = "button";
+    d.setAttribute("aria-label", g.title);
+    d.addEventListener("click", () => go(i));
+    return d;
+  }));
+  track.addEventListener("scroll", () => {
+    const now = current();
+    [...dots.children].forEach((d, i) => d.classList.toggle("on", i === now));
+  }, { passive: true });
+
+  const arrows = [["prev", "‹", -1], ["next", "›", 1]].map(([key, glyph, step]) => {
+    const b = el("button", "featured-arrow " + key, glyph);
+    b.type = "button";
+    b.setAttribute("aria-label", t(key));
+    b.addEventListener("click", () => go(current() + step));
+    return b;
+  });
+  const stage = el("div", "featured-stage");
+  stage.append(track, ...arrows);
+  $("featured").replaceChildren(...(slides.length > 1 ? [stage, dots] : [track]));
 }
 
 function card(g) {
@@ -426,7 +462,7 @@ function render() {
   $("genre").replaceChildren(new Option(t("all_genres"), "all"), ...genres.map((x) => new Option(genreName(x), x)));
   $("genre").value = state.genre;
   $("genre").setAttribute("aria-label", t("genres"));
-  $("sort").replaceChildren(new Option(t("sort_newest"), "newest"), new Option(t("sort_title"), "title"));
+  $("sort").replaceChildren(new Option(t("sort_newest"), "newest"), new Option(t("sort_popular"), "popular"), new Option(t("sort_title"), "title"));
   $("sort").value = state.sort;
   $("sort").setAttribute("aria-label", t("sort"));
 

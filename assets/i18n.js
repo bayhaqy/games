@@ -40,7 +40,10 @@ window.ARCADE_I18N = {
   "plays_label": "Play clicks",
   "most_played": "Most played",
   "newest_game": "Newest game",
-  "qris_hint": "Scan with any payment app that supports QRIS."
+  "qris_hint": "Scan with any payment app that supports QRIS.",
+  "prev": "Previous",
+  "next": "Next",
+  "sort_popular": "Popular"
  },
  "id": {
   "eyebrow": "Game browser · Tanpa instal",
@@ -83,7 +86,10 @@ window.ARCADE_I18N = {
   "plays_label": "Klik Main",
   "most_played": "Paling banyak dimainkan",
   "newest_game": "Game terbaru",
-  "qris_hint": "Scan pakai aplikasi pembayaran yang mendukung QRIS."
+  "qris_hint": "Scan pakai aplikasi pembayaran yang mendukung QRIS.",
+  "prev": "Sebelumnya",
+  "next": "Berikutnya",
+  "sort_popular": "Populer"
  },
  "ja": {
   "eyebrow": "ブラウザゲーム · インストール不要",
@@ -126,7 +132,10 @@ window.ARCADE_I18N = {
   "plays_label": "再生クリック数",
   "most_played": "最多プレイ",
   "newest_game": "最新ゲーム",
-  "qris_hint": "QRIS に対応しているどの決済アプリでもスキャンできます。"
+  "qris_hint": "QRIS に対応しているどの決済アプリでもスキャンできます。",
+  "prev": "前へ",
+  "next": "次へ",
+  "sort_popular": "人気順"
  },
  "ru": {
   "eyebrow": "Браузерные игры · Без установки",
@@ -169,7 +178,10 @@ window.ARCADE_I18N = {
   "plays_label": "Нажатия «Играть»",
   "most_played": "Самые популярные",
   "newest_game": "Новейшая игра",
-  "qris_hint": "Сканируйте любым платёжным приложением, которое поддерживает QRIS."
+  "qris_hint": "Сканируйте любым платёжным приложением, которое поддерживает QRIS.",
+  "prev": "Назад",
+  "next": "Далее",
+  "sort_popular": "Популярные"
  },
  "hi": {
   "eyebrow": "ब्राउज़र गेम · बिना इंस्टॉल",
@@ -212,7 +224,10 @@ window.ARCADE_I18N = {
   "plays_label": "प्ले क्लिक",
   "most_played": "सबसे ज़्यादा खेले गए",
   "newest_game": "नया गेम",
-  "qris_hint": "QRIS समर्थित किसी भी भुगतान ऐप से स्कैन करें।"
+  "qris_hint": "QRIS समर्थित किसी भी भुगतान ऐप से स्कैन करें।",
+  "prev": "पिछला",
+  "next": "अगला",
+  "sort_popular": "लोकप्रिय"
  },
  "ar": {
   "eyebrow": "ألعاب متصفح · بدون تثبيت",
@@ -255,7 +270,10 @@ window.ARCADE_I18N = {
   "plays_label": "نقرات التشغيل",
   "most_played": "الأكثر لعبًا",
   "newest_game": "أحدث لعبة",
-  "qris_hint": "امسح الرمز بأي تطبيق دفع يدعم QRIS."
+  "qris_hint": "امسح الرمز بأي تطبيق دفع يدعم QRIS.",
+  "prev": "السابق",
+  "next": "التالي",
+  "sort_popular": "الأكثر شعبية"
  },
  "es": {
   "eyebrow": "Juegos en el navegador · Sin instalación",
@@ -298,7 +316,10 @@ window.ARCADE_I18N = {
   "plays_label": "Clics de juego",
   "most_played": "Más jugado",
   "newest_game": "Juego más reciente",
-  "qris_hint": "Escanea con cualquier app de pago que admita QRIS."
+  "qris_hint": "Escanea con cualquier app de pago que admita QRIS.",
+  "prev": "Anterior",
+  "next": "Siguiente",
+  "sort_popular": "Populares"
  },
  "fr": {
   "eyebrow": "Jeux en navigateur · Sans installation",
@@ -341,7 +362,10 @@ window.ARCADE_I18N = {
   "plays_label": "Clics sur Jouer",
   "most_played": "Les plus joués",
   "newest_game": "Dernier jeu",
-  "qris_hint": "Scannez avec n'importe quelle application de paiement compatible QRIS."
+  "qris_hint": "Scannez avec n'importe quelle application de paiement compatible QRIS.",
+  "prev": "Précédent",
+  "next": "Suivant",
+  "sort_popular": "Populaires"
  },
  "ko": {
   "eyebrow": "브라우저 게임 · 설치 불필요",
@@ -384,7 +408,10 @@ window.ARCADE_I18N = {
   "plays_label": "플레이 클릭",
   "most_played": "가장 많이 플레이한 게임",
   "newest_game": "최신 게임",
-  "qris_hint": "QRIS를 지원하는 결제 앱으로 스캔하세요."
+  "qris_hint": "QRIS를 지원하는 결제 앱으로 스캔하세요.",
+  "prev": "이전",
+  "next": "다음",
+  "sort_popular": "인기순"
  },
  "pt": {
   "eyebrow": "Jogos no navegador · Sem instalação",
@@ -427,7 +454,10 @@ window.ARCADE_I18N = {
   "plays_label": "Cliques para jogar",
   "most_played": "Mais jogado",
   "newest_game": "Jogo mais recente",
-  "qris_hint": "Escaneie com qualquer app de pagamento que aceite QRIS."
+  "qris_hint": "Escaneie com qualquer app de pagamento que aceite QRIS.",
+  "prev": "Anterior",
+  "next": "Próximo",
+  "sort_popular": "Populares"
  },
  "th": {
   "eyebrow": "เกมเบราว์เซอร์ · ไม่ต้องติดตั้ง",
@@ -470,7 +500,10 @@ window.ARCADE_I18N = {
   "plays_label": "จำนวนคลิกเล่น",
   "most_played": "เล่นมากที่สุด",
   "newest_game": "เกมล่าสุด",
-  "qris_hint": "สแกนด้วยแอปชำระเงินใดก็ได้ที่รองรับ QRIS"
+  "qris_hint": "สแกนด้วยแอปชำระเงินใดก็ได้ที่รองรับ QRIS",
+  "prev": "ก่อนหน้า",
+  "next": "ถัดไป",
+  "sort_popular": "ยอดนิยม"
  },
  "vi": {
   "eyebrow": "Game trình duyệt · Không cần cài đặt",
@@ -513,7 +546,10 @@ window.ARCADE_I18N = {
   "plays_label": "Lượt nhấp chơi",
   "most_played": "Chơi nhiều nhất",
   "newest_game": "Game mới nhất",
-  "qris_hint": "Quét bằng bất kỳ ứng dụng thanh toán nào hỗ trợ QRIS."
+  "qris_hint": "Quét bằng bất kỳ ứng dụng thanh toán nào hỗ trợ QRIS.",
+  "prev": "Trước",
+  "next": "Sau",
+  "sort_popular": "Phổ biến"
  },
  "zh": {
   "eyebrow": "浏览器游戏 · 无需安装",
@@ -556,7 +592,10 @@ window.ARCADE_I18N = {
   "plays_label": "游玩点击",
   "most_played": "最多游玩",
   "newest_game": "最新游戏",
-  "qris_hint": "请使用支持 QRIS 的任意支付应用扫码。"
+  "qris_hint": "请使用支持 QRIS 的任意支付应用扫码。",
+  "prev": "上一个",
+  "next": "下一个",
+  "sort_popular": "最热门"
  }
 };
 window.ARCADE_GENRES = {"ar": {"action": "أكشن", "adventure": "مغامرة", "arcade": "آركيد", "casual": "كاجوال", "cosy": "هادئة ودافئة", "driving": "قيادة", "flight": "طيران", "football": "كرة القدم", "fps": "تصويب (FPS)", "horror": "رعب", "hypercasual": "هايبركاجوال", "mobile-friendly": "مناسبة للجوال", "multiplayer": "متعدد اللاعبين", "music": "موسيقى", "open-world": "عالم مفتوح", "party": "ألعاب حفلات", "portal": "بوابة ألعاب", "puzzle": "ألغاز", "racing": "سباق", "reflex": "سرعة رد الفعل", "sandbox": "صندوق رمل", "shooter": "تصويب", "simulation": "محاكاة", "sports": "رياضة", "story": "قصصية", "trivia": "أسئلة معلومات"}, "es": {"action": "Acción", "adventure": "Aventura", "arcade": "Arcade", "casual": "Casual", "cosy": "Acogedor", "driving": "Conducción", "flight": "Vuelo", "football": "Fútbol", "fps": "FPS", "horror": "Terror", "hypercasual": "Hipercasual", "mobile-friendly": "Apto para móvil", "multiplayer": "Multijugador", "music": "Música", "open-world": "Mundo abierto", "party": "Fiesta", "portal": "Portal", "puzzle": "Puzles", "racing": "Carreras", "reflex": "Reflejos", "sandbox": "Sandbox", "shooter": "Disparos", "simulation": "Simulación", "sports": "Deportes", "story": "Historia", "trivia": "Preguntas"}, "fr": {"action": "Action", "adventure": "Aventure", "arcade": "Arcade", "casual": "Casual", "cosy": "Cosy", "driving": "Conduite", "flight": "Vol", "football": "Football", "fps": "FPS", "horror": "Horreur", "hypercasual": "Hypercasual", "mobile-friendly": "Mobile", "multiplayer": "Multijoueur", "music": "Musique", "open-world": "Monde ouvert", "party": "Soirée", "portal": "Portails", "puzzle": "Puzzle", "racing": "Course", "reflex": "Réflexes", "sandbox": "Bac à sable", "shooter": "Tir", "simulation": "Simulation", "sports": "Sport", "story": "Histoire", "trivia": "Culture générale"}, "hi": {"action": "एक्शन", "adventure": "एडवेंचर", "arcade": "आर्केड", "casual": "कैजुअल", "cosy": "आरामदायक", "driving": "ड्राइविंग", "flight": "उड़ान", "football": "फुटबॉल", "fps": "एफपीएस शूटर", "horror": "हॉरर", "hypercasual": "हाइपर-कैजुअल", "mobile-friendly": "मोबाइल-अनुकूल", "multiplayer": "मल्टीप्लेयर", "music": "संगीत", "open-world": "ओपन-वर्ल्ड", "party": "पार्टी", "portal": "पोर्टल", "puzzle": "पज़ल", "racing": "रेसिंग", "reflex": "रिफ्लेक्स", "sandbox": "सैंडबॉक्स", "shooter": "शूटर", "simulation": "सिमुलेशन", "sports": "खेल", "story": "कहानी", "trivia": "ट्रिविया"}, "id": {"action": "Aksi", "adventure": "Petualangan", "arcade": "Arkade", "casual": "Santai", "cosy": "Nyaman", "driving": "Mengemudi", "flight": "Penerbangan", "football": "Sepak bola", "fps": "FPS", "horror": "Horor", "hypercasual": "Hipercasual", "mobile-friendly": "Ramah seluler", "multiplayer": "Multipemain", "music": "Musik", "open-world": "Dunia terbuka", "party": "Pesta", "portal": "Portal", "puzzle": "Teka-teki", "racing": "Balap", "reflex": "Refleks", "sandbox": "Sandbox", "shooter": "Penembak", "simulation": "Simulasi", "sports": "Olahraga", "story": "Cerita", "trivia": "Trivia"}, "ja": {"action": "アクション", "adventure": "アドベンチャー", "arcade": "アーケード", "casual": "カジュアル", "cosy": "ほのぼの", "driving": "ドライブ", "flight": "フライト", "football": "サッカー", "fps": "FPS", "horror": "ホラー", "hypercasual": "ハイパーカジュアル", "mobile-friendly": "スマホ対応", "multiplayer": "マルチプレイ", "music": "音楽", "open-world": "オープンワールド", "party": "パーティー", "portal": "ポータル", "puzzle": "パズル", "racing": "レース", "reflex": "反射神経", "sandbox": "サンドボックス", "shooter": "シューティング", "simulation": "シミュレーション", "sports": "スポーツ", "story": "ストーリー", "trivia": "クイズ"}, "ko": {"action": "액션", "adventure": "어드벤처", "arcade": "아케이드", "casual": "캐주얼", "cosy": "아늑한", "driving": "드라이빙", "flight": "비행", "football": "축구", "fps": "FPS", "horror": "호러", "hypercasual": "하이퍼캐주얼", "mobile-friendly": "모바일 친화", "multiplayer": "멀티플레이어", "music": "음악", "open-world": "오픈월드", "party": "파티", "portal": "포털", "puzzle": "퍼즐", "racing": "레이싱", "reflex": "반사신경", "sandbox": "샌드박스", "shooter": "슈팅", "simulation": "시뮬레이션", "sports": "스포츠", "story": "스토리", "trivia": "상식 퀴즈"}, "pt": {"action": "Ação", "adventure": "Aventura", "arcade": "Arcade", "casual": "Casual", "cosy": "Aconchegante", "driving": "Direção", "flight": "Voo", "football": "Futebol", "fps": "FPS", "horror": "Terror", "hypercasual": "Hipercasual", "mobile-friendly": "Para celular", "multiplayer": "Multijogador", "music": "Música", "open-world": "Mundo aberto", "party": "Festa", "portal": "Portal", "puzzle": "Quebra-cabeça", "racing": "Corrida", "reflex": "Reflexo", "sandbox": "Sandbox", "shooter": "Tiro", "simulation": "Simulação", "sports": "Esportes", "story": "História", "trivia": "Perguntas e respostas"}, "ru": {"action": "Экшен", "adventure": "Приключения", "arcade": "Аркады", "casual": "Казуальные", "cosy": "Уютные", "driving": "Вождение", "flight": "Полёты", "football": "Футбол", "fps": "Шутер от 1-го лица", "horror": "Хоррор", "hypercasual": "Гиперказуальные", "mobile-friendly": "Для мобильных", "multiplayer": "Мультиплеер", "music": "Музыкальные", "open-world": "Открытый мир", "party": "Вечеринка", "portal": "Порталы", "puzzle": "Головоломки", "racing": "Гонки", "reflex": "На реакцию", "sandbox": "Песочница", "shooter": "Шутеры", "simulation": "Симуляторы", "sports": "Спорт", "story": "Сюжетные", "trivia": "Викторины"}, "th": {"action": "แอ็กชัน", "adventure": "ผจญภัย", "arcade": "อาร์เคด", "casual": "สบาย ๆ", "cosy": "ผ่อนคลาย", "driving": "ขับรถ", "flight": "การบิน", "football": "ฟุตบอล", "fps": "FPS", "horror": "สยองขวัญ", "hypercasual": "ไฮเปอร์แคชชวล", "mobile-friendly": "เหมาะกับมือถือ", "multiplayer": "หลายผู้เล่น", "music": "ดนตรี", "open-world": "โลกเปิด", "party": "ปาร์ตี้", "portal": "พอร์ทัลเกม", "puzzle": "ปริศนา", "racing": "แข่งรถ", "reflex": "ทดสอบปฏิกิริยา", "sandbox": "แซนด์บ็อกซ์", "shooter": "ยิงปืน", "simulation": "จำลองสถานการณ์", "sports": "กีฬา", "story": "เรื่องราว", "trivia": "ตอบคำถามความรู้ทั่วไป"}, "vi": {"action": "Hành động", "adventure": "Phiêu lưu", "arcade": "Arcade", "casual": "Thư giãn", "cosy": "Ấm cúng", "driving": "Lái xe", "flight": "Bay", "football": "Bóng đá", "fps": "FPS", "horror": "Kinh dị", "hypercasual": "Siêu đơn giản", "mobile-friendly": "Thân thiện di động", "multiplayer": "Nhiều người chơi", "music": "Âm nhạc", "open-world": "Thế giới mở", "party": "Tiệc tùng", "portal": "Cổng game", "puzzle": "Giải đố", "racing": "Đua xe", "reflex": "Phản xạ", "sandbox": "Sandbox", "shooter": "Bắn súng", "simulation": "Mô phỏng", "sports": "Thể thao", "story": "Cốt truyện", "trivia": "Đố vui"}, "zh": {"action": "动作", "adventure": "冒险", "arcade": "街机", "casual": "休闲", "cosy": "温馨", "driving": "驾驶", "flight": "飞行", "football": "足球", "fps": "第一人称射击", "horror": "恐怖", "hypercasual": "超休闲", "mobile-friendly": "移动端友好", "multiplayer": "多人", "music": "音乐", "open-world": "开放世界", "party": "派对", "portal": "传送门解谜", "puzzle": "益智", "racing": "竞速", "reflex": "反应", "sandbox": "沙盒", "shooter": "射击", "simulation": "模拟", "sports": "体育", "story": "剧情", "trivia": "知识问答"}};
