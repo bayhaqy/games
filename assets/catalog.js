@@ -517,6 +517,11 @@ fetch(CLICKS + "/top")
   .then((c) => { state.clicks = c; if (state.games.length) { renderFeatured(); renderGrid(); } })
   .catch(() => {});
 
+// Hide the floating shortcut once the support block itself is on screen.
+if (window.IntersectionObserver) {
+  new IntersectionObserver(([e]) => $("supportFab").classList.toggle("away", e.isIntersecting)).observe($("support"));
+}
+
 const qris = $("qrisDialog");
 $("qrisButton").addEventListener("click", () => qris.showModal());
 qris.addEventListener("click", () => qris.close()); // tap anywhere to dismiss
