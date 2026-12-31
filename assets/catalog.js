@@ -504,7 +504,10 @@ function openGame(slug, push = true) {
   close.addEventListener("click", () => d.close());
   const go = link(g.url, t("play"), "btn btn-primary");
   go.dataset.play = g.slug;
-  actions.append(go, close);
+  const shareBtn = el("button", "btn", t("share"));
+  shareBtn.type = "button";
+  shareBtn.addEventListener("click", () => window.arcadeShare(location.origin + "/games/?game=" + encodeURIComponent(g.slug), g.title));
+  actions.append(go, shareBtn, close);
   d.replaceChildren(el("h3", null, g.emoji + " " + g.title), el("p", null, tr(g.description)), dl, actions);
   if (!d.open) d.showModal();
   if (push) history.replaceState(null, "", "?game=" + encodeURIComponent(g.slug));
@@ -519,7 +522,7 @@ fetch(CLICKS + "/top")
 
 // Hide the floating shortcut once the support block itself is on screen.
 if (window.IntersectionObserver) {
-  new IntersectionObserver(([e]) => $("supportFab").classList.toggle("away", e.isIntersecting)).observe($("support"));
+  new IntersectionObserver(([e]) => document.querySelectorAll(".support-fab, .share-fab").forEach((b) => b.classList.toggle("away", e.isIntersecting))).observe($("support"));
 }
 
 const qris = $("qrisDialog");

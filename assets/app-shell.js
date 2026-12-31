@@ -74,10 +74,18 @@
       pt: { nav_portfolio: 'Portfólio', language: 'Idioma', toggle_theme: 'Alternar modo escuro' },
       fr: { nav_portfolio: 'Portfolio', language: 'Langue', toggle_theme: 'Basculer le mode sombre' }
     };
-    // English is the default; the visitor's own choice is remembered.
-    var curLang = (function () {
-      try { var s = localStorage.getItem('bayhaqy-games-lang'); if (UI[s]) return s; } catch (e) {}
-      return 'en';
+    // Language: the visitor's own choice, else their country, else the browser language, else English.
+    var BY_COUNTRY = { ID: 'id', VN: 'vi', TH: 'th', KR: 'ko', JP: 'ja', CN: 'zh', TW: 'zh', HK: 'zh', MO: 'zh', IN: 'hi',
+      SA: 'ar', AE: 'ar', EG: 'ar', QA: 'ar', KW: 'ar', OM: 'ar', BH: 'ar', JO: 'ar', IQ: 'ar', MA: 'ar', DZ: 'ar', TN: 'ar', LY: 'ar', YE: 'ar',
+      ES: 'es', MX: 'es', AR: 'es', CO: 'es', CL: 'es', PE: 'es', VE: 'es', EC: 'es', GT: 'es', CU: 'es', BO: 'es', DO: 'es', HN: 'es', PY: 'es', SV: 'es', NI: 'es', CR: 'es', PA: 'es', UY: 'es',
+      BR: 'pt', PT: 'pt', AO: 'pt', MZ: 'pt', FR: 'fr', SN: 'fr', CI: 'fr', RU: 'ru', BY: 'ru', KZ: 'ru', KG: 'ru' };
+    function saved() {
+      try { var s = localStorage.getItem('bayhaqy-games-lang'); return UI[s] ? s : null; } catch (e) { return null; }
+    }
+    var curLang = saved() || (function () {
+      try { var c = BY_COUNTRY[localStorage.getItem('bayhaqy-games-country')]; if (c) return c; } catch (e) {}
+      var n = String(navigator.language || '').slice(0, 2).toLowerCase();
+      return UI[n] ? n : 'en';
     })();
     var langSel = document.getElementById('langToggle');
     function applyShellI18n() {
@@ -94,6 +102,13 @@
       document.documentElement.setAttribute('dir', curLang === 'ar' ? 'rtl' : 'ltr');
     }
     applyShellI18n();
+    document.addEventListener('country', function (e) {
+      var l = BY_COUNTRY[e.detail];
+      if (saved() || !l || l === curLang) return;
+      curLang = l;
+      applyShellI18n();
+      document.dispatchEvent(new CustomEvent('langchange', { detail: { lang: curLang } }));
+    });
     langSel.addEventListener('change', function () {
       curLang = langSel.value;
       try { localStorage.setItem('bayhaqy-games-lang', curLang); } catch (e) {}

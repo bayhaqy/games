@@ -10,9 +10,10 @@ A browser game portal: original mini-games built with vanilla HTML5 Canvas, plus
 - 🔎 Search by title, developer or genre, plus a genre filter and sorting (newest, popular or name)
 - 🏆 Swipeable hero with the 10 most played games and the newest one; public play-click count on every game
 - ❤️ Support via PayPal, Buy Me a Coffee or QRIS, with a floating shortcut button
+- 👥 Visit counter and visitors online now (no cookies, no personal data), share buttons, install guide
 - 🖼️ 16:9 preview cards; video previews (▶) play on hover or focus
 - ℹ️ Details popup with developer, source, license and dates (shareable as `?game=<slug>`)
-- 🌏 13 languages: English (default), Indonesian, Vietnamese, Thai, Korean, Japanese, Chinese, Hindi, Arabic (right-to-left), Spanish, Portuguese, French and Russian (translations are machine-made)
+- 🌏 13 languages picked from your country (switchable any time): English, Indonesian, Vietnamese, Thai, Korean, Japanese, Chinese, Hindi, Arabic (right-to-left), Spanish, Portuguese, French and Russian (translations are machine-made)
 - 🌗 Light / dark theme
 - 📲 Installable as an app (PWA) from the Install button
 - 📨 Game submissions through a GitHub issue form, reviewed before publishing

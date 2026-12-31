@@ -1,24 +1,6 @@
 {
  "playlists": [
   {
-   "id": "nyelip",
-   "name": {
-    "en": "NYELIP!",
-    "id": "NYELIP!",
-    "ja": "NYELIP!",
-    "ru": "NYELIP!",
-    "hi": "NYELIP!",
-    "ar": "NYELIP!",
-    "es": "NYELIP!",
-    "fr": "NYELIP!",
-    "ko": "NYELIP!",
-    "pt": "NYELIP!",
-    "th": "NYELIP!",
-    "vi": "NYELIP!",
-    "zh": "NYELIP!"
-   }
-  },
-  {
    "id": "viral",
    "name": {
     "en": "Viral",
@@ -516,7 +498,6 @@
     "zh": "免费 3D 摩托车游戏：在雅加达高峰时段的车流中穿行。"
    },
    "playlists": [
-    "nyelip",
     "indonesia"
    ],
    "developer": {
@@ -557,7 +538,6 @@
     "zh": "免费 3D 摩托车游戏：在万隆高峰时段的车流中穿行。"
    },
    "playlists": [
-    "nyelip",
     "indonesia"
    ],
    "developer": {
@@ -598,7 +578,6 @@
     "zh": "免费 3D 摩托车游戏：在泗水高峰时段的车流中穿行。"
    },
    "playlists": [
-    "nyelip",
     "indonesia"
    ],
    "developer": {
@@ -639,7 +618,6 @@
     "zh": "免费 3D 摩托车游戏：在棉兰高峰时段的车流中穿行。"
    },
    "playlists": [
-    "nyelip",
     "indonesia"
    ],
    "developer": {

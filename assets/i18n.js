@@ -44,7 +44,15 @@ window.ARCADE_I18N = {
   "prev": "Previous",
   "next": "Next",
   "sort_popular": "Popular",
-  "support_fab": "Support us"
+  "support_fab": "Support us",
+  "share": "Share",
+  "copy_link": "Copy link",
+  "copied": "Copied",
+  "visits": "{n} visits since {d}",
+  "online": "{n} online now",
+  "install_android": "Open the Chrome menu (⋮), then choose “Add to Home screen” → “Install”. If it is already installed, look for Games in your app list.",
+  "install_inapp": "This in-app browser cannot install apps. Open this page in Chrome or Safari first.",
+  "open_chrome": "Open in Chrome"
  },
  "id": {
   "eyebrow": "Game browser · Tanpa instal",
@@ -91,7 +99,15 @@ window.ARCADE_I18N = {
   "prev": "Sebelumnya",
   "next": "Berikutnya",
   "sort_popular": "Populer",
-  "support_fab": "Dukung kami"
+  "support_fab": "Dukung kami",
+  "share": "Bagikan",
+  "copy_link": "Salin link",
+  "copied": "Tersalin",
+  "visits": "{n} kunjungan sejak {d}",
+  "online": "{n} sedang online",
+  "install_android": "Buka menu Chrome (⋮), lalu pilih “Tambahkan ke layar utama” → “Instal”. Kalau sudah terpasang, cari Games di daftar aplikasi.",
+  "install_inapp": "Browser di dalam aplikasi ini tidak bisa memasang aplikasi. Buka halaman ini di Chrome atau Safari.",
+  "open_chrome": "Buka di Chrome"
  },
  "ja": {
   "eyebrow": "ブラウザゲーム · インストール不要",
@@ -138,7 +154,15 @@ window.ARCADE_I18N = {
   "prev": "前へ",
   "next": "次へ",
   "sort_popular": "人気順",
-  "support_fab": "応援する"
+  "support_fab": "応援する",
+  "share": "共有",
+  "copy_link": "リンクをコピー",
+  "copied": "コピーしました",
+  "visits": "{d}から{n}回の訪問",
+  "online": "{n}人がオンライン",
+  "install_android": "Chromeのメニュー(⋮)で「ホーム画面に追加」→「インストール」を選んでください。インストール済みの場合はアプリ一覧のGamesを探してください。",
+  "install_inapp": "アプリ内ブラウザではインストールできません。ChromeかSafariでこのページを開いてください。",
+  "open_chrome": "Chromeで開く"
  },
  "ru": {
   "eyebrow": "Браузерные игры · Без установки",
@@ -185,7 +209,15 @@ window.ARCADE_I18N = {
   "prev": "Назад",
   "next": "Далее",
   "sort_popular": "Популярные",
-  "support_fab": "Поддержать нас"
+  "support_fab": "Поддержать нас",
+  "share": "Поделиться",
+  "copy_link": "Копировать ссылку",
+  "copied": "Скопировано",
+  "visits": "{n} посещений с {d}",
+  "online": "{n} сейчас онлайн",
+  "install_android": "Откройте меню Chrome (⋮) и выберите «Добавить на главный экран» → «Установить». Если уже установлено, найдите Games в списке приложений.",
+  "install_inapp": "Встроенный браузер не умеет устанавливать приложения. Откройте страницу в Chrome или Safari.",
+  "open_chrome": "Открыть в Chrome"
  },
  "hi": {
   "eyebrow": "ब्राउज़र गेम · बिना इंस्टॉल",
@@ -232,7 +264,15 @@ window.ARCADE_I18N = {
   "prev": "पिछला",
   "next": "अगला",
   "sort_popular": "लोकप्रिय",
-  "support_fab": "हमें सपोर्ट करें"
+  "support_fab": "हमें सपोर्ट करें",
+  "share": "शेयर करें",
+  "copy_link": "लिंक कॉपी करें",
+  "copied": "कॉपी हो गया",
+  "visits": "{d} से {n} विज़िट",
+  "online": "अभी {n} ऑनलाइन",
+  "install_android": "Chrome मेनू (⋮) खोलें, फिर “होम स्क्रीन पर जोड़ें” → “इंस्टॉल करें” चुनें। अगर पहले से इंस्टॉल है, तो ऐप सूची में Games देखें।",
+  "install_inapp": "इस इन-ऐप ब्राउज़र से इंस्टॉल नहीं हो सकता। इस पेज को Chrome या Safari में खोलें।",
+  "open_chrome": "Chrome में खोलें"
  },
  "ar": {
   "eyebrow": "ألعاب متصفح · بدون تثبيت",
@@ -279,7 +319,15 @@ window.ARCADE_I18N = {
   "prev": "السابق",
   "next": "التالي",
   "sort_popular": "الأكثر شعبية",
-  "support_fab": "ادعمنا"
+  "support_fab": "ادعمنا",
+  "share": "مشاركة",
+  "copy_link": "نسخ الرابط",
+  "copied": "تم النسخ",
+  "visits": "{n} زيارة منذ {d}",
+  "online": "{n} متصل الآن",
+  "install_android": "افتح قائمة Chrome (⋮) ثم اختر «إضافة إلى الشاشة الرئيسية» ← «تثبيت». إذا كان مثبتًا بالفعل فابحث عن Games في قائمة التطبيقات.",
+  "install_inapp": "لا يمكن التثبيت من المتصفح داخل التطبيق. افتح هذه الصفحة في Chrome أو Safari.",
+  "open_chrome": "افتح في Chrome"
  },
  "es": {
   "eyebrow": "Juegos en el navegador · Sin instalación",
@@ -326,7 +374,15 @@ window.ARCADE_I18N = {
   "prev": "Anterior",
   "next": "Siguiente",
   "sort_popular": "Populares",
-  "support_fab": "Apóyanos"
+  "support_fab": "Apóyanos",
+  "share": "Compartir",
+  "copy_link": "Copiar enlace",
+  "copied": "Copiado",
+  "visits": "{n} visitas desde el {d}",
+  "online": "{n} en línea ahora",
+  "install_android": "Abre el menú de Chrome (⋮) y elige “Añadir a pantalla de inicio” → “Instalar”. Si ya está instalada, busca Games en tus apps.",
+  "install_inapp": "Este navegador integrado no puede instalar apps. Abre la página en Chrome o Safari.",
+  "open_chrome": "Abrir en Chrome"
  },
  "fr": {
   "eyebrow": "Jeux en navigateur · Sans installation",
@@ -373,7 +429,15 @@ window.ARCADE_I18N = {
   "prev": "Précédent",
   "next": "Suivant",
   "sort_popular": "Populaires",
-  "support_fab": "Soutenez-nous"
+  "support_fab": "Soutenez-nous",
+  "share": "Partager",
+  "copy_link": "Copier le lien",
+  "copied": "Copié",
+  "visits": "{n} visites depuis le {d}",
+  "online": "{n} en ligne",
+  "install_android": "Ouvrez le menu Chrome (⋮), puis « Ajouter à l’écran d’accueil » → « Installer ». Si c’est déjà fait, cherchez Games dans vos applis.",
+  "install_inapp": "Ce navigateur intégré ne peut pas installer d’application. Ouvrez la page dans Chrome ou Safari.",
+  "open_chrome": "Ouvrir dans Chrome"
  },
  "ko": {
   "eyebrow": "브라우저 게임 · 설치 불필요",
@@ -420,7 +484,15 @@ window.ARCADE_I18N = {
   "prev": "이전",
   "next": "다음",
   "sort_popular": "인기순",
-  "support_fab": "후원하기"
+  "support_fab": "후원하기",
+  "share": "공유",
+  "copy_link": "링크 복사",
+  "copied": "복사됨",
+  "visits": "{d} 이후 방문 {n}회",
+  "online": "현재 {n}명 접속 중",
+  "install_android": "Chrome 메뉴(⋮)에서 “홈 화면에 추가” → “설치”를 선택하세요. 이미 설치했다면 앱 목록에서 Games를 찾으세요.",
+  "install_inapp": "인앱 브라우저에서는 설치할 수 없습니다. Chrome 또는 Safari에서 이 페이지를 여세요.",
+  "open_chrome": "Chrome에서 열기"
  },
  "pt": {
   "eyebrow": "Jogos no navegador · Sem instalação",
@@ -467,7 +539,15 @@ window.ARCADE_I18N = {
   "prev": "Anterior",
   "next": "Próximo",
   "sort_popular": "Populares",
-  "support_fab": "Apoie-nos"
+  "support_fab": "Apoie-nos",
+  "share": "Compartilhar",
+  "copy_link": "Copiar link",
+  "copied": "Copiado",
+  "visits": "{n} visitas desde {d}",
+  "online": "{n} online agora",
+  "install_android": "Abra o menu do Chrome (⋮) e escolha “Adicionar à tela inicial” → “Instalar”. Se já estiver instalado, procure Games na lista de apps.",
+  "install_inapp": "Este navegador dentro do app não instala aplicativos. Abra a página no Chrome ou Safari.",
+  "open_chrome": "Abrir no Chrome"
  },
  "th": {
   "eyebrow": "เกมเบราว์เซอร์ · ไม่ต้องติดตั้ง",
@@ -514,7 +594,15 @@ window.ARCADE_I18N = {
   "prev": "ก่อนหน้า",
   "next": "ถัดไป",
   "sort_popular": "ยอดนิยม",
-  "support_fab": "สนับสนุนเรา"
+  "support_fab": "สนับสนุนเรา",
+  "share": "แชร์",
+  "copy_link": "คัดลอกลิงก์",
+  "copied": "คัดลอกแล้ว",
+  "visits": "เข้าชม {n} ครั้ง ตั้งแต่ {d}",
+  "online": "ออนไลน์ {n} คน",
+  "install_android": "เปิดเมนู Chrome (⋮) แล้วเลือก “เพิ่มลงในหน้าจอหลัก” → “ติดตั้ง” หากติดตั้งแล้ว ให้หา Games ในรายการแอป",
+  "install_inapp": "เบราว์เซอร์ในแอปนี้ติดตั้งแอปไม่ได้ กรุณาเปิดหน้านี้ใน Chrome หรือ Safari",
+  "open_chrome": "เปิดใน Chrome"
  },
  "vi": {
   "eyebrow": "Game trình duyệt · Không cần cài đặt",
@@ -561,7 +649,15 @@ window.ARCADE_I18N = {
   "prev": "Trước",
   "next": "Sau",
   "sort_popular": "Phổ biến",
-  "support_fab": "Ủng hộ chúng tôi"
+  "support_fab": "Ủng hộ chúng tôi",
+  "share": "Chia sẻ",
+  "copy_link": "Sao chép liên kết",
+  "copied": "Đã sao chép",
+  "visits": "{n} lượt truy cập từ {d}",
+  "online": "{n} đang trực tuyến",
+  "install_android": "Mở menu Chrome (⋮), chọn “Thêm vào Màn hình chính” → “Cài đặt”. Nếu đã cài, hãy tìm Games trong danh sách ứng dụng.",
+  "install_inapp": "Trình duyệt trong ứng dụng không cài được. Hãy mở trang này bằng Chrome hoặc Safari.",
+  "open_chrome": "Mở bằng Chrome"
  },
  "zh": {
   "eyebrow": "浏览器游戏 · 无需安装",
@@ -608,7 +704,15 @@ window.ARCADE_I18N = {
   "prev": "上一个",
   "next": "下一个",
   "sort_popular": "最热门",
-  "support_fab": "支持我们"
+  "support_fab": "支持我们",
+  "share": "分享",
+  "copy_link": "复制链接",
+  "copied": "已复制",
+  "visits": "自 {d} 起访问 {n} 次",
+  "online": "当前 {n} 人在线",
+  "install_android": "打开 Chrome 菜单 (⋮)，选择“添加到主屏幕”→“安装”。如果已安装，请在应用列表中找到 Games。",
+  "install_inapp": "应用内浏览器无法安装。请先用 Chrome 或 Safari 打开本页。",
+  "open_chrome": "用 Chrome 打开"
  }
 };
 window.ARCADE_GENRES = {"ar": {"action": "أكشن", "adventure": "مغامرة", "arcade": "آركيد", "casual": "كاجوال", "cosy": "هادئة ودافئة", "driving": "قيادة", "flight": "طيران", "football": "كرة القدم", "fps": "تصويب (FPS)", "horror": "رعب", "hypercasual": "هايبركاجوال", "mobile-friendly": "مناسبة للجوال", "multiplayer": "متعدد اللاعبين", "music": "موسيقى", "open-world": "عالم مفتوح", "party": "ألعاب حفلات", "portal": "بوابة ألعاب", "puzzle": "ألغاز", "racing": "سباق", "reflex": "سرعة رد الفعل", "sandbox": "صندوق رمل", "shooter": "تصويب", "simulation": "محاكاة", "sports": "رياضة", "story": "قصصية", "trivia": "أسئلة معلومات"}, "es": {"action": "Acción", "adventure": "Aventura", "arcade": "Arcade", "casual": "Casual", "cosy": "Acogedor", "driving": "Conducción", "flight": "Vuelo", "football": "Fútbol", "fps": "FPS", "horror": "Terror", "hypercasual": "Hipercasual", "mobile-friendly": "Apto para móvil", "multiplayer": "Multijugador", "music": "Música", "open-world": "Mundo abierto", "party": "Fiesta", "portal": "Portal", "puzzle": "Puzles", "racing": "Carreras", "reflex": "Reflejos", "sandbox": "Sandbox", "shooter": "Disparos", "simulation": "Simulación", "sports": "Deportes", "story": "Historia", "trivia": "Preguntas"}, "fr": {"action": "Action", "adventure": "Aventure", "arcade": "Arcade", "casual": "Casual", "cosy": "Cosy", "driving": "Conduite", "flight": "Vol", "football": "Football", "fps": "FPS", "horror": "Horreur", "hypercasual": "Hypercasual", "mobile-friendly": "Mobile", "multiplayer": "Multijoueur", "music": "Musique", "open-world": "Monde ouvert", "party": "Soirée", "portal": "Portails", "puzzle": "Puzzle", "racing": "Course", "reflex": "Réflexes", "sandbox": "Bac à sable", "shooter": "Tir", "simulation": "Simulation", "sports": "Sport", "story": "Histoire", "trivia": "Culture générale"}, "hi": {"action": "एक्शन", "adventure": "एडवेंचर", "arcade": "आर्केड", "casual": "कैजुअल", "cosy": "आरामदायक", "driving": "ड्राइविंग", "flight": "उड़ान", "football": "फुटबॉल", "fps": "एफपीएस शूटर", "horror": "हॉरर", "hypercasual": "हाइपर-कैजुअल", "mobile-friendly": "मोबाइल-अनुकूल", "multiplayer": "मल्टीप्लेयर", "music": "संगीत", "open-world": "ओपन-वर्ल्ड", "party": "पार्टी", "portal": "पोर्टल", "puzzle": "पज़ल", "racing": "रेसिंग", "reflex": "रिफ्लेक्स", "sandbox": "सैंडबॉक्स", "shooter": "शूटर", "simulation": "सिमुलेशन", "sports": "खेल", "story": "कहानी", "trivia": "ट्रिविया"}, "id": {"action": "Aksi", "adventure": "Petualangan", "arcade": "Arkade", "casual": "Santai", "cosy": "Nyaman", "driving": "Mengemudi", "flight": "Penerbangan", "football": "Sepak bola", "fps": "FPS", "horror": "Horor", "hypercasual": "Hipercasual", "mobile-friendly": "Ramah seluler", "multiplayer": "Multipemain", "music": "Musik", "open-world": "Dunia terbuka", "party": "Pesta", "portal": "Portal", "puzzle": "Teka-teki", "racing": "Balap", "reflex": "Refleks", "sandbox": "Sandbox", "shooter": "Penembak", "simulation": "Simulasi", "sports": "Olahraga", "story": "Cerita", "trivia": "Trivia"}, "ja": {"action": "アクション", "adventure": "アドベンチャー", "arcade": "アーケード", "casual": "カジュアル", "cosy": "ほのぼの", "driving": "ドライブ", "flight": "フライト", "football": "サッカー", "fps": "FPS", "horror": "ホラー", "hypercasual": "ハイパーカジュアル", "mobile-friendly": "スマホ対応", "multiplayer": "マルチプレイ", "music": "音楽", "open-world": "オープンワールド", "party": "パーティー", "portal": "ポータル", "puzzle": "パズル", "racing": "レース", "reflex": "反射神経", "sandbox": "サンドボックス", "shooter": "シューティング", "simulation": "シミュレーション", "sports": "スポーツ", "story": "ストーリー", "trivia": "クイズ"}, "ko": {"action": "액션", "adventure": "어드벤처", "arcade": "아케이드", "casual": "캐주얼", "cosy": "아늑한", "driving": "드라이빙", "flight": "비행", "football": "축구", "fps": "FPS", "horror": "호러", "hypercasual": "하이퍼캐주얼", "mobile-friendly": "모바일 친화", "multiplayer": "멀티플레이어", "music": "음악", "open-world": "오픈월드", "party": "파티", "portal": "포털", "puzzle": "퍼즐", "racing": "레이싱", "reflex": "반사신경", "sandbox": "샌드박스", "shooter": "슈팅", "simulation": "시뮬레이션", "sports": "스포츠", "story": "스토리", "trivia": "상식 퀴즈"}, "pt": {"action": "Ação", "adventure": "Aventura", "arcade": "Arcade", "casual": "Casual", "cosy": "Aconchegante", "driving": "Direção", "flight": "Voo", "football": "Futebol", "fps": "FPS", "horror": "Terror", "hypercasual": "Hipercasual", "mobile-friendly": "Para celular", "multiplayer": "Multijogador", "music": "Música", "open-world": "Mundo aberto", "party": "Festa", "portal": "Portal", "puzzle": "Quebra-cabeça", "racing": "Corrida", "reflex": "Reflexo", "sandbox": "Sandbox", "shooter": "Tiro", "simulation": "Simulação", "sports": "Esportes", "story": "História", "trivia": "Perguntas e respostas"}, "ru": {"action": "Экшен", "adventure": "Приключения", "arcade": "Аркады", "casual": "Казуальные", "cosy": "Уютные", "driving": "Вождение", "flight": "Полёты", "football": "Футбол", "fps": "Шутер от 1-го лица", "horror": "Хоррор", "hypercasual": "Гиперказуальные", "mobile-friendly": "Для мобильных", "multiplayer": "Мультиплеер", "music": "Музыкальные", "open-world": "Открытый мир", "party": "Вечеринка", "portal": "Порталы", "puzzle": "Головоломки", "racing": "Гонки", "reflex": "На реакцию", "sandbox": "Песочница", "shooter": "Шутеры", "simulation": "Симуляторы", "sports": "Спорт", "story": "Сюжетные", "trivia": "Викторины"}, "th": {"action": "แอ็กชัน", "adventure": "ผจญภัย", "arcade": "อาร์เคด", "casual": "สบาย ๆ", "cosy": "ผ่อนคลาย", "driving": "ขับรถ", "flight": "การบิน", "football": "ฟุตบอล", "fps": "FPS", "horror": "สยองขวัญ", "hypercasual": "ไฮเปอร์แคชชวล", "mobile-friendly": "เหมาะกับมือถือ", "multiplayer": "หลายผู้เล่น", "music": "ดนตรี", "open-world": "โลกเปิด", "party": "ปาร์ตี้", "portal": "พอร์ทัลเกม", "puzzle": "ปริศนา", "racing": "แข่งรถ", "reflex": "ทดสอบปฏิกิริยา", "sandbox": "แซนด์บ็อกซ์", "shooter": "ยิงปืน", "simulation": "จำลองสถานการณ์", "sports": "กีฬา", "story": "เรื่องราว", "trivia": "ตอบคำถามความรู้ทั่วไป"}, "vi": {"action": "Hành động", "adventure": "Phiêu lưu", "arcade": "Arcade", "casual": "Thư giãn", "cosy": "Ấm cúng", "driving": "Lái xe", "flight": "Bay", "football": "Bóng đá", "fps": "FPS", "horror": "Kinh dị", "hypercasual": "Siêu đơn giản", "mobile-friendly": "Thân thiện di động", "multiplayer": "Nhiều người chơi", "music": "Âm nhạc", "open-world": "Thế giới mở", "party": "Tiệc tùng", "portal": "Cổng game", "puzzle": "Giải đố", "racing": "Đua xe", "reflex": "Phản xạ", "sandbox": "Sandbox", "shooter": "Bắn súng", "simulation": "Mô phỏng", "sports": "Thể thao", "story": "Cốt truyện", "trivia": "Đố vui"}, "zh": {"action": "动作", "adventure": "冒险", "arcade": "街机", "casual": "休闲", "cosy": "温馨", "driving": "驾驶", "flight": "飞行", "football": "足球", "fps": "第一人称射击", "horror": "恐怖", "hypercasual": "超休闲", "mobile-friendly": "移动端友好", "multiplayer": "多人", "music": "音乐", "open-world": "开放世界", "party": "派对", "portal": "传送门解谜", "puzzle": "益智", "racing": "竞速", "reflex": "反应", "sandbox": "沙盒", "shooter": "射击", "simulation": "模拟", "sports": "体育", "story": "剧情", "trivia": "知识问答"}};
