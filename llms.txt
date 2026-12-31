@@ -93,3 +93,4 @@
 - [Republik Mayhem](https://republikmayhem.web.id/): 3D war game: 40 versus 40, tsunamis, giants and a destructible city. By Republik Mayhem.
 - [Mowlea](https://mowlea.com/id): Original browser games with no ads and no install. By Mowlea.
 - [Marathon Rage](https://mkamalh.web.id/marathon-rage/): Run a chaotic 42K through Jakarta against 29 runners and 13 bosses, with up to 8 players. By mkmlh.
+- [Mossback Rally](https://mossback.raspao.app/): Race die-cast toy cars through a backyard: drift, boost, and play alone or online. By Raspao.

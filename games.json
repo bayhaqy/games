@@ -3768,6 +3768,46 @@
    "addedAt": "2026-12-31",
    "history": [],
    "image": "https://mkamalh.web.id/marathon-rage/assets/thumb.png"
+  },
+  {
+   "slug": "mossback-rally",
+   "title": "Mossback Rally",
+   "type": "external",
+   "url": "https://mossback.raspao.app/",
+   "genres": [
+    "racing",
+    "3d",
+    "multiplayer"
+   ],
+   "emoji": "🐌",
+   "accent": "#15803D",
+   "description": {
+    "en": "Race die-cast toy cars through a backyard: drift, boost, and play alone or online.",
+    "id": "Balapan mobil mainan di halaman belakang: drift, boost, main sendiri atau online.",
+    "vi": "Đua những chiếc xe đồ chơi đúc khuôn qua sân sau: drift, tăng tốc, và chơi một mình hoặc trực tuyến.",
+    "th": "แข่งรถของเล่นโมเดลดายคาสต์ผ่านสนามหลังบ้าน: drift, เร่งความเร็ว และเล่นคนเดียวหรือออนไลน์",
+    "ko": "뒷마당을 가로질러 다이캐스트 장난감 자동차로 레이스하세요. 드리프트, 부스트를 쓰고 혼자서 또는 온라인으로 즐기세요.",
+    "ja": "裏庭でダイキャストのおもちゃの車をレースさせよう。ドリフト、ブースト、ソロでもオンラインでも遊べます。",
+    "zh": "在后院驾驶合金玩具车竞速：漂移、加速，可单人或在线游玩。",
+    "hi": "बैकयार्ड में डाई-कास्ट खिलौना कारों की रेस लगाएँ: ड्रिफ्ट करें, बूस्ट लें, और अकेले या ऑनलाइन खेलें।",
+    "ar": "تنافس بسيارات الألعاب المعدنية المصبوبة عبر الفناء الخلفي: انجراف، وتعزيز للسرعة، والعب منفردًا أو عبر الإنترنت.",
+    "es": "Corre con coches de juguete de fundición a presión por un patio trasero: derrapa, usa el impulso y juega solo o en línea.",
+    "pt": "Corra com carrinhos de brinquedo fundidos sob pressão por um quintal: derrape, use o turbo e jogue sozinho ou online.",
+    "fr": "Faites la course avec des voitures miniatures moulées sous pression dans un jardin : dérapages, boost, et jeu en solo ou en ligne.",
+    "ru": "Гоняйте литые игрушечные машинки по заднему двору: дрифт, ускорение, игра в одиночку или онлайн."
+   },
+   "playlists": [
+    "multiplayer"
+   ],
+   "developer": {
+    "name": "Raspao",
+    "url": "https://raspao.app/"
+   },
+   "source": "https://mossback.raspao.app/",
+   "releasedAt": null,
+   "addedAt": "2026-12-31",
+   "history": [],
+   "image": "assets/shots/mossback.png"
   }
  ]
 }
