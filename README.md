@@ -32,6 +32,7 @@ A browser game portal: original mini-games built with vanilla HTML5 Canvas, plus
 | 6 | 🌈 [Color Switch](./color-switch/) | Reflex | 10 | 9 : 16 | Rotating & moving obstacles, color-switch mechanics |
 | 7 | 🔄 [Gravity Flip](./gravity-flip/) | Hypercasual | 10 | 16 : 9 | **Novel mechanic** — tap to flip gravity, coins, per-level palettes |
 | 8 | 🎯 [Shooters](https://bayhaqy.my.id/games/shooters/) | AR shooter | 12 + endless | Any | Robots, drones, soldiers, aliens and zombies through the camera or on a training ground; 2 to 10 phones in one place. Camera pictures stay on the device; rooms use PeerJS, the person finder loads from jsDelivr |
+| 9 | 🛴 [Sekuterz](https://bayhaqy.my.id/games/sekuterz/) | 3D racing | 10 + free ride + daily | Any | Electric scooter against overloaded trucks in Parung Panjang and on Jl. Sudirman; installable, offline, gamepad. Asset credits in `sekuterz/CREDITS.txt`; game code and design all rights reserved |
 
 Each game has:
 - 📈 Progressive difficulty across 5–10 hand-tuned levels
@@ -139,7 +140,7 @@ To run locally, serve the **parent** folder of this repo (for example `python -m
 
 ## 📝 License & Attribution
 
-Code is written by **Achmad Bayhaqy** as a personal arcade project. Game concepts (Tetris, Flappy Bird, 2048, Angry Birds, Color Switch, Stack Tower) are inspired by classic titles; **Gravity Flip** is an original mechanic. All implementations of the original games are written from scratch and do not use any copyrighted assets. **Shooters** combines its own models and code (all rights reserved) with CC0, CC BY, BSD, MIT and Apache-licensed material; see its [licence list](https://bayhaqy.my.id/games/shooters/licenses.txt).
+Code is written by **Achmad Bayhaqy** as a personal arcade project. Game concepts (Tetris, Flappy Bird, 2048, Angry Birds, Color Switch, Stack Tower) are inspired by classic titles; **Gravity Flip** is an original mechanic. All implementations of the original games are written from scratch and do not use any copyrighted assets. **Shooters** combines its own models and code (all rights reserved) with CC0, CC BY, BSD, MIT and Apache-licensed material; see its [licence list](https://bayhaqy.my.id/games/shooters/licenses.txt). **Sekuterz** does the same (code and design all rights reserved; CC0, CC BY, ODbL, MIT and credited free assets); see its [credits](https://bayhaqy.my.id/games/sekuterz/CREDITS.txt).
 
 External games belong to their developers. This portal only links to them; their preview images and videos are loaded from the developer's or listing page's servers and are not copied into this repository. Developers who want an entry changed or removed can open an issue.
 

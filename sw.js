@@ -1,5 +1,5 @@
 // Network first, cache as offline fallback. Same-origin files under /games/ only.
-const CACHE = "arcade-v10";
+const CACHE = "arcade-v11";
 const CORE = ["/games/", "/games/games.json", "/games/assets/theme.css", "/games/assets/app-shell.js",
   "/games/assets/i18n.js", "/games/assets/catalog.js", "/games/assets/pwa.js", "/games/assets/site.js"];
 self.addEventListener("install", (e) => {
@@ -12,7 +12,8 @@ self.addEventListener("activate", (e) => {
 });
 self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
-  if (e.request.method !== "GET" || url.origin !== location.origin || !url.pathname.startsWith("/games/")) return;
+  if (e.request.method !== "GET" || url.origin !== location.origin || !url.pathname.startsWith("/games/")
+    || url.pathname.startsWith("/games/sekuterz/")) return; // Sekuterz has its own worker and cache
   e.respondWith(fetch(e.request).then((res) => {
     if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(e.request, copy)); }
     return res;

@@ -166,6 +166,56 @@
    "image": "assets/shots/shooters.png"
   },
   {
+   "slug": "sekuterz",
+   "title": "Sekuterz",
+   "type": "hosted",
+   "url": "sekuterz/",
+   "genres": [
+    "racing",
+    "driving",
+    "3d",
+    "mobile-friendly"
+   ],
+   "emoji": "🛴",
+   "accent": "#FF9A1E",
+   "previewBg": "linear-gradient(180deg, #7fa0bd 0%, #f2c27a 50%, #6b5138 51%, #2a1c0e 100%)",
+   "description": {
+    "en": "Ride an electric scooter through Parung Panjang, where overloaded trucks own the road. Dodge potholes, sand piles and oncoming trucks, stop for the train, and make the battery last to the finish. Career with 10 stages, free ride on two routes, a daily challenge and 6 scooters. Free, no account, playable offline.",
+    "id": "Naik skuter listrik menembus Parung Panjang, tempat truk ODOL menguasai jalan. Hindari lubang, gundukan pasir, dan truk lawan arah, berhenti saat kereta lewat, dan jaga baterai sampai finis. Karier 10 etape, mode bebas di dua rute, tantangan harian, dan 6 sekuter. Gratis, tanpa akun, bisa offline.",
+    "ja": "過積載トラックがひしめくパルンパンジャンを電動キックボードで駆け抜けよう。穴、砂山、対向トラックを避け、踏切では停止し、ゴールまでバッテリーをもたせます。10ステージのキャリア、2ルートのフリーモード、デイリーチャレンジ、6種類の乗り物。無料、アカウント不要、オフライン対応。",
+    "ru": "Проезжайте на электросамокате через Парунг-Панджанг, где дорогой правят перегруженные грузовики. Объезжайте ямы, кучи песка и встречные фуры, пропускайте поезд и берегите заряд до финиша. Карьера из 10 этапов, свободная езда по двум маршрутам, ежедневное испытание и 6 скутеров. Бесплатно, без аккаунта, работает офлайн.",
+    "hi": "पारुंग पानजांग से इलेक्ट्रिक स्कूटर पर गुज़रें, जहाँ ओवरलोड ट्रकों का राज है। गड्ढों, रेत के ढेर और सामने से आते ट्रकों से बचें, ट्रेन के लिए रुकें और बैटरी को अंत तक बचाएँ। 10 चरणों का करियर, दो रास्तों पर फ़्री राइड, रोज़ की चुनौती और 6 स्कूटर। मुफ़्त, बिना अकाउंट, ऑफ़लाइन भी।",
+    "ar": "قد سكوترًا كهربائيًا عبر بارونغ بانجانغ حيث تسيطر الشاحنات المحملة فوق طاقتها على الطريق. تفادَ الحفر وأكوام الرمل والشاحنات القادمة، وتوقف للقطار، وحافظ على البطارية حتى النهاية. مسيرة من 10 مراحل، وقيادة حرة في مسارين، وتحدٍّ يومي، و6 سكوترات. مجانية، بلا حساب، وتعمل دون اتصال.",
+    "es": "Cruza Parung Panjang en patinete eléctrico, donde mandan los camiones sobrecargados. Esquiva baches, montones de arena y camiones de frente, para cuando pase el tren y haz que la batería llegue a la meta. Carrera de 10 etapas, modo libre en dos rutas, reto diario y 6 scooters. Gratis, sin cuenta y jugable sin conexión.",
+    "fr": "Traversez Parung Panjang en trottinette électrique, là où les camions surchargés règnent sur la route. Évitez nids-de-poule, tas de sable et camions en sens inverse, arrêtez-vous au passage du train et faites durer la batterie jusqu'à l'arrivée. Carrière en 10 étapes, mode libre sur deux trajets, défi quotidien et 6 scooters. Gratuit, sans compte, jouable hors ligne.",
+    "ko": "과적 트럭이 점령한 파룽판장을 전동 스쿠터로 통과하세요. 포트홀, 모래 더미, 마주 오는 트럭을 피하고 기차가 지나갈 때는 멈추며 결승선까지 배터리를 아껴야 합니다. 10단계 커리어, 두 코스 자유 주행, 일일 도전, 스쿠터 6종. 무료, 계정 불필요, 오프라인 지원.",
+    "pt": "Atravesse Parung Panjang de patinete elétrico, onde os caminhões sobrecarregados mandam na estrada. Desvie de buracos, montes de areia e caminhões na contramão, pare para o trem e faça a bateria durar até a chegada. Carreira com 10 etapas, modo livre em duas rotas, desafio diário e 6 scooters. Grátis, sem conta e funciona offline.",
+    "th": "ขี่สกู๊ตเตอร์ไฟฟ้าฝ่าปารุงปันจัง ถนนที่รถบรรทุกน้ำหนักเกินครองเมือง หลบหลุม กองทราย และรถบรรทุกที่สวนมา หยุดเมื่อรถไฟผ่าน และประหยัดแบตให้ถึงเส้นชัย มีโหมดอาชีพ 10 ด่าน ขี่อิสระ 2 เส้นทาง ภารกิจประจำวัน และสกู๊ตเตอร์ 6 คัน เล่นฟรี ไม่ต้องมีบัญชี เล่นออฟไลน์ได้",
+    "vi": "Lái xe điện băng qua Parung Panjang, nơi xe tải chở quá tải làm chủ con đường. Né ổ gà, đống cát và xe tải ngược chiều, dừng lại khi tàu chạy qua và giữ pin đến đích. Chế độ sự nghiệp 10 chặng, chạy tự do trên hai tuyến, thử thách hằng ngày và 6 mẫu xe. Miễn phí, không cần tài khoản, chơi được ngoại tuyến.",
+    "zh": "骑电动滑板车穿越帕隆班让，这里是超载卡车的天下。躲开坑洞、沙堆和迎面而来的卡车，火车经过时停车，并让电量撑到终点。10 个阶段的生涯模式、两条路线的自由骑行、每日挑战和 6 款车型。免费，无需账号，可离线游玩。"
+   },
+   "playlists": [
+    "indonesia"
+   ],
+   "developer": {
+    "name": "Achmad Bayhaqy",
+    "url": "https://github.com/bayhaqy"
+   },
+   "source": "https://bayhaqy.my.id/games/sekuterz/",
+   "addedAt": "2027-01-01",
+   "releasedAt": "2027-01-01",
+   "difficulty": 2,
+   "progressKey": null,
+   "totalLevels": null,
+   "history": [
+    {
+     "date": "2027-01-01",
+     "note": "v1 — 10-stage career, free ride on two routes, daily challenge, 6 scooters, local top-10 board, recorded sound and music, graphics settings, gamepad, installable, offline"
+    }
+   ],
+   "image": "assets/shots/sekuterz.png"
+  },
+  {
    "slug": "fishing",
    "title": "AR Fishing",
    "type": "hosted",
