@@ -123,22 +123,22 @@
     "mobile-friendly"
    ],
    "emoji": "🎯",
-   "accent": "#FF8A1F",
-   "previewBg": "linear-gradient(180deg, #a9cfdc 0%, #f5e6c8 48%, #1f6f54 49%, #164f3d 100%)",
+   "accent": "#D9B24C",
+   "previewBg": "linear-gradient(180deg, #b9c9cf 0%, #e4d6b4 48%, #59633a 49%, #2a311c 100%)",
    "description": {
-    "en": "Turn your phone into a tagger and play in the real world. Fight robots that appear around you, or play together with 2 to 10 phones in one place: aim the camera at your friends and shoot. Four roles, three modes, no app or account.",
-    "id": "Ubah HP jadi pistol tag dan main di dunia nyata. Lawan robot yang muncul di sekitarmu, atau main bareng 2 sampai 10 HP di satu tempat: bidik temanmu lewat kamera lalu tembak. Empat peran, tiga mode, tanpa aplikasi dan tanpa akun.",
-    "ja": "スマホがタグ銃になり、現実の世界で遊べます。周りに現れるロボットと戦うか、同じ場所に2～10台で集まり、カメラで友だちを狙って撃とう。4つの役割、3つのモード。アプリもアカウントも不要。",
-    "ru": "Телефон становится бластером для игры в реальном мире. Сражайтесь с роботами вокруг вас или соберитесь в одном месте с 2–10 телефонами: наведите камеру на друзей и стреляйте. Четыре роли, три режима, без приложения и аккаунта.",
-    "hi": "अपने फ़ोन को टैग गन बनाएं और असली दुनिया में खेलें। आसपास दिखने वाले रोबोट से लड़ें, या एक ही जगह 2 से 10 फ़ोन के साथ खेलें: कैमरे से दोस्तों पर निशाना लगाएं और शूट करें। चार रोल, तीन मोड, न ऐप न अकाउंट।",
-    "ar": "حوّل هاتفك إلى مسدس ليزر والعب في العالم الحقيقي. واجه روبوتات تظهر من حولك، أو العبوا معًا بهاتفين إلى 10 هواتف في مكان واحد: وجّه الكاميرا نحو أصدقائك وأطلق. أربعة أدوار وثلاثة أوضاع، بلا تطبيق ولا حساب.",
-    "es": "Convierte tu teléfono en un marcador y juega en el mundo real. Enfréntate a robots que aparecen a tu alrededor o juega con 2 a 10 teléfonos en un mismo lugar: apunta la cámara a tus amigos y dispara. Cuatro roles, tres modos, sin app ni cuenta.",
-    "fr": "Transformez votre téléphone en pistolet de tag et jouez dans le monde réel. Affrontez des robots qui apparaissent autour de vous, ou jouez de 2 à 10 téléphones au même endroit : visez vos amis avec la caméra et tirez. Quatre rôles, trois modes, sans application ni compte.",
-    "ko": "휴대폰이 태그 건이 되어 현실에서 즐기는 게임. 주변에 나타나는 로봇과 싸우거나, 한곳에 2~10대가 모여 카메라로 친구를 겨누고 쏘세요. 네 가지 역할, 세 가지 모드, 앱도 계정도 필요 없습니다.",
-    "pt": "Transforme o celular em um marcador e jogue no mundo real. Enfrente robôs que aparecem ao seu redor ou jogue com 2 a 10 celulares no mesmo lugar: aponte a câmera para os amigos e atire. Quatro funções, três modos, sem app nem conta.",
-    "th": "เปลี่ยนมือถือเป็นปืนแท็กแล้วเล่นในโลกจริง สู้กับหุ่นยนต์ที่โผล่มารอบตัว หรือเล่นด้วยกัน 2 ถึง 10 เครื่องในที่เดียวกัน เล็งกล้องไปที่เพื่อนแล้วยิง มี 4 บทบาท 3 โหมด ไม่ต้องลงแอปหรือสมัครบัญชี",
-    "vi": "Biến điện thoại thành súng tag và chơi ngoài đời thật. Chiến đấu với robot xuất hiện quanh bạn, hoặc chơi cùng nhau với 2 đến 10 điện thoại tại một chỗ: hướng camera vào bạn bè và bắn. Bốn vai trò, ba chế độ, không cần ứng dụng hay tài khoản.",
-    "zh": "把手机变成激光枪，在现实世界里玩。迎战出现在你周围的机器人，或在同一地点用 2 到 10 部手机一起玩：用摄像头瞄准朋友并射击。四种角色、三种模式，无需应用或账号。"
+    "en": "Combat training on your phone. Robots, drones, soldiers, aliens and zombies appear around you, in your own room through the camera or on an Indonesian training ground. Or gather 2 to 10 phones in one place: one team against them, team against team, or everyone for themselves. 14 weapons, 12 levels, no account.",
+    "id": "Latihan tempur di HP kamu. Robot, drone, tentara, alien, dan zombie muncul di sekitarmu, di ruanganmu sendiri lewat kamera atau di lapangan latihan khas Indonesia. Atau kumpulkan 2 sampai 10 HP di satu tempat: satu tim melawan mereka, tim lawan tim, atau semua lawan semua. 14 senjata, 12 level, tanpa akun.",
+    "ja": "スマホで戦闘訓練。ロボット、ドローン、兵士、エイリアン、ゾンビが、カメラ越しの自分の部屋やインドネシアの訓練場に現れます。同じ場所に2～10台で集まれば、協力戦、チーム戦、個人戦も。武器14種、12レベル、アカウント不要。",
+    "ru": "Боевая тренировка в телефоне. Роботы, дроны, солдаты, пришельцы и зомби появляются вокруг вас: в вашей комнате через камеру или на индонезийском полигоне. Или соберите 2–10 телефонов в одном месте: вместе против них, команда на команду или каждый сам за себя. 14 видов оружия, 12 уровней, без аккаунта.",
+    "hi": "आपके फ़ोन पर युद्ध अभ्यास। रोबोट, ड्रोन, सैनिक, एलियन और ज़ॉम्बी आपके आसपास आते हैं, कैमरे से आपके कमरे में या इंडोनेशियाई प्रशिक्षण मैदान में। या एक जगह 2 से 10 फ़ोन जुटाएं: सब मिलकर, टीम बनाम टीम, या हर कोई अपने लिए। 14 हथियार, 12 लेवल, कोई अकाउंट नहीं।",
+    "ar": "تدريب قتالي على هاتفك. تظهر من حولك روبوتات وطائرات مسيّرة وجنود وفضائيون وزومبي، في غرفتك عبر الكاميرا أو في ساحة تدريب إندونيسية. أو اجمعوا من هاتفين إلى 10 هواتف في مكان واحد: فريق واحد ضدهم، أو فريق ضد فريق، أو الكل ضد الكل. 14 سلاحًا و12 مستوى، بلا حساب.",
+    "es": "Entrenamiento de combate en tu teléfono. Robots, drones, soldados, alienígenas y zombis aparecen a tu alrededor, en tu propia habitación con la cámara o en un campo de entrenamiento indonesio. O reúne de 2 a 10 teléfonos en un lugar: todos contra ellos, equipo contra equipo o todos contra todos. 14 armas, 12 niveles, sin cuenta.",
+    "fr": "Entraînement au combat sur votre téléphone. Robots, drones, soldats, extraterrestres et zombies apparaissent autour de vous, dans votre pièce via la caméra ou sur un terrain d'entraînement indonésien. Ou réunissez 2 à 10 téléphones au même endroit : tous contre eux, équipe contre équipe ou chacun pour soi. 14 armes, 12 niveaux, sans compte.",
+    "ko": "휴대폰으로 하는 전투 훈련. 로봇, 드론, 병사, 외계인, 좀비가 카메라 속 내 방이나 인도네시아 훈련장에 나타납니다. 한곳에 2~10대가 모이면 협동전, 팀전, 개인전도 가능합니다. 무기 14종, 레벨 12개, 계정 불필요.",
+    "pt": "Treino de combate no celular. Robôs, drones, soldados, alienígenas e zumbis aparecem ao seu redor, no seu próprio quarto pela câmera ou em um campo de treino indonésio. Ou reúna de 2 a 10 celulares em um lugar: todos contra eles, equipe contra equipe ou cada um por si. 14 armas, 12 níveis, sem conta.",
+    "th": "ฝึกการรบบนมือถือของคุณ หุ่นยนต์ โดรน ทหาร เอเลี่ยน และซอมบี้โผล่มารอบตัว ทั้งในห้องของคุณผ่านกล้องหรือในสนามฝึกแบบอินโดนีเซีย หรือรวม 2 ถึง 10 เครื่องในที่เดียว ร่วมทีมสู้ศัตรู ทีมปะทะทีม หรือต่างคนต่างสู้ มีอาวุธ 14 แบบ 12 ด่าน ไม่ต้องมีบัญชี",
+    "vi": "Huấn luyện chiến đấu trên điện thoại. Robot, drone, lính, người ngoài hành tinh và zombie xuất hiện quanh bạn, ngay trong phòng qua camera hoặc trên thao trường Indonesia. Hoặc tập hợp 2 đến 10 điện thoại tại một chỗ: cùng chống lại chúng, đội đấu đội hoặc đấu tự do. 14 vũ khí, 12 màn, không cần tài khoản.",
+    "zh": "手机上的战斗训练。机器人、无人机、士兵、外星人和僵尸出现在你周围：通过摄像头出现在你的房间，或在印尼风格的训练场。也可以在同一地点用 2 到 10 部手机：组队对抗敌人、团队对战或各自为战。14 种武器，12 个关卡，无需账号。"
    },
    "playlists": [
     "multiplayer"
@@ -147,13 +147,17 @@
     "name": "Achmad Bayhaqy",
     "url": "https://github.com/bayhaqy"
    },
-   "source": "https://github.com/bayhaqy/games/tree/main/shooters",
+   "source": "https://bayhaqy.my.id/games/shooters/",
    "addedAt": "2027-01-01",
    "releasedAt": "2027-01-01",
    "difficulty": 2,
    "progressKey": null,
    "totalLevels": null,
    "history": [
+    {
+     "date": "2027-01-01",
+     "note": "v2 — 5 enemy types, 14 weapons, 12 levels, co-op against virtual enemies, costumes on other players, play area and room measuring, recorded sound and music, graphics settings, installable, offline solo"
+    },
     {
      "date": "2027-01-01",
      "note": "v1 — AR solo (10 levels, endless, daily), rooms for 2-10 phones, 4 roles, EN+ID"

@@ -31,7 +31,7 @@ A browser game portal: original mini-games built with vanilla HTML5 Canvas, plus
 | 5 | 🏗️ [Stack Tower](./stack-tower/) | Hypercasual | 10 | 9 : 16 | Perfect-drop width preservation, rainbow blocks, speed ramp |
 | 6 | 🌈 [Color Switch](./color-switch/) | Reflex | 10 | 9 : 16 | Rotating & moving obstacles, color-switch mechanics |
 | 7 | 🔄 [Gravity Flip](./gravity-flip/) | Hypercasual | 10 | 16 : 9 | **Novel mechanic** — tap to flip gravity, coins, per-level palettes |
-| 8 | 🎯 [Shooters](./shooters/) | AR shooter | 10 | Any | Real-world camera shooter: solo robots, or 2 to 10 phones in one place. Uses the camera on the device only; rooms use PeerJS, the person finder loads from jsDelivr |
+| 8 | 🎯 [Shooters](https://bayhaqy.my.id/games/shooters/) | AR shooter | 12 + endless | Any | Robots, drones, soldiers, aliens and zombies through the camera or on a training ground; 2 to 10 phones in one place. Camera pictures stay on the device; rooms use PeerJS, the person finder loads from jsDelivr |
 
 Each game has:
 - 📈 Progressive difficulty across 5–10 hand-tuned levels
@@ -93,7 +93,7 @@ python3 scripts/validate_games.py
 python3 scripts/build_seo.py      # crawlable list, JSON-LD, llms.txt, sitemap date
 ```
 
-After changing `shooters/`, also run its logic tests: `node scripts/test_shooters.mjs`.
+`shooters/` holds built files only: do not edit them by hand.
 
 | Field | Notes |
 |-------|-------|
@@ -139,7 +139,7 @@ To run locally, serve the **parent** folder of this repo (for example `python -m
 
 ## 📝 License & Attribution
 
-Code is written by **Achmad Bayhaqy** as a personal arcade project. Game concepts (Tetris, Flappy Bird, 2048, Angry Birds, Color Switch, Stack Tower) are inspired by classic titles; **Gravity Flip** is an original mechanic. All implementations of the original games are written from scratch and do not use any copyrighted assets. **Shooters** uses CC0 robot models and open-source libraries; see [`shooters/models/CREDITS.txt`](./shooters/models/CREDITS.txt) and the licence files in `shooters/vendor/`.
+Code is written by **Achmad Bayhaqy** as a personal arcade project. Game concepts (Tetris, Flappy Bird, 2048, Angry Birds, Color Switch, Stack Tower) are inspired by classic titles; **Gravity Flip** is an original mechanic. All implementations of the original games are written from scratch and do not use any copyrighted assets. **Shooters** combines its own models and code (all rights reserved) with CC0, CC BY, BSD, MIT and Apache-licensed material; see its [licence list](https://bayhaqy.my.id/games/shooters/licenses.txt).
 
 External games belong to their developers. This portal only links to them; their preview images and videos are loaded from the developer's or listing page's servers and are not copied into this repository. Developers who want an entry changed or removed can open an issue.
 
