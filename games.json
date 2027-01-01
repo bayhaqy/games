@@ -156,6 +156,10 @@
    "history": [
     {
      "date": "2027-01-01",
+     "note": "v3 — life-size enemies matched to the camera lens and your height, enemy distance setting, laser sight, working sights on all 14 weapons, bodies react to where they are hit, kneeling enemies, visible reloads"
+    },
+    {
+     "date": "2027-01-01",
      "note": "v2 — 5 enemy types, 14 weapons, 12 levels, co-op against virtual enemies, costumes on other players, play area and room measuring, recorded sound and music, graphics settings, installable, offline solo"
     },
     {

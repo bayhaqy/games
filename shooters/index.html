@@ -17,7 +17,7 @@
 <meta name="apple-mobile-web-app-title" content="Shooters">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preload" href="vendor/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style-d49bfe2558.css">
+<link rel="stylesheet" href="style-5cacaed65d.css">
 <script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
 </head>
 <body>
@@ -45,7 +45,8 @@
 <main id="solo" class="screen sheet" hidden>
 <header><button class="quiet" data-go="home" data-t="back" type="button"></button><h2 data-t="solo"></h2><span class="purse"></span></header>
 <div class="cols">
-<section><h3 data-t="role"></h3><div class="roles"></div><h3 data-t="weapons"></h3><button class="armsBtn" data-act="arms" type="button"></button><h3 data-t="area"></h3><div class="areaBox"></div></section>
+<section><h3 data-t="role"></h3><div class="roles"></div><h3 data-t="weapons"></h3><button class="armsBtn" data-act="arms" type="button"></button><h3 data-t="area"></h3><div class="areaBox"></div>
+<h3 data-t="foe_far"></h3><div class="sizeBox"></div></section>
 <section><h3 data-t="level"></h3><div id="levels"></div>
 <h3 data-t="foe"></h3><div class="seg wrap" id="foes"></div><h3 data-t="place"></h3><div class="seg wrap" id="places"></div>
 <h3 data-t="view"></h3><div class="seg" id="viewSeg"><button data-v="cam" data-t="view_cam" type="button"></button><button data-v="court" data-t="view_court" type="button"></button></div>
@@ -111,9 +112,10 @@
 <div id="notice" role="status"></div>
 <div id="centerMsg" role="status"></div>
 <div id="scanBar" hidden><p id="scanText"></p><div class="row"><button data-act="scanstop" data-t="back" type="button"></button><button data-act="undo" data-t="scan_undo" type="button"></button><button class="cta" data-act="mark" data-t="scan_mark" type="button"></button><button id="scanDone" data-act="done" data-t="scan_done" type="button"></button></div></div>
+<div id="lensLine" aria-hidden="true"></div>
 <div id="askPane" hidden><p id="askText"></p></div>
-<div class="side a"><button data-act="pause" id="pauseBtn" data-t="pause" type="button"></button><button data-act="photo" data-t="photo" type="button"></button><button id="scoresBtn" data-t="scores" type="button"></button><button id="talkBtn" data-t="talk" type="button"></button></div>
-<div class="side b"><button id="abilityBtn" type="button"><span></span></button><button data-act="swap" type="button"><span data-t="swap"></span><small id="gunTag"></small></button><button data-act="sights" id="aimBtn" data-t="aim" type="button"></button><button data-act="reload" id="reloadBtn" type="button"><span data-t="reload"></span><b id="ammo"></b></button><button id="fireBtn" data-t="fire" type="button"></button></div>
+<div class="side a"><button data-act="pause" id="pauseBtn" data-t="pause" type="button"></button><button data-act="photo" data-t="photo" type="button"></button><button id="laserBtn" data-t="laser" type="button"></button><button id="scoresBtn" data-t="scores" type="button"></button><button id="talkBtn" data-t="talk" type="button"></button></div>
+<div class="side b"><button id="abilityBtn" type="button"><span></span></button><button data-act="swap" type="button"><span data-t="swap"></span><small id="gunTag"></small></button><button id="aimBtn" data-t="aim" type="button"></button><button data-act="reload" id="reloadBtn" type="button"><span data-t="reload"></span><b id="ammo"></b></button><button id="fireBtn" data-t="fire" type="button"></button></div>
 <div id="scorePane" hidden></div>
 <div id="pausePane" hidden><div class="card"><h2 data-t="pause"></h2><button class="cta" data-act="resume" data-t="resume" type="button"></button><button data-act="quit" data-t="quit" type="button"></button></div></div>
 </div>
@@ -126,6 +128,6 @@
 <div id="sheets" aria-hidden="true"></div>
 <script src="vendor/peerjs.min.js" defer></script>
 <link rel="modulepreload" href="js/lib-a36dd2d09a.js">
-<script type="module" src="js/app-b2178e7b1c.js"></script>
+<script type="module" src="js/app-5914d0242e.js"></script>
 </body>
 </html>
