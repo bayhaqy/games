@@ -1,0 +1,6 @@
+robot.glb   "Robot" (trash-polka)               Polygonal Mind, via github.com/ToxSam/cc0-models-Polygonal-Mind, CC0 1.0
+drone.glb   "SciFi Drone" (crystal-crossroads)  Polygonal Mind, via github.com/ToxSam/cc0-models-Polygonal-Mind, CC0 1.0
+            Both found through github.com/bayhaqy/asset-3d and used unmodified; size and colour are changed while the game runs.
+person-efficientdet-lite0-int8.tflite           EfficientDet-Lite0 (int8), Google / MediaPipe, Apache License 2.0, unmodified
+
+Taggers, court, tags, icon and sounds are made in code for this game.

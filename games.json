@@ -111,6 +111,57 @@
  ],
  "games": [
   {
+   "slug": "shooters",
+   "title": "Shooters",
+   "type": "hosted",
+   "url": "shooters/",
+   "genres": [
+    "shooter",
+    "fps",
+    "action",
+    "multiplayer",
+    "mobile-friendly"
+   ],
+   "emoji": "🎯",
+   "accent": "#FF8A1F",
+   "previewBg": "linear-gradient(180deg, #a9cfdc 0%, #f5e6c8 48%, #1f6f54 49%, #164f3d 100%)",
+   "description": {
+    "en": "Turn your phone into a tagger and play in the real world. Fight robots that appear around you, or play together with 2 to 10 phones in one place: aim the camera at your friends and shoot. Four roles, three modes, no app or account.",
+    "id": "Ubah HP jadi pistol tag dan main di dunia nyata. Lawan robot yang muncul di sekitarmu, atau main bareng 2 sampai 10 HP di satu tempat: bidik temanmu lewat kamera lalu tembak. Empat peran, tiga mode, tanpa aplikasi dan tanpa akun.",
+    "ja": "スマホがタグ銃になり、現実の世界で遊べます。周りに現れるロボットと戦うか、同じ場所に2～10台で集まり、カメラで友だちを狙って撃とう。4つの役割、3つのモード。アプリもアカウントも不要。",
+    "ru": "Телефон становится бластером для игры в реальном мире. Сражайтесь с роботами вокруг вас или соберитесь в одном месте с 2–10 телефонами: наведите камеру на друзей и стреляйте. Четыре роли, три режима, без приложения и аккаунта.",
+    "hi": "अपने फ़ोन को टैग गन बनाएं और असली दुनिया में खेलें। आसपास दिखने वाले रोबोट से लड़ें, या एक ही जगह 2 से 10 फ़ोन के साथ खेलें: कैमरे से दोस्तों पर निशाना लगाएं और शूट करें। चार रोल, तीन मोड, न ऐप न अकाउंट।",
+    "ar": "حوّل هاتفك إلى مسدس ليزر والعب في العالم الحقيقي. واجه روبوتات تظهر من حولك، أو العبوا معًا بهاتفين إلى 10 هواتف في مكان واحد: وجّه الكاميرا نحو أصدقائك وأطلق. أربعة أدوار وثلاثة أوضاع، بلا تطبيق ولا حساب.",
+    "es": "Convierte tu teléfono en un marcador y juega en el mundo real. Enfréntate a robots que aparecen a tu alrededor o juega con 2 a 10 teléfonos en un mismo lugar: apunta la cámara a tus amigos y dispara. Cuatro roles, tres modos, sin app ni cuenta.",
+    "fr": "Transformez votre téléphone en pistolet de tag et jouez dans le monde réel. Affrontez des robots qui apparaissent autour de vous, ou jouez de 2 à 10 téléphones au même endroit : visez vos amis avec la caméra et tirez. Quatre rôles, trois modes, sans application ni compte.",
+    "ko": "휴대폰이 태그 건이 되어 현실에서 즐기는 게임. 주변에 나타나는 로봇과 싸우거나, 한곳에 2~10대가 모여 카메라로 친구를 겨누고 쏘세요. 네 가지 역할, 세 가지 모드, 앱도 계정도 필요 없습니다.",
+    "pt": "Transforme o celular em um marcador e jogue no mundo real. Enfrente robôs que aparecem ao seu redor ou jogue com 2 a 10 celulares no mesmo lugar: aponte a câmera para os amigos e atire. Quatro funções, três modos, sem app nem conta.",
+    "th": "เปลี่ยนมือถือเป็นปืนแท็กแล้วเล่นในโลกจริง สู้กับหุ่นยนต์ที่โผล่มารอบตัว หรือเล่นด้วยกัน 2 ถึง 10 เครื่องในที่เดียวกัน เล็งกล้องไปที่เพื่อนแล้วยิง มี 4 บทบาท 3 โหมด ไม่ต้องลงแอปหรือสมัครบัญชี",
+    "vi": "Biến điện thoại thành súng tag và chơi ngoài đời thật. Chiến đấu với robot xuất hiện quanh bạn, hoặc chơi cùng nhau với 2 đến 10 điện thoại tại một chỗ: hướng camera vào bạn bè và bắn. Bốn vai trò, ba chế độ, không cần ứng dụng hay tài khoản.",
+    "zh": "把手机变成激光枪，在现实世界里玩。迎战出现在你周围的机器人，或在同一地点用 2 到 10 部手机一起玩：用摄像头瞄准朋友并射击。四种角色、三种模式，无需应用或账号。"
+   },
+   "playlists": [
+    "multiplayer"
+   ],
+   "developer": {
+    "name": "Achmad Bayhaqy",
+    "url": "https://github.com/bayhaqy"
+   },
+   "source": "https://github.com/bayhaqy/games/tree/main/shooters",
+   "addedAt": "2027-01-01",
+   "releasedAt": "2027-01-01",
+   "difficulty": 2,
+   "progressKey": null,
+   "totalLevels": null,
+   "history": [
+    {
+     "date": "2027-01-01",
+     "note": "v1 — AR solo (10 levels, endless, daily), rooms for 2-10 phones, 4 roles, EN+ID"
+    }
+   ],
+   "image": "assets/shots/shooters.png"
+  },
+  {
    "slug": "fishing",
    "title": "AR Fishing",
    "type": "hosted",

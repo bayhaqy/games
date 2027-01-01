@@ -4,6 +4,7 @@
 
 ## Games
 
+- [Shooters](https://bayhaqy.my.id/games/shooters/): Turn your phone into a tagger and play in the real world. Fight robots that appear around you, or play together with 2 to 10 phones in one place: aim the camera at your friends and shoot. Four roles, three modes, no app or account. By Achmad Bayhaqy.
 - [AR Fishing](https://bayhaqy.my.id/games/fishing/): Point your phone camera at real water, tap to mark the spot, then cast, wait for a bite, strike, and reel in the fish before the line snaps. Upgrade your rod, reel, and line to land bigger catches. By Achmad Bayhaqy.
 - [Angry Birds](https://bayhaqy.my.id/games/angry-birds/): Drag the slingshot, launch birds, pop all the pigs. 5 levels with wood and stone obstacles. By Achmad Bayhaqy.
 - [Tetris](https://bayhaqy.my.id/games/tetris/): The timeless classic. 10 levels with varied objectives — clear lines, score points, survive, or chase Tetrises. By Achmad Bayhaqy.
