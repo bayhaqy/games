@@ -126,9 +126,9 @@
    "accent": "#D9B24C",
    "previewBg": "linear-gradient(180deg, #b9c9cf 0%, #e4d6b4 48%, #59633a 49%, #2a311c 100%)",
    "description": {
-    "en": "Combat training on your phone. Robots, drones, soldiers, aliens and zombies appear around you, in your own room through the camera or on an Indonesian training ground. Or gather 2 to 10 phones in one place: one team against them, team against team, or everyone for themselves. 14 weapons, 12 levels, no account.",
-    "id": "Latihan tempur di HP kamu. Robot, drone, tentara, alien, dan zombie muncul di sekitarmu, di ruanganmu sendiri lewat kamera atau di lapangan latihan khas Indonesia. Atau kumpulkan 2 sampai 10 HP di satu tempat: satu tim melawan mereka, tim lawan tim, atau semua lawan semua. 14 senjata, 12 level, tanpa akun.",
-    "ja": "スマホで戦闘訓練。ロボット、ドローン、兵士、エイリアン、ゾンビが、カメラ越しの自分の部屋やインドネシアの訓練場に現れます。同じ場所に2～10台で集まれば、協力戦、チーム戦、個人戦も。武器14種、12レベル、アカウント不要。",
+    "en": "A 3D battlefield on your phone: walk with a joystick, take cover behind walls and sandbags, and fight soldiers, robots, drones, aliens and zombies in six places, from a dead city to a container port. Or let them appear in your own room through the camera, or gather 2 to 10 phones in one place. 14 weapons, 12 missions, no account.",
+    "id": "Medan tempur 3D di HP kamu: jalan dengan joystick, berlindung di balik tembok dan karung pasir, lalu lawan tentara, robot, drone, alien, dan zombie di enam lokasi, dari kota mati sampai pelabuhan peti kemas. Atau munculkan mereka di ruanganmu lewat kamera, atau kumpulkan 2 sampai 10 HP di satu tempat. 14 senjata, 12 misi, tanpa akun.",
+    "ja": "スマホで楽しむ3D戦場。ジョイスティックで歩き、壁や土のうに隠れながら、廃墟の街やコンテナ港など6つの場所で兵士、ロボット、ドローン、エイリアン、ゾンビと戦います。カメラ越しに自分の部屋へ出現させることも、同じ場所に2～10台で集まることも可能。武器14種、12ミッション、アカウント不要。",
     "ru": "Боевая тренировка в телефоне. Роботы, дроны, солдаты, пришельцы и зомби появляются вокруг вас: в вашей комнате через камеру или на индонезийском полигоне. Или соберите 2–10 телефонов в одном месте: вместе против них, команда на команду или каждый сам за себя. 14 видов оружия, 12 уровней, без аккаунта.",
     "hi": "आपके फ़ोन पर युद्ध अभ्यास। रोबोट, ड्रोन, सैनिक, एलियन और ज़ॉम्बी आपके आसपास आते हैं, कैमरे से आपके कमरे में या इंडोनेशियाई प्रशिक्षण मैदान में। या एक जगह 2 से 10 फ़ोन जुटाएं: सब मिलकर, टीम बनाम टीम, या हर कोई अपने लिए। 14 हथियार, 12 लेवल, कोई अकाउंट नहीं।",
     "ar": "تدريب قتالي على هاتفك. تظهر من حولك روبوتات وطائرات مسيّرة وجنود وفضائيون وزومبي، في غرفتك عبر الكاميرا أو في ساحة تدريب إندونيسية. أو اجمعوا من هاتفين إلى 10 هواتف في مكان واحد: فريق واحد ضدهم، أو فريق ضد فريق، أو الكل ضد الكل. 14 سلاحًا و12 مستوى، بلا حساب.",
@@ -154,6 +154,10 @@
    "progressKey": null,
    "totalLevels": null,
    "history": [
+    {
+     "date": "2027-01-02",
+     "note": "v4 — walkable 3D battlefield with solid cover, new dead city and container port, all places rebuilt with scanned materials, new soldiers, robots, zombies, aliens and drones that hide and flank, physical falls, new weapons, lobby, mission cards, heads-up display and result screen"
+    },
     {
      "date": "2027-01-01",
      "note": "v3 — life-size enemies matched to the camera lens and your height, enemy distance setting, laser sight, working sights on all 14 weapons, bodies react to where they are hit, kneeling enemies, visible reloads"

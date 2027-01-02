@@ -31,7 +31,7 @@ A browser game portal: original mini-games built with vanilla HTML5 Canvas, plus
 | 5 | 🏗️ [Stack Tower](./stack-tower/) | Hypercasual | 10 | 9 : 16 | Perfect-drop width preservation, rainbow blocks, speed ramp |
 | 6 | 🌈 [Color Switch](./color-switch/) | Reflex | 10 | 9 : 16 | Rotating & moving obstacles, color-switch mechanics |
 | 7 | 🔄 [Gravity Flip](./gravity-flip/) | Hypercasual | 10 | 16 : 9 | **Novel mechanic** — tap to flip gravity, coins, per-level palettes |
-| 8 | 🎯 [Shooters](https://bayhaqy.my.id/games/shooters/) | AR shooter | 12 + endless | Any | Robots, drones, soldiers, aliens and zombies through the camera or on a training ground; 2 to 10 phones in one place. Camera pictures stay on the device; rooms use PeerJS, the person finder loads from jsDelivr |
+| 8 | 🎯 [Shooters](https://bayhaqy.my.id/games/shooters/) | 3D and AR shooter | 12 + endless | Any | Robots, drones, soldiers, aliens and zombies on a walkable 3D battlefield (six places) or through the camera; 2 to 10 phones in one place. Camera pictures stay on the device; rooms use PeerJS, the person finder loads from jsDelivr |
 | 9 | 🛴 [Sekuterz](https://bayhaqy.my.id/games/sekuterz/) | 3D racing | 9 stages | Any | Electric scooter on Parung Panjang and Bundaran HI, 1:1 from OpenStreetMap; 5 riders, tilt steering, gamepad, installable. Asset credits in `sekuterz/CREDITS.txt`; game code and design all rights reserved |
 
 Each game has:

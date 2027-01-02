@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="theme-color" content="#23291a">
-<title>Shooters: AR shooter · Bayhaqy Games</title>
-<meta name="description" content="Combat training on your phone: robots, drones, soldiers, aliens and zombies appear around you, or team up with friends in one place. 14 weapons, real camera or Indonesian training ground. No account.">
+<meta name="theme-color" content="#1b1f16">
+<title>Shooters: 3D battlefield and AR shooter · Bayhaqy Games</title>
+<meta name="description" content="A free shooter in your browser: walk and take cover on a 3D battlefield, or see enemies around you through the camera. 12 missions, 14 weapons, and matches with up to 10 friends in one place. No account.">
 <link rel="canonical" href="https://bayhaqy.my.id/games/shooters/">
-<meta property="og:title" content="Shooters: AR shooter">
-<meta property="og:description" content="Play solo against five kinds of enemies or with up to 10 friends in one place.">
+<meta property="og:title" content="Shooters: 3D battlefield and AR shooter">
+<meta property="og:description" content="12 missions against five kinds of enemies, on a 3D battlefield or through your camera. Or play with up to 10 friends in one place.">
 <meta property="og:image" content="https://bayhaqy.my.id/games/assets/shots/shooters.png">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/180.png">
@@ -17,117 +17,114 @@
 <meta name="apple-mobile-web-app-title" content="Shooters">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preload" href="vendor/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style-5cacaed65d.css">
-<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+<link rel="stylesheet" href="style-b58a9a2f78.css">
 </head>
 <body>
 <video id="cam" playsinline muted autoplay hidden></video>
 <canvas id="gl" aria-hidden="true"></canvas>
 <main id="home" class="screen">
 <div class="mast">
-<a class="quiet" href="../" data-t="all_games"></a>
-<div class="row"><button class="quiet" id="installBtn" data-t="install" type="button" hidden></button><button class="quiet" id="langBtn" type="button"></button><button class="quiet" data-go="settings" data-t="settings" type="button"></button></div>
+<div class="me"><span id="meRole" class="badge"></span><div><label class="callsign"><input id="nick2" maxlength="14" autocomplete="nickname" spellcheck="false" data-l="your_name" data-p="your_name"><i data-i="pen"></i></label>
+<p><span id="meRoleName"></span><span class="purse"></span><span class="starsum"><i data-i="star"></i><span id="meStars"></span></span></p></div></div>
+<div class="hometools"><button class="quiet" id="langBtn" type="button"></button><button class="quiet" id="installBtn" data-l="install" type="button" hidden><i data-i="install"></i><span data-t="install"></span></button><button class="quiet" data-go="settings" data-l="settings" type="button"><i data-i="gear"></i><span data-t="settings"></span></button></div>
 </div>
-<div class="hero">
-<h1 aria-label="Shooters">Sh<span class="ring"></span>oters</h1>
-<p class="lead" data-t="tagline"></p>
-<label class="callsign"><span data-t="your_name"></span><input id="nick2" maxlength="14" autocomplete="nickname" spellcheck="false"></label>
-<div class="mainbtns">
-<button class="big go" data-go="solo" type="button"><b data-t="solo"></b><span data-t="solo_s"></span></button>
-<button class="big" data-go="multi" type="button"><b data-t="multi"></b><span data-t="multi_s"></span></button>
-</div>
-<div class="links">
-<button data-act="daily" data-t="daily" type="button"></button><button data-act="arms" data-t="weapons" type="button"></button><button data-go="shop" data-t="shop" type="button"></button>
-<button data-go="tags" data-t="tags" type="button"></button><button data-go="how" data-t="how" type="button"></button><button data-go="credits" data-t="credits" type="button"></button>
-</div>
+<div class="title"><h1 aria-label="Shooters">Sh<span class="ring"></span>oters</h1><p data-t="tagline"></p></div>
+<div class="homedeck">
+<div class="start"><div class="seg" role="group" data-l="view"><button data-v="court" type="button"><i data-i="walk"></i><span data-t="view_court"></span></button><button data-v="cam" type="button"><i data-i="cam"></i><span data-t="view_cam"></span></button></div>
+<button class="cta" id="playNow" data-act="next" type="button"><i data-i="play"></i><b data-t="play_now"></b><span><span id="playName"></span><small id="playWhere"></small></span></button></div>
+<nav class="dock"><button data-go="solo" type="button"><i data-i="map"></i><span data-t="missions"></span></button><button data-go="multi" type="button"><i data-i="team"></i><span data-t="multi"></span></button><button data-act="arms" type="button"><i data-i="rifle"></i><span data-t="arsenal"></span></button><button data-go="shop" type="button"><i data-i="up"></i><span data-t="shop"></span></button><button data-act="daily" type="button"><i data-i="daily"></i><span data-t="daily"></span></button></nav>
+<div class="links"><button data-go="how" data-t="how" type="button"></button><button data-go="tags" data-t="tags" type="button"></button><button data-go="credits" data-t="credits" type="button"></button><a href="../" data-t="all_games"></a></div>
 </div>
 </main>
 <main id="solo" class="screen sheet" hidden>
-<header><button class="quiet" data-go="home" data-t="back" type="button"></button><h2 data-t="solo"></h2><span class="purse"></span></header>
-<div class="cols">
-<section><h3 data-t="role"></h3><div class="roles"></div><h3 data-t="weapons"></h3><button class="armsBtn" data-act="arms" type="button"></button><h3 data-t="area"></h3><div class="areaBox"></div>
-<h3 data-t="foe_far"></h3><div class="sizeBox"></div></section>
-<section><h3 data-t="level"></h3><div id="levels"></div>
-<h3 data-t="foe"></h3><div class="seg wrap" id="foes"></div><h3 data-t="place"></h3><div class="seg wrap" id="places"></div>
-<h3 data-t="view"></h3><div class="seg" id="viewSeg"><button data-v="cam" data-t="view_cam" type="button"></button><button data-v="court" data-t="view_court" type="button"></button></div>
-<h3 data-t="board"></h3><ol id="board"></ol><p class="note" data-t="board_s"></p></section>
-</div>
-<footer><button class="cta" id="soloGo" data-t="play" type="button"></button></footer>
+<header><button class="quiet back" data-go="home" data-l="back" type="button"><i data-i="back"></i></button><h2 data-t="solo"></h2><div class="tabs" role="tablist" data-tabs="solo"><button role="tab" data-tab="list" data-t="missions" aria-selected="true" type="button"></button><button role="tab" data-tab="kit" data-t="loadout" aria-selected="false" type="button"></button><button role="tab" data-tab="opts" data-t="options" aria-selected="false" type="button"></button><button role="tab" data-tab="best" data-t="records" aria-selected="false" type="button"></button></div><span class="purse"></span></header>
+<div class="pane briefing" data-pane="solo-list"><div id="viewSeg" role="group" data-l="view"><button data-v="court" type="button"><i data-i="walk"></i><b data-t="view_court"></b><small data-t="view_court_s"></small></button><button data-v="cam" type="button"><i data-i="cam"></i><b data-t="view_cam"></b><small data-t="view_cam_s"></small></button></div><div id="levels"></div></div>
+<div class="pane cols" data-pane="solo-kit" hidden><section><h3 data-t="role"></h3><div class="roles"></div></section><section><h3 data-t="weapons"></h3><button class="armsBtn" data-act="arms" type="button"></button><p class="note" data-t="coins_how"></p></section></div>
+<div class="pane cols" data-pane="solo-opts" hidden><section><h3 data-t="foe"></h3><div class="seg wrap" id="foes"></div><h3 data-t="place"></h3><div class="seg wrap" id="places"></div><p class="note" data-t="auto_note"></p></section>
+<section data-only="cam"><h3 data-t="area"></h3><div class="areaBox"></div><h3 data-t="foe_far"></h3><div class="sizeBox"></div></section><section data-only="court"><h3 data-t="court_t"></h3><p class="note" data-t="court_note"></p></section></div>
+<div class="pane cols one" data-pane="solo-best" hidden><section><ol id="board"></ol><p class="note" data-t="board_s"></p></section></div>
+<footer><div id="soloSum" role="status"></div><button class="cta" id="soloGo" data-t="play" type="button"></button></footer>
 </main>
 <main id="multi" class="screen sheet" hidden>
-<header><button class="quiet" data-go="home" data-t="back" type="button"></button><h2 data-t="multi"></h2><span></span></header>
-<div class="cols">
+<header><button class="quiet back" data-go="home" data-l="back" type="button"><i data-i="back"></i></button><h2 data-t="multi"></h2><div class="tabs" role="tablist" data-tabs="multi"><button role="tab" data-tab="join" data-t="join" aria-selected="true" type="button"></button><button role="tab" data-tab="make" data-t="create" aria-selected="false" type="button"></button></div><span></span></header>
+<div class="cols split">
+<section><label class="field"><span data-t="name"></span><input id="nick" maxlength="14" autocomplete="nickname" spellcheck="false"></label>
+<h3 data-t="role"></h3><div class="roles slim"></div><button class="armsBtn" data-act="arms" type="button"></button></section>
 <section>
-<label class="field"><span data-t="name"></span><input id="nick" maxlength="14" autocomplete="nickname" spellcheck="false"></label>
-<h3 data-t="role"></h3><div class="roles"></div><h3 data-t="weapons"></h3><button class="armsBtn" data-act="arms" type="button"></button>
-</section>
-<section>
-<form class="card" id="joinForm"><h3 data-t="join"></h3><div class="row"><input id="joinCode" maxlength="6" autocapitalize="characters" autocomplete="off" spellcheck="false" aria-label="code"><button class="cta" data-t="join"></button></div></form>
-<div class="card"><h3 data-t="create"></h3>
-<label class="field"><span data-t="mode"></span><select id="mode"><option value="coop" data-t="coop"></option><option value="ffa" data-t="ffa"></option><option value="team" data-t="team"></option><option value="elim" data-t="elim"></option></select></label>
-<div id="coopBox"><label class="field"><span data-t="foe"></span><select id="coopFoe"><option value="mixed" data-t="f_mixed"></option><option value="robots" data-t="f_robots"></option><option value="drones" data-t="f_drones"></option><option value="soldiers" data-t="f_soldiers"></option><option value="aliens" data-t="f_aliens"></option><option value="zombies" data-t="f_zombies"></option></select></label>
-<label class="field"><span data-t="waves"></span><select id="coopWaves"><option>4</option><option selected>6</option><option>10</option><option>15</option></select></label></div>
-<h3 data-t="area"></h3><div class="areaBox"></div>
-<label class="field"><span data-t="marker"></span><select id="marker"><option value="tag" data-t="m_tag"></option><option value="color" data-t="m_color"></option><option value="none" data-t="m_none"></option></select></label>
+<div data-pane="multi-join"><form id="joinForm"><label class="field"><span data-t="code"></span><input id="joinCode" maxlength="6" autocapitalize="characters" autocomplete="off" spellcheck="false"></label><button class="cta" data-t="join"></button></form><p class="note" data-t="join_s"></p><p class="note" data-t="net_note"></p></div>
+<div data-pane="multi-make" hidden>
+<h3 data-t="mode"></h3><div id="modes" role="group" data-l="mode"></div><select id="mode" hidden><option value="coop"></option><option value="ffa"></option><option value="team"></option><option value="elim"></option></select>
+<div id="coopBox" class="pair"><label class="field"><span data-t="foe"></span><select id="coopFoe"><option value="mixed" data-t="f_mixed"></option><option value="robots" data-t="f_robots"></option><option value="drones" data-t="f_drones"></option><option value="soldiers" data-t="f_soldiers"></option><option value="aliens" data-t="f_aliens"></option><option value="zombies" data-t="f_zombies"></option></select></label>
+<label class="field"><span data-t="waves_n"></span><select id="coopWaves"><option>4</option><option selected>6</option><option>10</option><option>15</option></select></label></div>
+<div class="pair"><label class="field"><span data-t="marker"></span><select id="marker"><option value="tag" data-t="m_tag"></option><option value="color" data-t="m_color"></option><option value="none" data-t="m_none"></option></select></label>
+<label class="field"><span data-t="minutes_n"></span><select id="minutes"><option>3</option><option selected>5</option><option>8</option><option>12</option></select></label></div>
 <p class="note" id="markerNote"></p>
-<label class="field"><span data-t="minutes"></span><select id="minutes"><option>3</option><option selected>5</option><option>8</option><option>12</option></select></label>
+<h3 data-t="area"></h3><div class="areaBox"></div>
 <button class="cta" id="createGo" data-t="create" type="button"></button></div>
-<p class="note" data-t="net_note"></p>
 </section>
 </div>
 </main>
 <main id="lobby" class="screen sheet" hidden>
-<header><button class="quiet" data-act="leave" data-t="leave" type="button"></button><h2 id="lobbyCode"></h2><button class="quiet" data-act="share" data-t="share" type="button"></button></header>
-<div class="cols">
-<section><div class="invite"><div id="qr"></div><p data-t="scan"></p></div>
-<div class="card wear"><div id="wearPic"></div><div><b id="wearText"></b><p class="note" id="wearNote"></p><button data-act="test" data-t="test_aim" type="button"></button></div></div></section>
-<section><p id="lobbyInfo"></p><ul id="roster"></ul><div class="roles slim"></div><button class="armsBtn" data-act="arms" type="button"></button></section>
+<header><button class="quiet" data-act="leave" type="button"><i data-i="back"></i><span data-t="leave"></span></button><h2 data-t="room"></h2><button class="quiet" data-act="share" type="button"><i data-i="share"></i><span data-t="share"></span></button></header>
+<div class="cols split">
+<section><div class="invite"><div id="qr"></div><div><p class="note" data-t="code"></p><b id="lobbyCode"></b><p class="note" data-t="scan"></p></div></div>
+<div class="wear"><div id="wearPic"></div><div><b id="wearText"></b><p class="note" id="wearNote"></p><button data-act="test" type="button"><i data-i="recon"></i><span data-t="test_aim"></span></button></div></div></section>
+<section><dl id="lobbyInfo"></dl><ul id="roster"></ul><h3 data-t="role"></h3><div class="roles slim"></div><button class="armsBtn" data-act="arms" type="button"></button></section>
 </div>
 <footer><p id="lobbyWhy" role="status"></p><button class="cta" id="matchGo" data-t="start_match" type="button"></button></footer>
 </main>
 <main id="arms" class="screen sheet" hidden>
-<header><button class="quiet" data-act="armsback" data-t="back" type="button"></button><h2 data-t="weapons"></h2><span class="purse"></span></header>
-<div class="cols armoury">
-<section><canvas id="gunView" width="900" height="420" aria-hidden="true"></canvas><div class="gunHead"><div><h2 id="gunName"></h2><p id="gunClass"></p></div><button class="cta" id="gunTake" type="button"></button></div><div id="gunStats"></div><p class="note" id="gunNote"></p></section>
+<header><button class="quiet back" data-act="armsback" data-l="back" type="button"><i data-i="back"></i></button><h2 data-t="arsenal"></h2><span class="purse"></span></header>
+<div class="armoury">
+<section class="stage"><canvas id="gunView" width="900" height="420" aria-hidden="true"></canvas><div class="gunHead"><h2 id="gunName"></h2><p id="gunClass"></p></div><p class="turnHint" data-t="turn_hint"></p></section>
+<section class="spec"><p id="gunVs" class="note"></p><div id="gunStats"></div><p class="note" id="gunNote"></p><button class="cta" id="gunTake" type="button"></button></section>
 <section id="gunRack"></section>
 </div>
 </main>
 <main id="result" class="screen sheet" hidden>
-<header><span></span><h2 id="resTitle"></h2><span class="purse"></span></header>
-<div class="cols"><section><div id="resStars"></div><dl id="resStats"></dl></section>
-<section><table id="resTable"></table><div id="resPhotos" hidden><h3 data-t="photos"></h3><p class="note" data-t="photos_s"></p><div class="shots"></div></div></section></div>
-<footer id="resBtns"></footer>
+<div id="resPic" aria-hidden="true"></div>
+<div class="after">
+<section class="verdict"><p id="resWhat"></p><h2 id="resTitle"></h2><div id="resStars"></div><p id="resScore"></p><p id="resBest" data-t="new_best" hidden></p></section>
+<section><dl id="resStats"></dl><table id="resTable" hidden></table><div id="resPhotos" hidden><h3 data-t="photos"></h3><p class="note" data-t="photos_s"></p><div class="shots"></div></div></section>
+</div>
+<footer><span class="purse"></span><div id="resBtns"></div></footer>
 </main>
 <div id="hud" hidden>
 <div id="touch"></div>
-<div id="scope" hidden></div>
-<div id="hurt"></div><div id="hurtDir" aria-hidden="true"></div><div id="shieldFx" hidden></div>
-<div id="cross" aria-hidden="true"><i></i><i></i><i></i><i></i><u id="hitmark"></u></div>
-<div id="who" role="status"></div>
+<div id="scope" hidden><svg viewBox="-100 -100 200 200" aria-hidden="true"><path class="post" d="M-98-1.100h52v2.200h-52zM46-1.100h52v2.200H46zM-1.100 46h2.200v52h-2.200z"/><path class="hair" d="M-46 0H-4M4 0H46M0-98V-4M0 4V46"/><path class="hair" d="M-36-2.500v5M-27-1.700v3.400M-18-2.500v5M-9-1.700v3.400M9-1.700v3.400M18-2.500v5M27-1.700v3.400M36-2.500v5M-1.700 9h3.400M-3.500 18h7M-1.700 27h3.400M-3.500 36h7"/><circle r="1.100"/></svg></div>
+<div id="low"></div><div id="hurt"></div><div id="shieldFx" hidden></div><div id="hurtDir" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <div id="arrows" aria-hidden="true"></div>
-<div class="tl"><div class="bar"><i id="hpFill"></i><b id="hpText"></b></div><span id="soloScore"></span></div>
-<div class="tc"><b id="clock"></b><span id="goal"></span></div>
-<div class="tr"><canvas id="radar" width="176" height="176" aria-hidden="true"></canvas></div>
+<div id="cross" aria-hidden="true"><i></i><i></i><i></i><i></i><em></em><u id="hitmark"></u><s></s></div>
+<div id="gain" aria-hidden="true"><b></b><span></span></div>
+<div id="who" role="status"></div>
+<canvas id="radar" width="96" height="96" aria-hidden="true"></canvas>
+<div class="tl"><b id="soloScore"></b><span id="chain" hidden><b id="chainN"></b><i></i></span></div>
+<div class="tc"><canvas id="compass" width="260" height="31" aria-hidden="true"></canvas><div><b id="clock"></b><span id="goal"></span></div></div>
 <div id="feed" aria-live="polite"></div>
 <div id="notice" role="status"></div>
 <div id="centerMsg" role="status"></div>
 <div id="scanBar" hidden><p id="scanText"></p><div class="row"><button data-act="scanstop" data-t="back" type="button"></button><button data-act="undo" data-t="scan_undo" type="button"></button><button class="cta" data-act="mark" data-t="scan_mark" type="button"></button><button id="scanDone" data-act="done" data-t="scan_done" type="button"></button></div></div>
 <div id="lensLine" aria-hidden="true"></div>
 <div id="askPane" hidden><p id="askText"></p></div>
-<div class="side a"><button data-act="pause" id="pauseBtn" data-t="pause" type="button"></button><button data-act="photo" data-t="photo" type="button"></button><button id="laserBtn" data-t="laser" type="button"></button><button id="scoresBtn" data-t="scores" type="button"></button><button id="talkBtn" data-t="talk" type="button"></button></div>
-<div class="side b"><button id="abilityBtn" type="button"><span></span></button><button data-act="swap" type="button"><span data-t="swap"></span><small id="gunTag"></small></button><button id="aimBtn" data-t="aim" type="button"></button><button data-act="reload" id="reloadBtn" type="button"><span data-t="reload"></span><b id="ammo"></b></button><button id="fireBtn" data-t="fire" type="button"></button></div>
+<div id="stick" aria-hidden="true"><i></i></div>
+<div class="tools"><button id="pauseBtn" data-i="pause" data-l="pause" type="button"></button><button id="photoBtn" data-i="photo" data-l="photo" type="button"></button><button id="laserBtn" data-i="laser" data-l="laser" type="button"></button><button id="scoresBtn" data-i="scores" data-l="scores" type="button"></button><button id="talkBtn" data-i="talk" data-l="talk" type="button"></button></div>
+<div class="status"><button id="gunPlate" data-l="swap" type="button"><span id="gunPic"></span><span class="n"><b id="ammo"></b><small id="magSize"></small></span><small id="gunTag"></small><i></i></button><div id="vital" data-i="health"><div><i></i><i></i></div><b id="hpText"></b></div></div>
+<div class="deck"><button id="abilityBtn" type="button"></button><button id="swapBtn" data-i="swap" data-l="swap" type="button"></button><button id="aimBtn" data-i="aim" data-l="aim" type="button"></button><button id="crouchBtn" data-i="crouch" data-l="crouch" type="button"></button><button id="reloadBtn" data-i="reload" data-l="reload" type="button"></button><button id="fireBtn" data-i="fire" data-l="fire" type="button"></button></div>
+<button id="fire2Btn" data-i="fire" data-l="fire" type="button"></button>
+<div id="brief" hidden><p id="briefPlace"></p><h2 id="briefTitle"></h2><p id="briefGoal"></p><b id="briefCount"></b></div>
+<div id="final" role="status" hidden><h2></h2><p></p></div>
 <div id="scorePane" hidden></div>
-<div id="pausePane" hidden><div class="card"><h2 data-t="pause"></h2><button class="cta" data-act="resume" data-t="resume" type="button"></button><button data-act="quit" data-t="quit" type="button"></button></div></div>
+<div id="pausePane" hidden><div><h2 data-t="pause"></h2><p id="pauseInfo"></p><button class="go" data-act="resume" data-t="resume" type="button"></button><button data-act="restart" id="restartBtn" data-t="restart" type="button"></button><button data-go="settings" data-t="settings" type="button"></button><button data-act="quit" data-t="quit" type="button"></button></div></div>
 </div>
 <dialog id="dlg"><div class="body"></div><form method="dialog"><button class="cta" data-t="close"></button></form></dialog>
-<dialog id="safety"><h2 data-t="safe_t"></h2><ul><li id="safeOut" data-t="safe_1"></li><li id="safeIn" data-t="safe_in"></li><li data-t="safe_2"></li><li data-t="safe_3"></li><li data-t="safe_4"></li></ul><p class="note" data-t="safe_p"></p><form method="dialog"><button class="cta" value="ok" data-t="safe_ok"></button><button class="quiet" value="no" data-t="back"></button></form></dialog>
-<div id="boot"><span data-t="loading"></span><div><i id="bootBar"></i></div></div>
+<dialog id="safety"><div class="body"><h2 data-t="safe_t"></h2><ul><li id="safeOut" data-t="safe_1"></li><li id="safeIn" data-t="safe_in"></li><li data-t="safe_2"></li><li data-t="safe_3"></li><li data-t="safe_4"></li></ul><p class="note" data-t="safe_p"></p></div><form method="dialog"><button class="quiet" value="no" data-t="back"></button><button class="cta" autofocus value="ok" data-t="safe_ok"></button></form></dialog>
+<div id="boot" role="status"><div id="bootPic" aria-hidden="true"></div><div class="brand" aria-hidden="true">Sh<span class="ring"></span>oters</div><div class="going"><b id="bootName"></b><span id="bootPlace"></span></div><p id="bootTip"></p><div class="line"><i id="bootBar"></i></div><span data-t="loading"></span></div>
 <pre id="stats" hidden></pre>
 <div id="bigTag" hidden></div>
 <div id="toast" role="status"></div>
 <div id="sheets" aria-hidden="true"></div>
 <script src="vendor/peerjs.min.js" defer></script>
 <link rel="modulepreload" href="js/lib-a36dd2d09a.js">
-<script type="module" src="js/app-5914d0242e.js"></script>
+<script type="module" src="js/app-35d640a297.js"></script>
 </body>
 </html>
