@@ -11,11 +11,12 @@ MODEL 3D
   digabung, disederhanakan (LOD), dikompres (Meshopt, WebP). Basis tubuh: MakeHuman / MPFB2 (CC0).
   Sebagian gerak: data dari mocap.cs.cmu.edu (CMU Graphics Lab Motion Capture Database,
   dibuat dengan dana NSF EIA-0196217).
-- Becak oleh PandhuWibowo, https://github.com/PandhuWibowo/asia-3d-assets - CC BY 4.0
+- Bus kota, pisang, kelapa, mangga, bambu, trembesi, rumput oleh PandhuWibowo, https://github.com/PandhuWibowo/asia-3d-assets - CC BY 4.0
   https://creativecommons.org/licenses/by/4.0/ Perubahan: disederhanakan, digabung, dikompres.
 
 TEKSTUR DAN HDRI
-- Poly Haven, https://polyhaven.com - CC0 1.0. HDRI langit: Evening Road 01 (Pure Sky). Dikecilkan, sebagian digabung.
+- Poly Haven, https://polyhaven.com - CC0 1.0. HDRI langit: Kloofendal 48d Partly Cloudy (Pure Sky),
+  Sunflowers (Pure Sky). Tekstur tanah, aspal, genteng, seng, bata, beton: dikecilkan, diwarnai ulang, digabung.
 
 MUSIK
 - "No Frills Cumbia", "Notanico Merengue", "Quasi Motion" Kevin MacLeod (incompetech.com)
@@ -26,8 +27,11 @@ REKAMAN SUARA
 - Joseph SARDIN - BigSoundBank.com - CC0 1.0. Dipotong, di-loop, volume disamakan;
   suara tabrakan digabung dari beberapa rekaman.
 
-DATA RUTE
+DATA PETA
 - (c) kontributor OpenStreetMap, ODbL 1.0, https://www.openstreetmap.org/copyright
+  Jalan, rel, sungai, danau, tapak dan tinggi bangunan. Basis data turunan (assets/data/parung.json dan
+  assets/data/hi.json) tersedia di bawah ODbL 1.0 juga. Isian perkiraan: 396 bangunan, pohon, tiang, lubang.
+- Elevasi: SRTM (NASA/USGS) lewat Terrain Tiles di AWS Open Data.
 
 PERANGKAT LUNAK (MIT License)
 - three.js r186, Copyright (c) 2010-2026 three.js authors

@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <!-- (c) 2026-2027 Bayhaqy. All rights reserved. Third-party licences: CREDITS.txt -->
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Sekuterz — balap skuter listrik lawan tronton ODOL</title>
-<meta name="description" content="Game 3D di browser: naik skuter listrik menembus Parung Panjang dan Sudirman, hindari lubang, truk ODOL, dan palang kereta. Karier 10 etape, tantangan harian, bisa dipasang dan dimainkan offline.">
+<title>Sekuterz: naik skuter listrik di Parung Panjang dan Bundaran HI</title>
+<meta name="description" content="Game 3D di browser. Naik skuter listrik di jalan asli Parung Panjang dan Bundaran HI, skala 1:1 dari OpenStreetMap. Bisa dikendalikan dengan memiringkan HP, dipasang, dan dimainkan offline.">
 <link rel="canonical" href="https://bayhaqy.my.id/games/sekuterz/">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#2a1c0e">
+<meta name="theme-color" content="#1b2327">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Sekuterz">
-<meta property="og:description" content="Skuter listrik lawan tronton ODOL di Parung Panjang. Gratis, langsung di browser.">
+<meta property="og:description" content="Skuter listrik di jalan asli Parung Panjang dan Bundaran HI. Gratis, langsung di browser.">
 <meta property="og:url" content="https://bayhaqy.my.id/games/sekuterz/">
 <meta property="og:image" content="https://bayhaqy.my.id/games/assets/shots/sekuterz.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -22,287 +22,82 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Sekuterz">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style>:root{--amber:#ffb52e;--amber2:#ff8a1e;--ink:#fff7ea;--dim:#e8d9bf;--plate:rgba(20,15,10,.58);--plate2:rgba(22,16,10,.86);--line:rgba(255,181,46,.5);--bottom-pad:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px))}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#2a1c0e;font-family:Segoe UI,system-ui,-apple-system,Roboto,Helvetica Neue,Arial,sans-serif;color:var(--ink)}#scene{position:fixed;inset:0;touch-action:none}#scene canvas{display:block}.noselect{user-select:none;-webkit-user-select:none}#hud{position:fixed;inset:0;pointer-events:none;z-index:5;opacity:0;visibility:hidden;transition:opacity .35s}#hud.on{opacity:1;visibility:visible}.plate{background:linear-gradient(160deg,#22180eb8,#120c079e);border:1px solid var(--line);border-radius:14px;box-shadow:0 6px 16px #00000059,inset 0 1px #ffe6be38;padding:8px 12px}#hudSpeed{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10px);left:10px;min-width:118px}#speedVal{font-size:38px;font-weight:900;line-height:.95;font-variant-numeric:tabular-nums;letter-spacing:-.5px}#speedVal small{font-size:12px;font-weight:700;color:var(--dim)}#speedBar{height:5px;margin-top:6px;border-radius:3px;background:#00000080;overflow:hidden}#speedFill{height:100%;width:0%;background:linear-gradient(90deg,#37c95e,var(--amber),#ff5a2b);transition:width .12s linear}#modeVal{display:inline-block;font-size:10.5px;font-weight:800;color:#2a1500;background:var(--amber);border-radius:5px;padding:2px 7px;letter-spacing:1.1px;margin-top:6px}#modeVal.boost{background:linear-gradient(90deg,#ff5a2b,#ffb52e);color:#2a0d00;animation:boostPulse .5s ease-in-out infinite alternate}@keyframes boostPulse{0%{filter:brightness(1)}to{filter:brightness(1.35)}}@media(prefers-reduced-motion:reduce){#modeVal.boost{animation:none}}#hudRight{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10px);right:10px;text-align:right;min-width:138px}#scoreVal{font-size:24px;font-weight:900;line-height:1.05;font-variant-numeric:tabular-nums}#scoreLbl{font-size:10px;letter-spacing:1.8px;color:var(--dim);font-weight:700}#battWrap{margin-top:6px}#battBar{height:10px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#00000080}#battFill{height:100%;width:100%;background:linear-gradient(90deg,#2fae57,#9be15d);transition:width .2s}#battFill.low{background:linear-gradient(90deg,#d93a2b,#ff8a1e)}#battVal{font-size:11px;font-weight:700;color:var(--dim);font-variant-numeric:tabular-nums;margin-top:2px}#hudMid{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10px);left:50%;transform:translate(-50%);width:min(360px,44vw);text-align:center}#segVal{font-size:12.5px;font-weight:900;letter-spacing:1.6px;color:var(--amber);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 8px rgba(255,138,30,.35)}#progWrap{position:relative;margin-top:6px}#progBar{height:7px;border-radius:4px;background:#0000008c;border:1px solid rgba(255,255,255,.2);overflow:hidden}#progFill{height:100%;width:0%;background:linear-gradient(90deg,var(--amber2),var(--amber));box-shadow:0 0 10px #ffb52ecc}.progTick{position:absolute;top:-2px;width:3px;height:11px;border-radius:2px;background:#fff3da;box-shadow:0 0 5px #000000b3}.progTick.charge{background:#4be07f}.progTick.portal{background:#ff5a4b}#distVal{font-size:11px;color:var(--dim);font-variant-numeric:tabular-nums;margin-top:3px;font-weight:600}#hudBtns{position:absolute;right:10px;top:calc(env(safe-area-inset-top,0px) + 132px);display:none;flex-direction:column;gap:8px;pointer-events:auto}#hud.on #hudBtns{display:flex}.hudBtn{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--plate);color:var(--ink);font-size:17px;font-weight:900;cursor:pointer;font-family:inherit;box-shadow:0 6px 18px #00000059}.hudBtn:active{background:#ff8a1ed9;color:#241300}#toast{position:absolute;top:19%;left:50%;transform:translate(-50%,-8px) scale(.96);max-width:94vw;text-align:center;font-size:clamp(18px,4.6vw,29px);font-weight:900;letter-spacing:.5px;color:#fff;white-space:pre-line;text-shadow:0 2px 0 rgba(0,0,0,.55),0 0 22px rgba(255,138,30,.55);opacity:0;transition:opacity .18s,transform .18s}#toast.show{opacity:1;transform:translate(-50%) scale(1)}#toast.bad{color:#ffb3ab;text-shadow:0 2px 0 rgba(0,0,0,.6),0 0 22px rgba(255,60,40,.65)}#toast.good{color:#c9ffd6;text-shadow:0 2px 0 rgba(0,0,0,.6),0 0 22px rgba(60,255,140,.55)}#warn{position:absolute;top:31%;left:50%;transform:translate(-50%);font-size:13px;font-weight:800;letter-spacing:.8px;color:#ffd9d4;background:#821408d1;border:1px solid rgba(255,120,100,.75);padding:6px 14px;border-radius:9px;opacity:0;transition:opacity .15s;white-space:nowrap;max-width:94vw;box-shadow:0 8px 24px #0006}#warn.show{opacity:1}#combo{position:absolute;right:14px;top:38%;text-align:right;font-weight:900;color:var(--amber);font-size:20px;text-shadow:0 2px 0 rgba(0,0,0,.65),0 0 16px rgba(255,138,30,.6);opacity:0;transition:opacity .2s}#combo.show{opacity:1}#touch{position:fixed;left:0;right:0;bottom:0;z-index:6;display:none;justify-content:space-between;align-items:flex-end;padding:0 12px calc(var(--bottom-pad) + 14px);pointer-events:none}#touch.on{display:flex}@media(hover:hover)and (pointer:fine){#touch.on{display:none}}.tgroup{display:flex;gap:12px;align-items:flex-end}.tbtn{pointer-events:auto;width:66px;height:66px;border-radius:50%;border:2px solid var(--line);background:radial-gradient(circle at 35% 30%,#46321cbf,#160f09ad);color:var(--ink);font-size:25px;font-weight:900;display:flex;align-items:center;justify-content:center;touch-action:none;cursor:pointer;font-family:inherit;box-shadow:0 10px 26px #0000006b,inset 0 1px #ffe6be4d}.tbtn:active,.tbtn.held{background:#ff8a1ee0;color:#241300}.tbtn.small{width:54px;height:54px;font-size:10px;letter-spacing:.3px}#btnGas{width:88px;height:88px;background:radial-gradient(circle at 35% 30%,#40aa5acc,#1c6434b8);border-color:#8cffaab3;font-size:17px}#btnGas.held{background:#46c85ff2;color:#06280f}#btnBrake{background:radial-gradient(circle at 35% 30%,#be4632bf,#782216b3);border-color:#ff968299;font-size:14px}#btnBrake.held{background:#e64632f2;color:#fff}#btnBoost{background:radial-gradient(circle at 35% 30%,#ff9628d9,#c8460abf);border-color:#ffc882cc;font-size:10.5px;color:#2a1500}#btnBoost.held{background:#ff8c1efa;color:#2a0d00}.tcol{display:flex;flex-direction:column;gap:10px;align-items:center}.overlay{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;padding:12px 12px calc(var(--bottom-pad) + 12px);background:linear-gradient(90deg,#180d049e,#180d044d 52%,#180d040d 78%),linear-gradient(0deg,rgba(20,10,2,.55),transparent 42%)}.overlay.hidden{display:none}#startScreen{justify-content:flex-start;padding-left:max(18px,3.5vw);background:linear-gradient(90deg,rgba(24,13,4,.66) 0%,rgba(24,13,4,.34) 46%,transparent 72%),linear-gradient(0deg,rgba(20,10,2,.5),transparent 40%)}#startScreen .card{width:min(452px,96vw);background:linear-gradient(165deg,#22160ce0,#120b06d6);backdrop-filter:blur(7px) saturate(1.15);-webkit-backdrop-filter:blur(7px) saturate(1.15);border:1.5px solid rgba(255,181,46,.65);border-radius:22px}#startScreen h1{font-size:clamp(46px,6.4vw,68px);letter-spacing:.5px;line-height:.92;text-shadow:0 3px 0 rgba(146,64,0,.85),0 7px 22px rgba(0,0,0,.55)}.titleStripe{height:7px;width:72%;margin:7px 0 10px;border-radius:4px;background:linear-gradient(90deg,#ff5a2b,var(--amber) 62%,transparent);box-shadow:0 3px 12px #ff8a1e73}.signRow{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 2px}.signChip{background:linear-gradient(180deg,#ffd23e,#f2b51e);color:#241a08;font-size:11px;font-weight:900;letter-spacing:.6px;border:2px solid #241a08;border-radius:7px;padding:4px 9px;box-shadow:0 4px 10px #00000059}.signChip:nth-child(2){transform:rotate(-1.4deg)}.signChip:nth-child(3){transform:rotate(1.1deg);background:linear-gradient(180deg,#24506b,#1a3a4f);color:#fff6e0;border-color:#d8e6ee}.bestBar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 2px;background:#00000061;border:1px solid rgba(255,181,46,.4);border-radius:11px;padding:7px 11px;font-size:11.5px;font-weight:800;letter-spacing:.7px;color:#ffe3b3}.bestBar b{color:#fff;font-variant-numeric:tabular-nums}#startScreen .kicker{font-size:10.5px;letter-spacing:2px;white-space:nowrap}#startScreen .sub{font-size:13.5px;line-height:1.45}#startScreen .safety{padding:7px 10px;margin:8px 0;font-size:12px}#startScreen .rowLbl{margin:8px 0 4px}#startScreen .seg button{min-height:38px;padding:5px}#scooterSeg button{flex:1 1 30%;font-size:12.5px}#scooterSeg button small{font-size:9.5px}#startScreen .sub{font-size:13px;margin:2px 0 6px}#startScreen .safety{padding:6px 9px;margin:6px 0}#startScreen .rowLbl{margin:7px 0 4px}.bestBar{flex-wrap:nowrap;white-space:nowrap;overflow:hidden}.gasWrap{position:sticky;bottom:-14px;padding:10px 0 2px;z-index:3;background:linear-gradient(180deg,transparent,rgba(20,13,7,.94) 38%)}.card{width:min(512px,96vw);max-height:calc(100dvh - var(--bottom-pad) - 20px);overflow-y:auto;background:linear-gradient(165deg,#261a0feb,#140d07e6);border:1.5px solid var(--line);border-radius:20px;padding:16px 20px 14px;box-shadow:0 24px 64px #0009,inset 0 1px #ffe6be40}.kicker{font-size:11px;font-weight:800;letter-spacing:2.6px;color:var(--amber)}h1{margin:4px 0 2px;font-size:clamp(30px,6vw,44px);line-height:.98;font-weight:900;letter-spacing:-.5px;font-style:italic;text-shadow:0 3px 0 rgba(0,0,0,.35)}h1 .hl{color:var(--amber)}.sub{margin:4px 0 10px;color:var(--dim);font-size:14px;line-height:1.5}.chips{display:flex;gap:6px;flex-wrap:wrap;margin:9px 0 2px}.chip{font-size:11px;font-weight:800;letter-spacing:.4px;color:#ffe3b3;border:1px solid rgba(255,181,46,.45);background:#ff8a1e24;border-radius:999px;padding:4px 10px}.specBars{display:grid;grid-template-columns:1fr 1fr;gap:5px 16px;margin:10px 0 2px}.spec{display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;color:var(--dim)}.spec span:first-child{width:86px;flex:none}.spec .bar{flex:1;height:8px;border-radius:3px;background:#ffffff24;overflow:hidden;background-image:repeating-linear-gradient(90deg,transparent 0 9px,rgba(20,13,7,.85) 9px 11px)}.spec .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--amber2),var(--amber))}.tl{display:inline-flex;gap:5px;vertical-align:middle;margin-right:14px;background:#2a1500d9;border-radius:999px;padding:6px 8px}.tl i{width:13px;height:13px;border-radius:50%;display:block}.tl .r{background:#5c1a12}.tl .y{background:#6b5210}.tl .g{background:#2fe06b;box-shadow:0 0 10px #2fe06b}.safety{border:1px solid rgba(255,120,100,.6);background:#78120866;border-radius:11px;padding:8px 11px;font-size:12.5px;line-height:1.45;color:#ffe2dc;margin:10px 0}.rowLbl{font-size:11px;font-weight:800;letter-spacing:1.8px;color:var(--dim);margin:9px 0 5px}.seg{display:flex;gap:8px;flex-wrap:wrap}.seg button{flex:1 1 30%;min-height:44px;padding:8px 6px;border-radius:12px;cursor:pointer;border:1.5px solid rgba(255,255,255,.24);background:#ffffff0f;color:var(--ink);font-size:14px;font-weight:800;font-family:inherit;transition:background .15s,border-color .15s}.seg button small{display:block;font-size:10.5px;font-weight:600;color:var(--dim);margin-top:2px}.seg button.sel{border-color:var(--amber);background:#ff8a1e52;color:#fff;box-shadow:0 6px 18px #ff8a1e47}.seg button.sel small{color:#ffe3b3}.seg button.locked{opacity:.48;cursor:not-allowed;border-style:dashed}.seg button.locked small{color:#cdbb96}.bigBtn{width:100%;margin-top:12px;min-height:56px;border:none;border-radius:15px;cursor:pointer;background:linear-gradient(180deg,#ffd23e,#ff8a1e);color:#2a1500;font-size:24px;font-weight:900;letter-spacing:2.5px;font-family:inherit;box-shadow:0 12px 30px #ff8a1e73,inset 0 2px #ffffff8c,inset 0 -3px #92400073}.bigBtn:active{transform:translateY(1px)}.btnRow{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.ghost{flex:1 1 auto;min-height:44px;border-radius:11px;cursor:pointer;font-family:inherit;border:1.5px solid rgba(255,255,255,.3);background:#ffffff0f;color:var(--ink);font-size:13.5px;font-weight:700;padding:8px}.ghost:active{background:#ff8a1e66}.howto{font-size:13px;line-height:1.65;color:var(--dim);margin-top:10px;display:none}.howto.on{display:block}.howto b{color:var(--ink)}.seedRow{display:flex;gap:8px;align-items:center;margin-top:9px;font-size:12.5px;color:var(--dim);flex-wrap:wrap}.seedRow button{min-height:36px;padding:4px 12px;border-radius:8px;cursor:pointer;font-family:inherit;border:1px solid rgba(255,255,255,.3);background:#ffffff0f;color:var(--ink);font-weight:700}#endTitle{font-size:clamp(30px,7vw,44px);font-weight:900;margin:3px 0;font-style:italic}#endReason{color:var(--dim);font-size:14.5px;line-height:1.55;margin:4px 0 12px}.statGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 4px}.statGrid .cell{background:#ffffff0f;border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:10px 13px}.statGrid .v{font-size:24px;font-weight:900;font-variant-numeric:tabular-nums}.statGrid .l{font-size:10.5px;letter-spacing:1.4px;color:var(--dim);font-weight:700}#stats{position:fixed;left:10px;bottom:calc(var(--bottom-pad) + 112px);z-index:7;display:none;background:#080c09d9;border:1px solid rgba(120,255,170,.45);border-radius:11px;padding:10px 13px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;line-height:1.65;color:#c9ffd6;pointer-events:none;max-width:92vw}#stats.on{display:block}#stats b{color:#fff}#promptCard{width:min(760px,97vw)}#promptText{white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;line-height:1.6;color:#f3e7cf;background:#00000061;border:1px solid rgba(255,255,255,.15);border-radius:11px;padding:12px;max-height:50dvh;overflow-y:auto}#errBox{position:fixed;left:10px;right:10px;bottom:calc(var(--bottom-pad) + 10px);z-index:50;display:none;background:#5c120b;color:#ffe2dc;border:1px solid #ff8a7a;border-radius:11px;padding:10px 12px;font-size:13px}#glLost{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:60;width:min(360px,92vw);display:flex;flex-direction:column;gap:8px;text-align:center;background:linear-gradient(165deg,#2b1d0f,#17100a);border:1.5px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 24px 64px #000000a6;font-size:14px;line-height:1.5;color:var(--dim)}#glLost.hidden{display:none}#glLost b{color:var(--ink);font-size:18px}#glLost button{min-height:48px;border:none;border-radius:12px;cursor:pointer;font-family:inherit;background:linear-gradient(180deg,#ffd23e,#ff8a1e);color:#2a1500;font-size:16px;font-weight:900}#vignette{position:fixed;inset:0;z-index:4;pointer-events:none;opacity:0;background:radial-gradient(ellipse at center,transparent 48%,rgba(36,16,0,.62) 100%)}#grade{position:fixed;inset:0;z-index:3;pointer-events:none;opacity:.17;background:radial-gradient(ellipse at center,transparent 52%,rgba(28,18,8,.5) 100%),linear-gradient(180deg,rgba(255,166,77,.5),transparent 34%,transparent 68%,rgba(18,64,74,.55))}#bootLoad{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:16px 16px calc(var(--bottom-pad) + 16px);background:radial-gradient(ellipse at 50% 32%,#4a2f14,#2a1c0e 58%,#1a1108);transition:opacity .45s}#bootLoad.done{opacity:0;pointer-events:none}#bootCard{width:min(420px,94vw);text-align:center;background:#181009d1;border:1.5px solid var(--line);border-radius:20px;padding:26px 22px 22px;box-shadow:0 24px 64px #0009}#bootTitle{font-size:clamp(24px,6vw,32px);font-weight:900;font-style:italic;line-height:1.05}#bootTitle .hl{color:var(--amber)}#bootStatus{color:var(--dim);font-size:14px;line-height:1.55;margin:12px 0 4px;min-height:42px}#bootBarWrap{height:10px;border-radius:6px;background:#0000008c;border:1px solid rgba(255,181,46,.4);overflow:hidden;margin-top:10px}#bootBar{height:100%;width:8%;border-radius:6px;background:linear-gradient(90deg,var(--amber2),var(--amber));transition:width .4s ease;will-change:width}#bootSpin{width:44px;height:44px;margin:16px auto 2px;border-radius:50%;border:5px solid rgba(255,181,46,.25);border-top-color:var(--amber);animation:bootSpin .8s linear infinite;will-change:transform}@keyframes bootSpin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){#bootSpin{animation-duration:2.4s}}#bootBtns{display:none;gap:8px;margin-top:16px;flex-wrap:wrap}#bootLoad.failed #bootBtns{display:flex}#bootLoad.failed #bootSpin{display:none}#bootBtns button{flex:1 1 140px;min-height:50px;border-radius:13px;cursor:pointer;font-family:inherit;font-size:15px;font-weight:900;border:none;background:linear-gradient(180deg,#ffd23e,#ff8a1e);color:#2a1500}#bootBtns button.ghost2{background:#ffffff14;color:var(--ink);border:1.5px solid rgba(255,255,255,.35)}#btnStart{margin-top:2px;min-height:60px;font-size:26px}@media(max-width:860px){#startScreen{justify-content:center;padding-left:12px}.overlay{background:linear-gradient(180deg,#180d0457,#140a029e)}}@media(max-width:560px){#startScreen{align-items:flex-end;padding-bottom:calc(var(--bottom-pad) + 8px);background:linear-gradient(180deg,transparent 34%,rgba(20,10,2,.55) 58%)}#startScreen .card{max-height:43dvh;padding:12px 14px 10px}#startScreen .kicker{display:none}#startScreen h1{font-size:40px}.titleStripe{margin:4px 0 6px;height:5px}#startScreen .sub{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12.5px;margin:2px 0 6px}.signRow{display:none}#startScreen .safety{font-size:11px;padding:6px 9px;margin:6px 0}.bestBar{font-size:10px;padding:5px 8px;margin:6px 0 0;flex-wrap:nowrap;white-space:nowrap;overflow:hidden}#startScreen .rowLbl{margin:7px 0 3px;font-size:10px}#startScreen .seg button{min-height:40px;padding:5px 4px;font-size:12.5px}#startScreen .seg button small{font-size:9.5px}#btnStart{min-height:54px;font-size:23px}.gasWrap{padding-top:7px}.specBars,.chips{display:none}.safety{font-size:11.5px}.seedRow{display:none}#hudMid{width:min(330px,88vw);top:calc(env(safe-area-inset-top,0px) + 104px)}#speedVal{font-size:28px}#hudSpeed{min-width:96px}#hudRight{min-width:112px}#scoreVal{font-size:18px}#hudBtns{top:calc(env(safe-area-inset-top,0px) + 196px)}#segVal{font-size:11.5px}.card{padding:14px 15px 12px;border-radius:16px}h1{font-size:31px}.sub{font-size:13px;margin-bottom:6px}.safety{font-size:12px;padding:7px 10px;margin:7px 0}.rowLbl{margin:8px 0 5px}.seg button{min-height:44px;padding:6px 4px;font-size:13px}.seedRow{margin-top:6px;font-size:12px}.seedRow button{min-height:32px}.bigBtn{min-height:54px;margin-top:11px;font-size:22px}.btnRow{margin-top:8px;flex-wrap:nowrap}.ghost{min-height:42px;font-size:12px;padding:6px 4px}}.hidden{display:none!important}.overlay.top{z-index:20}.card.wide{width:min(640px,97vw)}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:2px}.nameRow{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:13px;font-weight:700;color:var(--dim)}.nameRow span{flex:none}.nameRow input{flex:1;min-width:0;height:44px;border-radius:10px;border:1px solid var(--line);background:#0000006b;color:var(--ink);font:700 16px/1 inherit;font-family:inherit;padding:0 12px}#startScreen h1{font-size:clamp(38px,5.4vw,58px)}#playSeg{margin-top:4px}.lvHead{display:flex;justify-content:space-between;gap:10px;margin:12px 0 7px;font-size:15px;color:var(--amber)}.lvHead span{white-space:nowrap;color:var(--dim);font-size:13px;font-weight:700}#lvGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.lv{min-height:50px;border-radius:10px;border:1px solid rgba(255,181,46,.35);background:#00000061;color:var(--ink);font-family:inherit;cursor:pointer;padding:4px 0}.lv b{display:block;font-size:17px}.lv small{display:block;font-size:11px;color:var(--amber);letter-spacing:1px}.lv.sel{background:linear-gradient(180deg,#ffc14a,#ff9a1e);color:#241300}.lv.sel small{color:#4a2400}.lv.lock{opacity:.45;cursor:default}.lvInfo{margin:8px 0 2px;font-size:13.5px;line-height:1.5;color:var(--dim);min-height:40px}details#garage{margin:8px 0 0;border:1px solid rgba(255,181,46,.3);border-radius:11px;padding:0 10px}details#garage summary{cursor:pointer;font-weight:800;font-size:13.5px;padding:12px 2px}details#garage[open]{padding-bottom:10px}details#garage .seg{margin-bottom:8px}.safety{margin-top:10px}#fxRow{display:grid;grid-template-columns:1fr 1fr;gap:2px 12px;margin:10px 0}#fxRow label{display:flex;align-items:center;gap:9px;min-height:40px;font-size:13.5px;cursor:pointer}#fxRow input{width:20px;height:20px;accent-color:#ff9a1e}.slide{display:flex;align-items:center;gap:12px;min-height:44px;font-size:14px}.slide span{width:130px}.slide input{flex:1;accent-color:#ff9a1e}select{width:100%;height:46px;border-radius:10px;background:#20150c;color:var(--ink);border:1px solid var(--line);font:700 15px inherit;font-family:inherit;padding:0 10px;margin:6px 0}.board{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;margin:8px 0}.board th{text-align:left;color:var(--dim);font-size:12px;padding:5px 6px}.board td{padding:6px;border-top:1px solid rgba(255,230,190,.14);overflow-wrap:anywhere}.board tr.me td{background:#ffb52e3d;font-weight:800}#endStars{font-size:38px;letter-spacing:6px;color:var(--amber);line-height:1.1}#endNew{color:#9be15d;font-weight:800;margin:4px 0;min-height:0}.bigBtn.alt{margin-top:8px;min-height:48px;font-size:17px}#nameTag{position:absolute;left:12px;top:calc(env(safe-area-inset-top,0px) + 112px);font-size:12px;font-weight:800;background:var(--plate);border-radius:7px;padding:3px 9px;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#count{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%) scale(.7);font-size:clamp(70px,16vw,150px);font-weight:900;font-style:italic;color:#fff;text-shadow:0 5px 0 rgba(0,0,0,.45),0 0 40px rgba(255,138,30,.7);opacity:0;transition:opacity .2s,transform .2s}#count.show{opacity:1;transform:translate(-50%,-50%) scale(1)}#count.n0{color:#9dff8a}.howto a{color:var(--amber)}@media(max-width:700px){#startScreen{align-items:flex-end;padding:8px}#startScreen .card{max-height:76vh}}@media(max-height:480px)and (orientation:landscape){#startScreen .card{max-height:96vh;width:min(560px,70vw)}#startScreen h1{font-size:34px}.tbtn{width:58px;height:58px}#btnGas{width:74px;height:74px}#toast{top:24%;font-size:18px}#warn{top:42%}}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}#bootPct{font-size:13px;font-weight:800;color:var(--dim);margin-top:8px;font-variant-numeric:tabular-nums}@media(max-width:560px){#startScreen .card{max-height:64dvh}}.card{scrollbar-width:thin;scrollbar-color:rgba(255,181,46,.5) transparent}@media(max-width:560px){#nameTag{top:calc(env(safe-area-inset-top,0px) + 152px)}.card .btnRow .ghost{flex:1 1 30%}#startScreen .card{max-height:60dvh}}</style>
+<style>:root{--a:#ffb02e;--ink:#f6f4ef;--dim:#c3c6c4;--bg:rgba(18,24,28,.82);--ln:rgba(255,255,255,.16);--sb:env(safe-area-inset-bottom,0px);--st:env(safe-area-inset-top,0px)}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;height:100%;overflow:hidden;background:#1b2327;color:var(--ink);font:15px/1.45 Segoe UI,system-ui,-apple-system,Roboto,sans-serif}button,input{font:inherit;color:inherit}button{cursor:pointer}#cv{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}.ns{user-select:none;-webkit-user-select:none}.hl{color:var(--a)}.hide{display:none!important}#hud{position:fixed;inset:0;pointer-events:none;z-index:5;opacity:0;transition:opacity .3s;text-shadow:0 1px 4px rgba(0,0,0,.75)}#hud.on{opacity:1}#mapBox{position:absolute;left:12px;top:calc(var(--st) + 12px);width:150px;height:150px;border-radius:50%;overflow:hidden;border:2px solid rgba(255,255,255,.55);background:#dfe3d6}#map{width:100%;height:100%;display:block}#mapBox small{position:absolute;left:0;right:0;bottom:9px;text-align:center;font-size:8.5px;color:#222;text-shadow:0 0 3px #fff,0 0 3px #fff}#place{position:absolute;left:176px;top:calc(var(--st) + 18px);display:flex;flex-direction:column;gap:3px;max-width:42vw}#placeName{font-size:18px;line-height:1.15}#distVal{font-size:13px;font-variant-numeric:tabular-nums}#progBar{display:block;width:170px;max-width:30vw;height:5px;border-radius:3px;background:#00000080}#progFill{display:block;height:100%;width:0;border-radius:3px;background:var(--a)}#rightBox{position:absolute;right:14px;top:calc(var(--st) + 12px);text-align:right}#scoreVal{font-size:28px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}#lives{font-size:17px;letter-spacing:3px;color:#ff6a5a}#batt{width:112px;height:9px;border:1px solid rgba(255,255,255,.6);border-radius:3px;margin:5px 0 2px auto;background:#00000073;overflow:hidden}#battFill{display:block;height:100%;background:#69d26e}#battFill.low{background:#ff5a45}#battVal{font-size:11px}#speedo{position:absolute;left:50%;bottom:calc(var(--sb) + 14px);transform:translate(-50%);display:flex;align-items:baseline;gap:6px}#speedVal{font-size:58px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-2px}#speedo em{font-style:normal;font-weight:800;font-size:12px;background:var(--a);color:#221500;border-radius:4px;padding:1px 7px;text-shadow:none}#speedo em.bst{background:#ff5b35;color:#fff}#hudBtns{position:absolute;right:12px;top:calc(var(--st) + 112px);display:flex;flex-direction:column;gap:8px}#hud.on #hudBtns{pointer-events:auto}#hudBtns button{width:42px;height:42px;border-radius:50%;border:1px solid var(--ln);background:#0f141880}#toast{position:absolute;top:24%;left:50%;transform:translate(-50%);font-size:clamp(17px,3.6vw,26px);font-weight:800;text-align:center;opacity:0;transition:opacity .2s;max-width:88vw}#toast.on{opacity:1}#toast.bad{color:#ff9a8c}#toast.good{color:#b9f5bd}#count{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:120px;font-weight:900}#flash{position:absolute;inset:0;background:radial-gradient(transparent 35%,#be190a8c);opacity:0}#stats{position:fixed;left:12px;bottom:12px;z-index:20;font:12px/1.4 Consolas,monospace;background:#0009;padding:4px 8px;border-radius:5px;display:none;white-space:pre}#stats.on{display:block}#touch{position:fixed;left:0;right:0;bottom:calc(var(--sb) + 14px);padding:0 14px;z-index:6;display:none;justify-content:space-between;align-items:flex-end;pointer-events:none}#touch.on{display:flex}@media(hover:hover)and (pointer:fine){#touch.on{display:none}}.tg{display:flex;gap:12px;align-items:flex-end}.tc{display:flex;flex-direction:column;gap:10px}.tb{pointer-events:auto;touch-action:none;width:68px;height:68px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);background:#0f141873;font-weight:800;font-size:15px}.tb.sm{width:54px;height:54px;font-size:11px}.tb.big{width:88px;height:88px;font-size:18px;background:#28783c8c}.tb.held{background:var(--a);color:#221500}.ov{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;padding:12px;background:#0a0e1173;overflow:auto}.ov.top{z-index:14}#startScreen{justify-content:flex-start;background:linear-gradient(90deg,rgba(10,15,18,.72),rgba(10,15,18,.25) 48%,transparent 65%)}.card{width:min(520px,100%);max-height:100%;overflow:auto;background:var(--bg);border:1px solid var(--ln);border-radius:14px;padding:20px 22px;scrollbar-width:thin}.card.side{margin-left:clamp(0px,3vw,48px);width:min(430px,100%)}.card.sm{width:min(360px,100%)}@supports (backdrop-filter:blur(6px)){.card{backdrop-filter:blur(8px)}}h1{margin:0;font-size:clamp(40px,6vw,58px);line-height:1;letter-spacing:-.5px;font-weight:900}h2{margin:0 0 10px;font-size:24px}.sub{margin:6px 0 14px;color:var(--dim)}.card a{color:var(--a)}.fine{font-size:12px;color:var(--dim);margin:12px 0 0}.row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:8px 0}.row input[type=text]{width:190px;background:#00000059;border:1px solid var(--ln);border-radius:8px;padding:8px 10px}.row input[type=range]{width:190px;accent-color:var(--a)}.row input[type=checkbox]{width:20px;height:20px;accent-color:var(--a)}.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.seg.sm3{grid-template-columns:repeat(3,1fr)}.seg button,#stageList button{background:#ffffff0f;border:1px solid var(--ln);border-radius:9px;padding:9px 8px;font-weight:700;text-align:left}.seg small{display:block;font-weight:400;font-size:12px;color:var(--dim)}.seg .sel,#stageList .sel{border-color:var(--a);background:#ffb02e2b}#stageList{display:flex;flex-direction:column;gap:6px;max-height:190px;overflow:auto}#stageList button{display:grid;grid-template-columns:1fr auto;gap:0 10px}#stageList small{font-weight:400;font-size:12px;color:var(--dim);grid-column:1/-1}#stageList span{font-weight:600;font-size:13px;color:var(--a)}.go{display:block;width:100%;margin-top:12px;padding:13px;border:0;border-radius:10px;background:var(--a);color:#221500;font-weight:800;font-size:18px}.go:disabled{opacity:.55;cursor:wait}.btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.btns button{background:transparent;border:1px solid var(--ln);border-radius:9px;padding:9px;font-size:14px}.lnk{display:block;width:100%;background:none;border:0;padding:10px;text-decoration:underline;text-underline-offset:3px}button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:2px}#endScore{font-size:46px;font-weight:900;line-height:1.1}#endTable{width:100%;border-collapse:collapse;margin:8px 0}#endTable td{padding:3px 0;border-bottom:1px solid var(--ln)}#endTable td:last-child{text-align:right;font-variant-numeric:tabular-nums}#installBar{height:7px;border-radius:4px;background:#0006;overflow:hidden;margin:8px 0}#installBar i{display:block;height:100%;width:0;background:var(--a)}#bootLoad{position:fixed;inset:0;z-index:30;display:flex;align-items:center;justify-content:center;background:#1b2327;transition:opacity .5s}#bootLoad.done{opacity:0;pointer-events:none}#bootCard{width:min(380px,86vw);text-align:center}#bootTitle{font-size:50px;font-weight:900}#bootBarWrap{height:7px;border-radius:4px;background:#ffffff21;overflow:hidden}#bootBar{height:100%;width:3%;background:var(--a);transition:width .25s}#bootPct{font-size:13px;color:var(--dim);margin-top:5px}#bootBtns{display:none;gap:10px;justify-content:center;margin-top:12px}#bootLoad.failed #bootBtns{display:flex}#bootBtns button{padding:10px 16px;border-radius:9px;border:0;background:var(--a);color:#221500;font-weight:700}#bootBtns .ghost{background:#39454b;color:#fff}@media(max-width:700px){#mapBox{width:104px;height:104px}#place{left:124px;max-width:38vw}#placeName{font-size:14px}#scoreVal{font-size:21px}#batt{width:84px}#speedo{bottom:auto;top:calc(var(--st) + 122px);left:14px;transform:none}#speedVal{font-size:38px}#hudBtns{top:calc(var(--st) + 98px)}.card{padding:16px}.card.side{margin:0}}@media(max-height:480px){#mapBox{width:96px;height:96px}#place{left:116px;top:calc(var(--st) + 10px)}#speedo{bottom:8px}#speedVal{font-size:40px}#hudBtns{flex-direction:row;top:calc(var(--st) + 92px)}#touch .tc{flex-direction:row}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}.tilt{position:relative;width:120px;height:6px;border-radius:3px;background:#ffffff47;margin:8px auto}.tilt i{position:absolute;left:50%;top:-3px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--a)}#speedo .tilt{position:absolute;left:50%;top:100%;margin:-2px 0 0 -60px}h3{margin:18px 0 4px;font-size:17px}.row span small{display:block;color:var(--dim);font-size:12px}select{background:#232c31;color:var(--ink);border:1px solid var(--ln);border-radius:8px;padding:7px;font:inherit}.row input[type=checkbox]{flex:none}#mapBox small{font-size:7.5px;letter-spacing:-.2px;padding:0;text-align:center;left:0;right:0;width:100%}#rightBox small#battVal{display:block;line-height:1;margin-bottom:6px}@media(max-height:480px){#hudBtns{margin-top:12px}}@media(max-width:480px)and (orientation:portrait){#touch{padding-left:10px;padding-right:10px;gap:6px}#touch button{width:56px;height:56px;min-width:0;flex:none}#touch #tGas{width:74px;height:74px}#touch #tBoost,#touch #tHorn{width:48px;height:48px}}#placeMsg{color:var(--a)}#placeMsg .lnk{padding:6px 0}#riderBox{border:1px solid var(--ln);border-radius:10px;margin:12px 0;padding:4px 10px 6px;min-width:0}#riderBox legend{font-size:13px;color:var(--dim);padding:0 5px}#riderPick{display:flex;align-items:center;gap:8px}#riderPick p{flex:1;margin:0;text-align:center;line-height:1.25}#riderPick small{display:block;color:var(--dim);font-size:12px}#riderPick button{width:44px;height:44px;border-radius:9px;border:1px solid var(--ln);background:#ffffff0f;font-size:26px;line-height:1}#riderSeg{display:flex;justify-content:center}#riderSeg button{width:30px;height:24px;border:0;background:none;padding:0}#riderSeg button:before{content:"";display:block;width:9px;height:9px;margin:auto;border-radius:50%;background:#ffffff4d}#riderSeg .sel:before{background:var(--a)}#riderBox .row{margin:2px 0 4px}@media(max-width:700px)and (orientation:portrait){#startScreen{align-items:flex-end;background:linear-gradient(0deg,rgba(10,15,18,.8) 45%,transparent 62%)}#startScreen .card{max-height:60vh;overflow:auto;width:100%}#startScreen h1{font-size:34px}}:root{color-scheme:dark}#stageList{max-height:132px}#startScreen .go{position:sticky;bottom:0;z-index:2;box-shadow:0 8px 0 10px #161e22f0,0 -6px 14px #00000059}</style>
 </head>
 <body>
-<div id="bootLoad" role="status" aria-live="polite">
-<div id="bootCard">
+<div id="bootLoad" role="status" aria-live="polite"><div id="bootCard">
 <div id="bootTitle">SEKUTER<span class="hl">Z</span></div>
 <p id="bootStatus">Menyiapkan game…</p>
-<div id="bootBarWrap"><div id="bootBar"></div></div>
-<div id="bootPct">0%</div>
-<div id="bootBtns">
-<button id="btnBootReload" type="button">Muat ulang</button>
-<button id="btnBootHemat" type="button" class="ghost2">Mode Hemat</button>
+<div id="bootBarWrap"><div id="bootBar"></div></div><div id="bootPct">0%</div>
+<div id="bootBtns"><button id="btnBootReload" type="button">Muat ulang</button><button id="btnBootHemat" type="button" class="ghost">Mode Hemat</button></div>
+</div></div>
+<canvas id="cv"></canvas>
+<div id="hud" class="ns">
+<div id="mapBox"><canvas id="map" width="300" height="300"></canvas><small>&copy; OpenStreetMap</small></div>
+<div id="place"><b id="placeName"></b><span id="distVal"></span><i id="progBar"><i id="progFill"></i></i></div>
+<div id="rightBox"><div id="scoreVal">0</div><div id="lives" aria-label="Nyawa"></div><div id="batt"><i id="battFill"></i></div><small id="battVal"></small></div>
+<div id="speedo"><b id="speedVal">0</b><span>km/j</span><em id="modeVal">DRIVE</em><div id="tilt" class="tilt hide"><i></i></div></div>
+<div id="hudBtns"><button id="btnPause" aria-label="Jeda" type="button">&#10073;&#10073;</button><button id="btnCam" aria-label="Kamera" type="button">&#9673;</button><button id="btnCal" class="hide" aria-label="Setel ulang posisi lurus" type="button">&#8853;</button><button id="btnMute" aria-label="Suara" type="button">&#9835;</button></div>
+<div id="count" aria-live="assertive"></div><div id="toast" aria-live="polite"></div><div id="flash"></div>
 </div>
+<div id="stats" class="ns"></div>
+<div id="touch" class="ns">
+<div class="tg"><button class="tb" id="tL" aria-label="Belok kiri">&#9664;</button><button class="tb" id="tR" aria-label="Belok kanan">&#9654;</button></div>
+<div class="tg"><div class="tc"><button class="tb sm" id="tBoost">BOOST</button><button class="tb sm" id="tHorn">BEL</button></div><button class="tb" id="tBrake">REM</button><button class="tb big" id="tGas">GAS</button></div>
 </div>
-</div>
-<div id="scene"></div>
-<div id="grade"></div>
-<div id="vignette"></div>
-<div id="hud" class="noselect">
-<div id="hudSpeed" class="plate">
-<div id="speedVal">0 <small>km/j</small></div>
-<div id="speedBar"><div id="speedFill"></div></div>
-<div id="modeVal">DRIVE · D28</div>
-</div>
-<div id="hudMid" class="plate">
-<div id="segVal">JEMBATAN CIMANCEURI</div>
-<div id="progWrap"><div id="progBar"><div id="progFill"></div></div><span class="progTick" style="left:11.8%" title="Pasar Parung Panjang"></span><span class="progTick charge" style="left:12.3%" title="Warung cas pasar"></span><span class="progTick portal" style="left:25%" title="Portal 4 meter"></span><span class="progTick" style="left:32.4%" title="Perlintasan rel"></span><span class="progTick charge" style="left:70.7%" title="Warung cas Lumpang"></span></div>
-<div id="distVal">2.800 m lagi</div>
-</div>
-<div id="hudRight" class="plate">
-<div id="scoreLbl">SKOR</div>
-<div id="scoreVal">12.000</div>
-<div id="battWrap">
-<div id="battBar"><div id="battFill"></div></div>
-<div id="battVal">Baterai 100%</div>
-</div>
-</div>
-<div id="hudBtns">
-<button class="hudBtn" id="btnPause" aria-label="Jeda" type="button">&#10073;&#10073;</button>
-<button class="hudBtn" id="btnCam" aria-label="Kamera" type="button">&#8982;</button>
-<button class="hudBtn" id="btnMute" aria-label="Suara" type="button">&#9835;</button>
-</div>
-<div id="nameTag"></div>
-<div id="count" aria-live="assertive"></div>
-<div id="toast"></div>
-<div id="warn"></div>
-<div id="combo"></div>
-</div>
-<div id="stats" class="noselect"></div>
-<div id="touch" class="noselect">
-<div class="tgroup">
-<button class="tbtn" id="btnLeft" aria-label="Belok kiri">&#9664;</button>
-<button class="tbtn" id="btnRight" aria-label="Belok kanan">&#9654;</button>
-</div>
-<div class="tgroup">
-<div class="tcol">
-<button class="tbtn small" id="btnBoost" aria-label="Booster sampai 60 km per jam">BOOST</button>
-<button class="tbtn small" id="btnHorn" aria-label="Bel sekuter">BEL</button>
-<button class="tbtn small" id="btnMode" aria-label="Ganti mode">MODE</button>
-</div>
-<button class="tbtn" id="btnBrake" aria-label="Rem">REM</button>
-<button class="tbtn" id="btnGas" aria-label="Gas">GAS</button>
-</div>
-</div>
-<div class="overlay" id="startScreen">
-<div class="card">
-<div class="kicker">PARUNG PANJANG &middot; JAKARTA &middot; GOLDEN HOUR</div>
+<div class="ov" id="startScreen"><div class="card side">
 <h1>SEKUTER<span class="hl">Z</span></h1>
-<div class="titleStripe" aria-hidden="true"></div>
-<label class="nameRow"><span>Nama pengendara</span>
-<input id="nameInput" type="text" maxlength="16" autocomplete="nickname" spellcheck="false" placeholder="Tulis namamu"></label>
-<div class="seg" id="playSeg">
-<button data-play="karier" class="sel" type="button">KARIER<small>10 etape berbintang</small></button>
-<button data-play="bebas" type="button">BEBAS<small>rute penuh</small></button>
-<button data-play="harian" type="button">HARIAN<small>tantangan hari ini</small></button>
+<p class="sub" id="subT">Naik skuter listrik di jalan aslinya, skala 1:1 dari peta.</p>
+<label class="row"><span>Nama pengendara</span><input id="nameInput" type="text" maxlength="16" autocomplete="nickname" spellcheck="false" placeholder="Tulis namamu"></label>
+<fieldset id="riderBox"><legend>Pengendara</legend><div id="riderPick"><button id="rPrev" type="button" aria-label="Pengendara sebelumnya">&#8249;</button><p aria-live="polite"><b id="rName"></b><small id="rInfo"></small></p><button id="rNext" type="button" aria-label="Pengendara berikutnya">&#8250;</button></div><div id="riderSeg"></div>
+<label class="row" id="helmRow"><span>Pakai helm</span><input id="cHelm" type="checkbox"></label></fieldset>
+<div class="seg" id="placeSeg"><button data-v="parung" type="button">Parung Panjang<small>Cimanceuri &rarr; Jagabaya</small></button><button data-v="hi" type="button">Bundaran HI<small>Sudirman &rarr; Thamrin</small></button></div>
+<p id="placeMsg" class="sub hide" role="status"></p>
+<div id="stageList"></div>
+<div class="seg sm3" id="modeSeg"><button data-v="eco" type="button">ECO<small>15 km/j</small></button><button data-v="drive" type="button">DRIVE<small>25 km/j</small></button><button data-v="sport" type="button">SPORT<small>25 km/j, responsif</small></button></div>
+<button id="btnStart" class="go" type="button" disabled>Memuat&hellip;</button>
+<div class="btns"><button id="btnInstall" type="button">Pasang di HP / PC</button><button id="btnSet" type="button">Grafis, suara, gerakan</button><button id="btnHow" type="button">Cara main</button><button id="btnInfo" type="button">Peta &amp; kredit</button></div>
+<p class="fine">Cuma game. Jalur aslinya berbahaya untuk skuter: pakai helm, jangan ditiru.</p>
+</div></div>
+<div class="ov top hide" id="howScreen"><div class="card"><h2>Cara main</h2>
+<p><b>Keyboard:</b> W/&uarr; gas, S/&darr; rem, A/D atau &larr;/&rarr; belok, Shift booster 60 km/j, Spasi bel, 1/2/3 mode, C kamera, P jeda, R ulang, M bisu, T statistik.</p>
+<p><b>HP:</b> tombol di layar. <b>Gamepad:</b> stik kiri, RT gas, LT rem, X booster, Y bel.</p>
+<p><b>Gerakan:</b> nyalakan di Grafis &amp; suara, lalu miringkan HP untuk belok. Posisi lurus disetel otomatis saat hitung mundur; tombol &#8853; menyetel ulang.</p>
+<p>Ambil lajur kiri. Lubang dalam di kecepatan tinggi bikin jatuh; genangan menyembunyikan lubangnya. Kerikil mengurangi cengkeraman saat menikung. Berhenti kalau palang kereta turun. Tiga kali jatuh, selesai; 500 m tanpa jatuh mengembalikan satu nyawa. Di Parung Panjang ada tiga warung cas: berhenti di papan hijau untuk +30% baterai.</p>
+<p>Skor dari jarak, salip tipis, ketepatan waktu, dan nyawa yang tersisa.</p><button class="go cls" type="button">Mengerti</button></div></div>
+<div class="ov top hide" id="setScreen"><div class="card"><h2>Grafis dan suara</h2>
+<div class="seg sm3" id="qSeg"><button data-v="hemat" type="button">Hemat<small>HP lama</small></button><button data-v="otomatis" type="button">Seimbang<small>disarankan</small></button><button data-v="mentok" type="button">Mentok<small>PC dengan GPU</small></button></div>
+<label class="row"><span>Kepadatan lalu lintas</span><input id="rTraffic" type="range" min="0.3" max="1.5" step="0.1"></label>
+<label class="row"><span>Efek suara</span><input id="rSfx" type="range" min="0" max="1" step="0.05"></label>
+<label class="row"><span>Musik</span><input id="rMus" type="range" min="0" max="1" step="0.05"></label>
+<label class="row"><span>Cahaya mekar (bloom)</span><input id="cBloom" type="checkbox"></label>
+<p class="fine" id="qNote">Ganti kualitas akan memuat ulang halaman.</p>
+<h3>Gerakan dan sensor</h3>
+<label class="row"><span>Belok dengan memiringkan HP</span><input id="cMo" type="checkbox"></label><p class="fine" id="moMsg" role="status"></p>
+<div id="moTest" class="tilt hide"><i></i></div>
+<div id="moOpts">
+<button class="lnk" id="btnCal2" type="button">Jadikan posisi sekarang sebagai posisi lurus</button>
+<label class="row"><span>Kepekaan</span><input id="rSens" type="range" min="0" max="1" step="0.05"></label>
+<label class="row"><span>Balik kiri dan kanan</span><input id="cInv" type="checkbox"></label>
+<label class="row"><span>Gas dan rem dengan kemiringan<small>Dorong sisi atas HP menjauh untuk gas, tarik untuk rem</small></span><input id="cThr" type="checkbox"></label>
+<label class="row"><span>Tengok dengan memutar HP<small>Pandangan kembali ke depan sendiri</small></span><input id="cLook" type="checkbox"></label>
+<label class="row"><span>Goyang HP untuk bel<small>Kocok cepat bolak-balik tiga kali</small></span><input id="cShake" type="checkbox"></label>
 </div>
-<div id="pane-karier">
-<div class="lvHead"><b id="lvName"></b><span id="lvStars"></span></div>
-<div id="lvGrid"></div>
-<p class="lvInfo" id="lvInfo"></p>
-</div>
-<div id="pane-bebas" class="hidden">
-<div class="seg" id="routeSeg">
-<button data-route="parung" class="sel" type="button">Parung Panjang<small>Cimanceuri &rarr; Jagabaya &middot; 2.800 m</small></button>
-<button data-route="sudirman" type="button">Sudirman<small>Semanggi &rarr; Bundaran HI &middot; 1.900 m</small></button>
-</div>
-<div class="seg" id="diffSeg">
-<button data-diff="santai" type="button">SANTAI<small>sepi &middot; skor &times;0,8</small></button>
-<button data-diff="normal" class="sel" type="button">NORMAL<small>skor &times;1</small></button>
-<button data-diff="ganas" type="button">GANAS<small>padat &middot; skor &times;1,3</small></button>
-</div>
-<div class="seedRow"><span>Rintangan <b id="seedVal"></b></span>
-<button id="btnSeed" type="button">Acak rintangan</button></div>
-</div>
-<div id="pane-harian" class="hidden"><p class="lvInfo" id="dayInfo"></p></div>
-<details id="garage"><summary>Sekuter dan mode tenaga</summary>
-<div class="seg" id="scooterSeg">
-<button data-scooter="d28" class="sel" type="button">Ninebot D28<small>berdiri &middot; ban 10 inci</small></button>
-<button data-scooter="kickx9" type="button">Kickz X9 Pro<small>berdiri &middot; lebih galak</small></button>
-<button data-scooter="matrikz" type="button">Matrikz 125<small>duduk matic &middot; kencang</small></button>
-<button data-scooter="retrikz" type="button">Retrikz Klasik<small>duduk retro &middot; santai</small></button>
-<button data-scooter="maxiz" type="button">Maxiz 160<small>duduk maxi &middot; paling kencang</small></button>
-<button data-scooter="mopedz" type="button">Mopedz Kayuh<small>duduk &middot; super hemat</small></button>
-</div>
-<div class="seg" id="modeSeg">
-<button data-mode="eco" type="button">ECO<small>15 km/j &middot; hemat baterai</small></button>
-<button data-mode="drive" class="sel" type="button">DRIVE<small>25 km/j &middot; seimbang</small></button>
-<button data-mode="sport" type="button">SPORT<small>25 km/j &middot; galak, boros</small></button>
-</div>
-</details>
-<div class="gasWrap"><button id="btnStart" class="bigBtn" type="button" disabled>MEMUAT DUNIA&hellip;</button></div>
-<div class="btnRow">
-<button class="ghost" id="btnHow" type="button">Cara main</button>
-<button class="ghost" id="btnBoard" type="button">Papan skor</button>
-<button class="ghost" id="btnSet" type="button">Grafis &amp; suara</button>
-<button class="ghost" id="btnInstall" type="button">Pasang di HP / PC</button>
-<button class="ghost" id="btnInfo" type="button">Rute &amp; kredit</button>
-</div>
-<div class="safety"><b>Cuma game:</b> jalur aslinya berbahaya untuk sekuter &mdash; pakai helm, jangan meniru.</div>
-</div>
-</div>
-<div class="overlay hidden top" id="howScreen">
-<div class="card wide"><div class="kicker">CARA MAIN</div>
-<div class="howto on">
-<b>PC:</b> W/&uarr; gas &middot; S/&darr; rem &middot; A/D atau &larr;/&rarr; belok &middot; <b>Shift booster</b> &middot; Spasi bel &middot; 1/2/3 mode &middot; V kamera &middot; P jeda &middot; R ulang &middot; T statistik &middot; M bisu &middot; N musik.<br>
-<b>Gamepad:</b> stik kiri belok, RT gas, LT rem, X booster, Y bel, Start jeda.<br>
-<b>HP:</b> tombol GAS/REM/kiri/kanan &mdash; tahan, atau ketuk GAS sekali untuk mengunci gas.<br>
-<b>Booster:</b> tahan Shift / tombol BOOST (ketuk untuk mengunci) sambil gas: kecepatan
-naik sampai <b>60 km/jam</b>, FOV melebar, dengung motor &amp; angin naik. Baterai terkuras
-jauh lebih cepat dan lubang/truk di kecepatan booster jauh lebih berbahaya &mdash; rem tetap
-regeneratif. Near miss di atas 40 km/jam dapat bonus ekstra.<br>
-<b>Jalur kiri (Indonesia):</b> kamu dan kendaraan searah di lajur kiri, lawan arah
-lewat di kananmu, menyalip dari kanan. Masuk lajur kanan = melawan arah (&minus;100/detik).
-Angkot berhenti di bahu kiri, warung cas juga di kiri.<br>
-<b>Medan:</b> setelah Jembatan Cimanceuri turunan sedikit, lalu tanjakan lumayan
-tinggi sampai belokan ke SD &mdash; kecepatan turun, dengung motor bekerja keras,
-baterai lebih boros, badan condong ke depan. Sesudah puncak, jalan belak-belok
-dengan papan chevron di tikungan; miringkan badan mengikuti lengkungnya.<br>
-<b>Skor</b> mulai 12.000, berkurang 15/detik. Nyalip mepet truk (near miss) +150 beruntun,
-lewat portal +100. Senggolan &minus;250, bahu tanah &minus;40/detik, lampu merah &minus;500.<br>
-<b>Jalan hancur itu nyata:</b> lubang, retak buaya, kerikil, genangan lumpur,
-<b>gundukan pasir, tumpukan hebel, batu split, karung semen, dan pembatas proyek</b>
-di tengah jalan bikin oleng, kecepatan jatuh, baterai boros. Lubang dalam atau
-tumpukan hebel dilewati kencang bisa mengakhiri ronde &mdash; selalu ada celah di sisi lain.<br>
-<b>Baterai:</b> gas penuh &amp; Sport boros, Eco hemat, rem mengisi sedikit (regeneratif).
-Berhenti 3 detik di zona hijau warung cas untuk +30%.<br>
-<b>Perlintasan rel</b> di 908 m: palang turun + bel berbunyi = kereta mau lewat.
-Berhenti, jangan menerobos. <b>Pejalan kaki</b> di sekolah/pasar menyeberang sungguhan: tengok kanan-kiri dulu,
-buru-buru kalau kamu mendekat &mdash; tetap harus dihindari
-(&minus;800 kalau sampai tersenggol). Angkot berhenti di pasar, motor boncengan
-menyalip pelan, sepeda di bahu jalan.<br>
-<b>Rute Sudirman:</b> Semanggi ke Bundaran HI di <b>jalur sepeda hijau</b> —
-bollard di kananmu, trotoar dan pejalan kaki di kiri, jalan raya dan koridor
-busway Transjakarta di kanan, viaduk MRT di atasnya. Keluar ke jalan raya
-kena penalti; zebra cross dan lampu merah tetap harus dihormati;
-finis di air mancur Bundaran HI.<br>
-<b>Pilihan sekuter:</b> D28 dan Kickz X9 Pro berdiri di dek; Matrikz,
-Retrikz, Maxiz, dan Mopedz duduk di jok — helm selalu dipakai.
-Tiap tipe beda kecepatan, akselerasi, boros baterai, dan handling;
-booster tetap sampai 60 km/jam untuk semuanya.
-</div>
-<div class="btnRow"><button class="ghost" id="btnCloseHow" type="button">Tutup</button></div></div>
-</div>
-<div class="overlay hidden top" id="boardScreen">
-<div class="card"><div class="kicker">PAPAN SKOR DI PERANGKAT INI</div>
-<select id="boardSel" aria-label="Pilih mode"></select>
-<table class="board"><thead><tr><th>#</th><th>Nama</th><th>Skor</th><th>Waktu</th></tr></thead><tbody id="boardBody"></tbody></table>
-<div class="btnRow"><button class="ghost" id="btnCloseBoard" type="button">Tutup</button></div></div>
-</div>
-<div class="overlay hidden top" id="setScreen">
-<div class="card"><div class="kicker">PENGATURAN</div>
-<div class="rowLbl">KUALITAS GRAFIS</div>
-<div class="seg" id="qualSeg">
-<button data-q="hemat" type="button">HEMAT<small>HP lama, hemat baterai</small></button>
-<button data-q="otomatis" class="sel" type="button">OTOMATIS<small>menyesuaikan perangkat</small></button>
-<button data-q="mentok" type="button">MENTOK<small>semua efek, GPU kuat</small></button>
-</div>
-<div id="fxRow">
-<label><input type="checkbox" data-fx="shadow"> Bayangan matahari</label>
-<label><input type="checkbox" data-fx="bloom"> Bloom (pijar cahaya)</label>
-<label><input type="checkbox" data-fx="ao"> Ambient occlusion</label>
-<label><input type="checkbox" data-fx="ssr"> Pantulan genangan (SSR)</label>
-<label><input type="checkbox" data-fx="blur"> Motion blur</label>
-<label><input type="checkbox" id="optVib"> Getar saat benturan</label>
-</div>
-<div class="rowLbl">SUARA</div>
-<label class="slide"><span>Efek &amp; kendaraan</span><input type="range" id="volSfx" min="0" max="100"></label>
-<label class="slide"><span>Musik</span><input type="range" id="volMusic" min="0" max="100"></label>
-<div class="btnRow"><button class="ghost" id="btnStatsStart" type="button">Statistik FPS</button>
-<button class="ghost" id="btnCloseSet" type="button">Tutup</button></div></div>
-</div>
-<div class="overlay hidden top" id="installScreen">
-<div class="card"><div class="kicker">PASANG SEKUTERZ</div>
-<div class="howto on" id="installText"></div>
-<p class="lvInfo" id="offlineInfo"></p>
-<div class="btnRow"><button class="ghost" id="btnOffline" type="button">Simpan untuk main offline</button>
-<button class="ghost" id="btnCloseInstall" type="button">Tutup</button></div></div>
-</div>
-<div class="overlay hidden" id="endScreen">
-<div class="card">
-<div class="kicker" id="endKicker">RONDE SELESAI</div>
-<div id="endTitle">FINISH!</div>
-<div id="endStars" aria-label="Bintang"></div>
-<p id="endReason"></p>
-<p id="endNew"></p>
-<div class="statGrid">
-<div class="cell"><div class="v" id="endScore">0</div><div class="l">SKOR AKHIR</div></div>
-<div class="cell"><div class="v" id="endTime">0:00</div><div class="l">WAKTU</div></div>
-<div class="cell"><div class="v" id="endDist">0 m</div><div class="l">JARAK DITEMPUH</div></div>
-<div class="cell"><div class="v" id="endBatt">0%</div><div class="l">SISA BATERAI</div></div>
-<div class="cell"><div class="v" id="endNear">0</div><div class="l">NEAR MISS</div></div>
-<div class="cell"><div class="v" id="endBest">0</div><div class="l">SKOR TERBAIK</div></div>
-</div>
-<button id="btnNext" class="bigBtn hidden" type="button">ETAPE BERIKUTNYA &#9654;</button>
-<button id="btnAgain" class="bigBtn alt" type="button">ULANGI &#8635;</button>
-<table class="board"><tbody id="endBoard"></tbody></table>
-<div class="btnRow">
-<button class="ghost" id="btnMenu" type="button">Menu</button>
-<button class="ghost" id="btnBoard2" type="button">Papan skor</button>
-<button class="ghost" id="btnShare" type="button">Bagikan</button>
-</div>
-</div>
-</div>
-<div class="overlay hidden top" id="infoScreen">
-<div class="card" style="width:min(640px,97vw)">
-<div class="kicker">RUTE &amp; KREDIT ASET</div>
-<h1 style="font-size:26px">Cimanceuri &rarr; Jagabaya</h1>
-<div class="howto on" style="display:block">
-Lingkungan direkonstruksi berdasarkan <b>tampilan rute tahun 2024</b>.
-Rekonstruksi karakter rute asli Jl. Mohamad Toha &ndash; Jl. Parung Panjang&ndash;Bunar
-(&plusmn;6.169 m, dipadatkan jadi 2.800 m): Jembatan Cimanceuri, deretan sekolah,
-Lapangan Bola, Pasar + Jl. Raya Stasiun, Polsek, SPBU, perlintasan rel
-Tanah Abang&ndash;Merak, perumahan Cikabon/Beringin/Durian/Srikaya, simpang
-Cilejet&ndash;Tenjo, sekolah Lumpang, Vihara Sadangan, Situ Cijapar, finis gerbang
-Jagabaya/Samanea Hill. Acuan Feb 2024: jalan BELUM jadi koridor beton lebar
-bermarka &mdash; sebagian besar aspal sempit aus campur tanah, kerikil, dan lumpur
-tanpa marka jelas, tanpa trotoar/kerb; pencahayaan dibuat sinematik matahari sore
-golden hour menembus awan tipis (bukan abu-abu kusam), spanduk kain dan
-poster kampanye generik, kabel rapat, genting merah vs seng abu/karat, dan
-pelebaran berupa strip beton terang separuh lebar menjelang finis.<br><br>
-<b>Model 3D:</b> Aset 3D oleh chalidade, https://github.com/chalidade/character-3d &mdash; orang, kendaraan,
-ruko, rumah, pohon, gerobak. Perubahan: geometri dan tekstur digabung, disederhanakan, dan dikompres.
-Basis tubuh MakeHuman/MPFB2 (CC0), sebagian gerak dari CMU Graphics Lab Motion Capture Database.
-Aset ini tidak dijual dan tidak boleh diambil dari game ini untuk dijual.<br>
-<b>Becak:</b> PandhuWibowo, asia-3d-assets, CC BY 4.0; disederhanakan dan dikompres.<br>
-<b>Tekstur &amp; langit:</b> Poly Haven (CC0), termasuk HDRI Evening Road 01 (Pure Sky).<br>
-<b>Musik:</b> &ldquo;No Frills Cumbia&rdquo;, &ldquo;Notanico Merengue&rdquo;, dan &ldquo;Quasi Motion&rdquo; oleh
-Kevin MacLeod (incompetech.com), CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/); dikompres ulang.<br>
-<b>Rekaman suara:</b> Joseph SARDIN &ndash; BigSoundBank.com (CC0).<br>
-<b>Data rute:</b> &copy; kontributor OpenStreetMap (ODbL).<br>
-<b>Mesin:</b> Three.js dan meshoptimizer (MIT).<br>
-Tronton ODOL, truk material, sekuter dan pengendara utama, serta landmark dibuat khusus untuk game ini.<br><br>
-Nama kendaraan dan tempat dipakai sebagai latar cerita dan parodi; game ini tidak berafiliasi dengan
-Segway-Ninebot, MRT Jakarta, Transjakarta, atau pihak mana pun yang namanya muncul.<br><br>
-&copy; 2026&ndash;2027 Bayhaqy. Kode, desain, dan karya orisinal game ini dilindungi; dilarang menyalin,
-menerbitkan ulang, atau menjual tanpa izin tertulis. Karya pihak ketiga tetap di bawah lisensinya masing-masing.
-Rincian di <a href="CREDITS.txt" target="_blank" rel="noopener">CREDITS.txt</a>.
-</div>
-<div class="btnRow"><button class="ghost" id="btnCloseInfo" type="button">Tutup</button></div>
-</div>
-</div>
-<div class="overlay hidden" id="pauseScreen">
-<div class="card" style="width:min(380px,94vw);text-align:center">
-<div class="kicker">JEDA</div>
-<div style="font-size:34px;font-weight:900;margin:4px 0 12px">Istirahat dulu</div>
-<button id="btnResume" class="bigBtn" type="button" style="margin-top:0">LANJUT &#9654;</button>
-<div class="btnRow">
-<button class="ghost" id="btnRestart2" type="button">Ulang dari start</button>
-<button class="ghost" id="btnSet2" type="button">Grafis &amp; suara</button>
-<button class="ghost" id="btnMenu2" type="button">Ke menu</button>
-</div>
-</div>
-</div>
-<div id="errBox"></div>
-<div id="glLost" class="hidden" role="alert">
-<b>Layar 3D terputus sesaat</b>
-<span>GPU HP/browser menghentikan gambar. Game dijeda dan akan lanjut sendiri begitu gambar pulih.</span>
-<button id="btnGlReload" type="button">Muat ulang game</button>
-</div>
+<label class="row" id="rowVib"><span>Getar saat kena lubang atau tabrakan</span><input id="cVib" type="checkbox"></label>
+<label class="row" id="rowWake"><span>Layar tetap menyala saat bermain</span><input id="cWake" type="checkbox"></label>
+<label class="row" id="rowFull"><span>Layar penuh saat bermain</span><input id="cFull" type="checkbox"></label>
+<label class="row"><span>Kunci arah layar<small>Berlaku di layar penuh, tidak didukung iPhone</small></span><select id="sOri"><option value="bebas">Bebas</option><option value="mendatar">Mendatar</option><option value="tegak">Tegak</option></select></label>
+<p class="fine">Mainkan sambil duduk atau diam di tempat aman, jangan sambil berkendara. Data sensor hanya dipakai di perangkat ini. GPS tidak dipakai.</p><button class="go cls" type="button">Selesai</button></div></div>
+<div class="ov top hide" id="infoScreen"><div class="card"><h2>Peta dan kredit</h2>
+<p>Jalan, lebar jalan, simpang, rel, sungai, danau, dan tapak bangunan: <b>&copy; kontributor <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></b>, lisensi ODbL. Elevasi: SRTM (NASA) lewat AWS Terrain Tiles.</p>
+<p id="infoEst">Di Parung Panjang, 396 bangunan antara km 3,5 dan 6 belum terpetakan di OSM dan diisi perkiraan. Warna, papan nama, pohon, tiang, letak lubang, dan isi halaman adalah karangan.</p>
+<p>Model: katalog asset-3d (Chalidade, Pandhu). Tekstur dan langit: Poly Haven (CC0). Suara: BigSoundBank (CC0). Nama toko adalah plesetan.</p>
+<p><a href="CREDITS.txt" target="_blank" rel="noopener">Daftar lisensi lengkap</a></p><button class="go cls" type="button">Tutup</button></div></div>
+<div class="ov top hide" id="installScreen"><div class="card"><h2>Pasang Sekuterz</h2><p id="installText"></p><div id="installBar" class="hide"><i></i></div><button class="go" id="btnDoInstall" type="button">Pasang sekarang</button><button class="lnk" id="btnOffline" type="button">Simpan semua berkas untuk offline</button><button class="lnk cls" type="button">Tutup</button></div></div>
+<div class="ov hide" id="pauseScreen"><div class="card sm"><h2>Jeda</h2><button class="go" id="btnResume" type="button">Lanjut</button><button class="lnk" id="btnRestart" type="button">Ulang dari awal</button><button class="lnk" id="btnSet2" type="button">Grafis &amp; suara</button><button class="lnk" id="btnQuit" type="button">Ke menu</button></div></div>
+<div class="ov hide" id="endScreen"><div class="card sm"><h2 id="endTitle"></h2><p class="sub" id="endSub"></p><div id="endScore"></div><table id="endTable"></table><button class="go" id="btnAgain" type="button">Main lagi</button><button class="lnk" id="btnNext" type="button">Etape berikutnya</button><button class="lnk" id="btnMenu" type="button">Ke menu</button></div></div>
 
 <noscript>Sekuterz butuh JavaScript dan WebGL 2.</noscript>
-<script>(function(){var b=["bayhaqy.my.id","www.bayhaqy.my.id","localhost","127.0.0.1"],n=function(a){return document.getElementById(a)},o=n("bootLoad"),s=n("bootBar"),u=n("bootStatus"),c=n("bootPct");window.__safeMode=/(^|[#&])hemat\b/.test(location.hash||"");var t=!1,i=!1,m=Date.now(),d=0;if(window.__bootProgress=function(a,e){t||i||(m=Date.now(),d=Math.max(d,Math.min(100,a)),s.style.width=Math.max(3,d)+"%",c&&(c.textContent=Math.round(d)+"%"),e&&(u.textContent=e))},window.__bootFail=function(a,e){t&&!e||(i=!0,t=!1,o.style.display="flex",o.classList.remove("done"),o.classList.add("failed"),u.textContent=a||"Game gagal dimuat di perangkat ini. Coba muat ulang, atau pakai Mode Hemat.",s.style.width="100%")},window.__bootDone=function(){t||(t=!0,i=!1,o.classList.remove("failed"),s.style.width="100%",o.classList.add("done"),setTimeout(function(){t&&(o.style.display="none")},550))},window.__bootIsDone=function(){return t},n("btnBootReload").addEventListener("click",function(){location.reload()}),n("btnBootHemat").addEventListener("click",function(){location.hash="hemat",location.reload()}),b.indexOf(location.hostname)<0){window.__bootFail("Sekuterz hanya tersedia di bayhaqy.my.id/games/sekuterz");return}var l=null;try{l=document.createElement("canvas").getContext("webgl2")}catch{}if(!l){window.__bootFail("Browser atau perangkat ini tidak mendukung WebGL 2, jadi dunia 3D-nya tidak bisa digambar. Coba Chrome, Edge, atau Safari versi baru.");return}var f=l.getExtension("WEBGL_lose_context");f&&f.loseContext();function w(a){var e=a.shift();if(e){var r=document.createElement("script");r.src=e,r.onload=function(){w(a)},r.onerror=function(){window.__bootFail("Berkas game gagal diunduh. Periksa koneksi lalu muat ulang.")},document.head.appendChild(r)}}window.__bootProgress(2,"Mengunduh mesin 3D\u2026"),w(["vendor.js?v=aa6766ea","game.js?v=aa6766ea"]),setInterval(function(){!t&&!i&&!document.hidden&&Date.now()-m>45e3&&window.__bootFail("Memuatnya kelamaan \u2014 jaringan atau GPU perangkat ini sedang berat. Coba muat ulang, atau Mode Hemat yang jauh lebih ringan.")},3e3),window.addEventListener("error",function(a){!t&&a&&a.message&&window.__bootFail("Ada kendala saat memuat ("+a.message+"). Coba muat ulang, atau pakai Mode Hemat.")})})();</script>
+<script>(function(){var b=["bayhaqy.my.id","www.bayhaqy.my.id","localhost","127.0.0.1"],n=function(a){return document.getElementById(a)},o=n("bootLoad"),s=n("bootBar"),u=n("bootStatus"),c=n("bootPct");window.__safeMode=/(^|[#&])hemat\b/.test(location.hash||"");var t=!1,i=!1,m=Date.now(),d=0;if(window.__bootProgress=function(a,e){t||i||(m=Date.now(),d=Math.max(d,Math.min(100,a)),s.style.width=Math.max(3,d)+"%",c&&(c.textContent=Math.round(d)+"%"),e&&(u.textContent=e))},window.__bootFail=function(a,e){t&&!e||(i=!0,t=!1,o.style.display="flex",o.classList.remove("done"),o.classList.add("failed"),u.textContent=a||"Game gagal dimuat di perangkat ini. Coba muat ulang, atau pakai Mode Hemat.",s.style.width="100%")},window.__bootDone=function(){t||(t=!0,i=!1,o.classList.remove("failed"),s.style.width="100%",o.classList.add("done"),setTimeout(function(){t&&(o.style.display="none")},550))},window.__bootIsDone=function(){return t},n("btnBootReload").addEventListener("click",function(){location.reload()}),n("btnBootHemat").addEventListener("click",function(){location.hash="hemat",location.reload()}),b.indexOf(location.hostname)<0){window.__bootFail("Sekuterz hanya tersedia di bayhaqy.my.id/games/sekuterz");return}var l=null;try{l=document.createElement("canvas").getContext("webgl2")}catch{}if(!l){window.__bootFail("Browser atau perangkat ini tidak mendukung WebGL 2, jadi dunia 3D-nya tidak bisa digambar. Coba Chrome, Edge, atau Safari versi baru.");return}var f=l.getExtension("WEBGL_lose_context");f&&f.loseContext();function w(a){var e=a.shift();if(e){var r=document.createElement("script");r.src=e,r.onload=function(){w(a)},r.onerror=function(){window.__bootFail("Berkas game gagal diunduh. Periksa koneksi lalu muat ulang.")},document.head.appendChild(r)}}window.__bootProgress(2,"Mengunduh mesin 3D\u2026"),w(["vendor.js?v=9326c332","game.js?v=9326c332"]),setInterval(function(){!t&&!i&&!document.hidden&&Date.now()-m>45e3&&window.__bootFail("Memuatnya kelamaan \u2014 jaringan atau GPU perangkat ini sedang berat. Coba muat ulang, atau Mode Hemat yang jauh lebih ringan.")},3e3),window.addEventListener("error",function(a){!t&&a&&a.message&&window.__bootFail("Ada kendala saat memuat ("+a.message+"). Coba muat ulang, atau pakai Mode Hemat.")})})();</script>
 </body>
 </html>
