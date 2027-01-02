@@ -8,15 +8,30 @@ Game, design and original code: all rights reserved. Third-party works below kee
 MODEL 3D
 - Aset 3D oleh chalidade, https://github.com/chalidade/character-3d
   Dipakai dalam game dengan kredit; aset tidak untuk dijual. Perubahan: mesh dan tekstur
-  digabung, disederhanakan (LOD), dikompres (Meshopt, WebP). Basis tubuh: MakeHuman / MPFB2 (CC0).
+  digabung, disederhanakan (LOD), dikompres (Meshopt, WebP).
   Sebagian gerak: data dari mocap.cs.cmu.edu (CMU Graphics Lab Motion Capture Database,
   dibuat dengan dana NSF EIA-0196217).
 - Bus kota, pisang, kelapa, mangga, bambu, trembesi, rumput oleh PandhuWibowo, https://github.com/PandhuWibowo/asia-3d-assets - CC BY 4.0
   https://creativecommons.org/licenses/by/4.0/ Perubahan: disederhanakan, digabung, dikompres.
 
+- Semua orang (pengendara, pejalan kaki, pengendara motor): Microsoft Rocketbox Avatars, https://github.com/microsoft/Microsoft-Rocketbox
+  Copyright (c) 2020 Microsoft, MIT License (teks lisensi di bawah). Perubahan: pakaian dilukis ulang, bagian digabung, rangka diganti nama.
+- Helm ojol dari PandhuWibowo/asia-3d-assets - CC BY 4.0, diubah.
+
 TEKSTUR DAN HDRI
 - Poly Haven, https://polyhaven.com - CC0 1.0. HDRI langit: Kloofendal 48d Partly Cloudy (Pure Sky),
   Sunflowers (Pure Sky). Tekstur tanah, aspal, genteng, seng, bata, beton: dikecilkan, diwarnai ulang, digabung.
+
+- Poly Haven, CC0 1.0, tekstur tambahan: asphalt_02, concrete_pavement, granite_tile_03, concrete_floor_worn_001, leafy_grass,
+  forest_leaves_03, concrete_pavers, painted_plaster_wall, white_plaster_02, concrete_wall_004, concrete_wall_008, concrete_wall_009,
+  marble_01, dark_wood, clay_roof_tiles_03, blue_metal_plate, worn_corrugated_iron, rusty_metal_02, dashed_anti_skid_tiles,
+  roof_tiles_14, ceramic_roof_01, corrugated_iron, rusty_corrugated_iron, asbestos_sheet_02, worn_mossy_plasterwall, damaged_plaster,
+  grey_plaster_02, rusty_metal_04, dry_decay_leaves, muddy_tracks, worn_asphalt, brown_mud_leaves_01. Gambar rumput dibuat dari model
+  grass_medium_01, grass_medium_02, grass_bermuda_01, weed_plant_02, nettle_plant, fern_02, shrub_04, periwinkle_plant.
+- Poly Haven, CC0 1.0, bahan model: painted_plaster_wall, worn_plaster_wall, concrete_wall_007, red_brick, concrete_block_wall,
+  clay_roof_tiles_03, plywood, raw_plank_wall, brushed_concrete.
+- ambientCG, https://ambientcg.com - CC0 1.0: Road012A, Travertine003, Granite002A, Granite005A, Metal049A, Leaking003, Leaking005,
+  LeafSet022, LeafSet024, ManholeCover004, ManholeCover009, Grate002, AsphaltDamageSet002.
 
 MUSIK
 - "No Frills Cumbia", "Notanico Merengue", "Quasi Motion" Kevin MacLeod (incompetech.com)
@@ -36,6 +51,7 @@ DATA PETA
 PERANGKAT LUNAK (MIT License)
 - three.js r186, Copyright (c) 2010-2026 three.js authors
 - meshoptimizer, Copyright (c) 2016-2026 Arseny Kapoulkine
+- Microsoft Rocketbox Avatars (model orang), Copyright (c) 2020 Microsoft
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
 associated documentation files (the "Software"), to deal in the Software without restriction, including
